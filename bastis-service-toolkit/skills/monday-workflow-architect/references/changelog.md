@@ -11,6 +11,19 @@ triage - see `monday-workflow-specialist/references/changelog.md` and its
 `evidence-ledger.md`. Both changelogs are fed by the same weekly-pulse run and
 share one claims ledger (`weekly-pulse/references/audit/claims.csv`).
 
+## 2026-11-09 to 2026-11-16
+
+Board digests (grade C, unverified).
+
+- **Subitem parity for automation triggers and wait blocks** — Fully released, all accounts.
+  Source: board (https://monday.monday.com/boards/18411697232/pulses/13532777709)
+- **Notetaker mobile recordings fire "When notetaker ends"** — Transcript passed to agent step; ~220 runs/24h.
+  Source: board (https://monday.monday.com/boards/18411697232/pulses/13552908929)
+- **monday Service Send and Wait block** — 100% all regions.
+  Source: board (https://monday.monday.com/boards/18411697232/pulses/13552945926)
+- **Agent-created workflows hand off with a card and auto-open** — Fully released.
+  Source: board (https://monday.monday.com/boards/18411697232/pulses/13532813215)
+
 ## 2026-10-19 to 2026-10-26
 
 - **AI blocks credit consumption visibility — released** — Per-block credits visible in workflows. Revisit the "credit consumption isn't visible per-workflow" line in `limits-and-failure-modes.md` (proposed, not applied) (grade C/D, unverified).

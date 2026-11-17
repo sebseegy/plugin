@@ -6,6 +6,23 @@ trigger types, skill additions, org-sharing changes, and any confirmed bugs or
 regressions that affect agent reliability. For platform incidents that cut across
 all AI features, see `../monday-scaling-watch/references/changelog.md`.
 
+## 2026-11-09 to 2026-11-16
+
+Board/Slack digests (grade C/D, unverified); confirm against the Release Board before promising.
+
+- **Proactive agents** — Daily 9:00 digest cards from yesterday's activity; nothing runs without user approval; per-suggestion mode: ask / auto / stop.
+  Source: board (https://monday.monday.com/boards/18411697232/pulses/13552907221); Slack #ai-agents-product-updates (2026-11-12)
+- **Agent City** — Directory to browse and install pre-built agents.
+  Source: board (https://monday.monday.com/boards/18411697232/pulses/13501818774)
+- **New connectors** — Google Gemini, TikTok Ads, Slack. Gemini stated "all accounts".
+  Source: board (https://monday.monday.com/boards/18411697232/pulses/13501819072, https://monday.monday.com/boards/18411697232/pulses/13501819174)
+- **BigBrain MCP tools for agents** — Full suite (analytics, GitHub, Salesforce, NetSuite etc.). Internal monday use; not a client capability.
+  Source: board (https://monday.monday.com/boards/18411697232/pulses/13522756097)
+- **Agent-created MCP workflows hand off to the user** — Confirmation card and auto-opened automation page.
+  Source: board (https://monday.monday.com/boards/18411697232/pulses/13532813215)
+- **Q&A (grade D)** — Shared agents: board actions run as the agent's own agent user scoped to owner-granted boards/docs, not the triggering user; integrations (Slack, email) run on owner credentials; shared users can chat/trigger but not edit setup. Guests cannot be given agents (WhatsApp use case blocked). Relevant to client AI assessments.
+  Source: Slack #ask-ai-agents (2026-11-15 to 11-16)
+
 ## 2026-10-19 to 2026-10-26
 
 All items below are board/Slack digests (grade C/D, unverified); confirm against the Release Board before promising.

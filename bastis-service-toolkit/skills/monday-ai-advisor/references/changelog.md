@@ -5,6 +5,17 @@ automatically by `weekly-pulse` each time it runs. Check this before
 explaining a feature so the explanation reflects current capability, not
 just the static description in SKILL.md.
 
+## 2026-11-09 to 2026-11-16
+
+Board/Slack digests (grade C/D, unverified).
+
+- **Governance answer for Enterprise AI assessments** — Shared-agent permission model (agent user scoped to owner grants; integrations on owner credentials) plus Vibe admin controls for integrations and AI vendor. Verify the agent model with the agents team before putting it in writing.
+  Source: Slack #ask-ai-agents (2026-11-16); board (https://monday.monday.com/boards/18411697232/pulses/13501831382)
+- **Credits** — Admins can buy AI credits in-platform (first purchase, wire expansion, one-time top-up). Enterprise can pay for Vibe with AI credits since 4 Nov, same price; active Vibe add-on switches at renewal only.
+  Source: Slack #cco-enablement-updates (2026-11-10)
+- **Pitch points** — Proactive agents, Agent City, Sidekick builds Vibe apps/agents, mobile Notetaker triggers workflows.
+  Source: board (https://monday.monday.com/boards/18411697232/pulses/13552907221, https://monday.monday.com/boards/18411697232/pulses/13501818774, https://monday.monday.com/boards/18411697232/pulses/13501831269, https://monday.monday.com/boards/18411697232/pulses/13552908929)
+
 ## 2026-10-19 to 2026-10-26
 
 Board/Slack digests (grade C/D, unverified).

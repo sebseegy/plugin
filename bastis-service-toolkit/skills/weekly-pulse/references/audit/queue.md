@@ -29,3 +29,9 @@ Rule: an item leaves this queue only when a grade A/B source answers it. Ask via
 16. **Standalone Brains: account 5 only or GA?** Board status "Released" vs text "available on account 5". Owner: agents team.
 17. **Self-serve credit numbers** (wire 20,000 min net-30; card 500 min; 1.5x; expiry) come from a Slack session (grade D). Need the pricing/support page before quoting to clients.
 18. **Proposed patch (not applied):** `monday-workflow-architect/references/limits-and-failure-modes.md` line ~131 says AI credit consumption isn't visible per-workflow; board says per-block visibility released. Needs B source (support article) first.
+
+## Added 2026-11-16 (weekly run, limited)
+19. **Run scope:** no schema/MCP/support snapshots taken (baselines still absent); no claim promoted to verified; evals not run (2/15 keyed). Owner: Basti.
+20. **Vibe public sharing gate (US 50%)** — confirm 100% and that it matches C014. Owner: Amichay Even Chen.
+21. **Shared-agent permission model** (Slack answer, grade D) — need support doc. Owner: agents team.
+22. **Vibe external guest access** — contributor permissions + direct app invite timing pending. Owner: Amichay Even Chen.

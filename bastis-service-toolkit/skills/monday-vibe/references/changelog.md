@@ -6,6 +6,21 @@ covers what weekly-pulse has caught so far, so still confirm anything
 stakes-sensitive against support.monday.com and Slack per the main skill
 instructions.
 
+## 2026-11-09 to 2026-11-16
+
+Board/Slack digests (grade C/D, unverified); confirm against support.monday.com before quoting to clients.
+
+- **Admin governance for Vibe integrations and AI vendors** — Admins can allow/restrict specific integrations in Vibe apps and limit the AI vendor. Removes an Enterprise security/procurement blocker.
+  Source: board (https://monday.monday.com/boards/18411697232/pulses/13501831382)
+- **Public sharing plan gate rolling out** — "Anyone with a link" blocked on plans without public sharing. 100% EU/AU/IL, 50% US (15 Nov). Consistent with claim C014 (public apps Growth only); US not yet complete.
+  Source: board (https://monday.monday.com/boards/18411697232/pulses/13552909205)
+- **Sidekick builds Vibe apps and agents from prompts** — Sidekick-built apps: 45% opened within 3 days vs 30% direct build (internal data).
+  Source: board (https://monday.monday.com/boards/18411697232/pulses/13501831269)
+- **External guest access guide (FDC-compiled)** — Sharing modes: Only members / Anyone with a link / upcoming direct app invite. Contributor permissions and invite timing still pending Amichay; viewer/guest claims C002/C003 remain unverified.
+  Source: board (https://monday.monday.com/boards/18411697232/pulses/13532787417)
+- **#ask-vibe-ai Q&A (grade D)** — Growth (25 apps) granted only via CPQ with VP RevOps approval; no verified way to set a 3-month term. Code cannot be edited directly (paste snippets into chat). Runtime credits: AI actions ~4 credits, emails/API integrations 1 credit per run/call, board read/write and exports free. No verified answer for Connect Boards linking to sub-items. Vibe paid with AI credits for Enterprise since 4 Nov (#cco-enablement-updates).
+  Source: Slack #ask-vibe-ai, #cco-enablement-updates (2026-11-10 to 11-16)
+
 ## 2026-10-19 to 2026-10-26
 
 Board/Slack digests (grade C/D, unverified).

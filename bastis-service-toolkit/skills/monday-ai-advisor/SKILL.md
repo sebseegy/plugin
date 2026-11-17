@@ -49,6 +49,14 @@ Before explaining a feature, check `references/changelog.md` — a dated log of 
 
 ---
 
+### Recent additions (board/Slack digests, Nov 2026 — unverified)
+
+- **Agents:** proactive daily cards, Agent City (install pre-built agents), Gemini/TikTok Ads/Slack connectors. Governance questions: agent actions run as a scoped agent user, not the triggering user (see monday-agents for the caveat).
+- **Sidekick:** can build Vibe apps and agents from prompts.
+- **Vibe:** admin controls for integrations and AI vendor; public link sharing is plan-gated.
+- **Credits:** admins can buy AI credits in-platform; Enterprise can pay for Vibe with AI credits since 4 Nov 2026.
+- **Notetaker:** mobile recordings now fire "When notetaker ends" workflow triggers.
+
 ### AI Columns
 **What it is:** Columns that use AI to process text and produce a result — summarize, classify, extract, or generate content.
 **How it works:** You configure the column with an instruction prompt, point it at source columns, and it processes each item's data to produce an output. Can run automatically or on demand.

@@ -197,3 +197,10 @@ themselves are created elsewhere, this block only invokes one that exists).
   item instead of the actual triggered item.** If a design touches an MLS
   board, budget extra test time specifically to confirm actions land on the
   item you expect, not just that the run completed without an error.
+
+## Recent additions (board digests, Nov 2026 — grade C, unverified)
+
+- **Subitem parity:** automation triggers and wait blocks now fully support subitems (fully released, all accounts, 12 Nov). Subitem-status approval chains no longer need workarounds.
+- **Notetaker:** mobile recordings fire "When notetaker ends"; the transcript is passed to the agent step.
+- **monday Service "Send and Wait" block:** 100% of accounts, all regions.
+- **Agent-created workflows (via MCP):** handed to the user with a card and the automation page opens automatically.

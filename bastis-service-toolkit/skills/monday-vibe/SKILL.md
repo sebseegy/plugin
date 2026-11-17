@@ -157,9 +157,11 @@ Builder tools worth telling the user about:
 | No background jobs | Apps run only while someone has them open; board-triggered work belongs in monday automations |
 | Data migration | CSV/XLSX import (5,000 rows, new board), or export/import with careful field alignment |
 | Very large or app-internal data | **Vibe DB**: ~10 GB / ~1M items, 256 KB per record, no images, no automations; left-pane apps created from ~26 Aug 2026; no draft/live split (draft testing writes real data) |
-| Permissions | Board permissions are the floor — the app can't elevate them. Viewer seats can't open vibe apps. Public apps (Growth, admin toggle) have no per-user access control |
-| Credits | Every build prompt charges, depending on complexity and the chosen model; in-app AI actions ~8 credits per run; failed prompts still charge |
+| Permissions | Board permissions are the floor — the app can't elevate them. Viewer seats can't open vibe apps. Public apps (Growth, admin toggle) have no per-user access control. **Nov 2026 (board digest, unverified):** public "Anyone with a link" sharing is now plan-gated (100% EU/AU/IL, 50% US as of 15 Nov) — accounts on plans without it can't set it; admins can allow/restrict specific integrations and limit the AI vendor per account (governance answer for Enterprise IT). Sharing modes: Only members / Anyone with a link / direct app invite (not yet released; contributor permissions pending confirmation) |
+| Credits | Every build prompt charges, depending on complexity and the chosen model; in-app AI actions: ~8 credits per file extraction (older source) vs ~4 credits per AI action per #ask-vibe-ai (16 Nov, unverified) — don't quote a single number; email and API Requests integrations 1 credit per run/call; board reads/writes and file exports are free; failed prompts: behaviour disputed (docs silent), don't promise either way. Enterprise accounts can pay for a Vibe plan with AI credits since 4 Nov 2026 (same price; an active add-on switches only at renewal). Growth (25 apps) is granted only through CPQ with VP RevOps approval |
 | Formula complexity | Simple calculations, rely on rollups |
+
+**Sidekick can also build Vibe apps and agents from a plain-language prompt** (board digest, Nov 2026, unverified) — a lower-barrier entry for clients intimidated by the builder; still hand off to this skill for a precise prompt.
 
 ## After delivering the prompt
 

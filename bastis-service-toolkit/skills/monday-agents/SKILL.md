@@ -47,6 +47,14 @@ agent that does what they want.
 
 ---
 
+## Recent capabilities to know (board/Slack digests, Nov 2026 — unverified; confirm against the Release Board before promising)
+
+- **Proactive agents:** each working day at 9:00 the agent reviews yesterday's activity and sends short action cards; nothing runs until the user approves; each suggestion type can be set to ask / run automatically / stop suggesting.
+- **Agent City:** directory to browse, preview and install pre-built agents — the low-effort entry for hesitant clients.
+- **New connectors:** Google Gemini, TikTok Ads, Slack.
+- **MCP-created workflows:** an agent that builds a workflow hands it to the user with a card and opens the automation page.
+- **Permission model (Slack answer, grade D — get the support doc before putting it in writing):** board actions run as the agent's own agent user, scoped to the boards/docs the owner granted, not as the triggering user; integrations (Slack, email) run on the owner's credentials; shared users can chat with and trigger the agent but not change its setup. Agents can't be shared with guests.
+
 ## What makes a great agent (five things)
 
 1. **A clear trigger** — the event or schedule that kicks it off (item created,

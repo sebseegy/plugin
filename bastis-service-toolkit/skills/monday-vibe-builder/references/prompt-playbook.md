@@ -28,7 +28,7 @@ features) · 7. Anti-patterns · 8. Worked example sequence
 | 3…n | One screen or one feature per prompt | Sonnet |
 | n+1 | Integrations/tools (email, export, Vibe DB, API) — one per prompt | Sonnet/Opus |
 | n+2 | Hardening pass (see §6 hardening) | Opus |
-| n+3 | Polish: copy, empty states, microcopy, colour tweaks | Flash |
+| n+3 | Polish: copy, empty states, microcopy, colour tweaks. Run bastis-vibe-design:vibe-screen-review → vibe-motion-pass → vibe-mobile-pass first; send the prompts they return. | Flash |
 | n+4 | Help overlay / onboarding tips | Flash/Sonnet |
 
 For multi-role apps, build one role's journey end-to-end before the next.
@@ -67,18 +67,20 @@ Keep everything else unchanged.
 
 ## 5. Design direction block (never ship the generic default look)
 Theme to the client's brand; absent one, to the industry standard for the app type.
+bastis-vibe-design:vibe-design-direction generates this block; the template below is the fallback.
 ```
 Design: [light | dark] theme using semantic theme tokens (bg/fg/border, not raw
 white/gray) so light and dark both work. Primary [hex], accent [hex], neutrals
 [hex/hex]. Typography: [font or "clean geometric sans-serif"], clear heading
-hierarchy. Style: [e.g. spacious enterprise SaaS, 8px grid, rounded-lg cards,
-subtle shadows, data-dense tables with sticky headers]. Optimised for
+hierarchy. Style: [e.g. spacious enterprise SaaS, 8px grid, flat surfaces (1px
+border or one tone step, shadows only on menus and dialogs), data-dense tables
+with sticky headers, numbers right-aligned]. Optimised for
 [desktop | mobile-first]. Inspired by [reference app/site].
-Keep charts simple; no heavy animations.
+Keep charts simple. Motion: press/hover feedback and menus only, no entrance animations.
 ```
 Industry defaults when no brand is given:
 - Client/supplier portal → calm neutral base, one brand accent, generous whitespace,
-  clear status pills (Stripe/Linear-like).
+  clear status pills as pale tints with dark text of the same hue (Stripe/Linear-like).
 - Ops/field app → mobile-first, large tap targets, high contrast, bottom nav.
 - Exec dashboard → dark or light slate, KPI tiles top, one chart per insight.
 - Retail/luxury (e.g. Selfridges) → editorial typography, restrained palette,

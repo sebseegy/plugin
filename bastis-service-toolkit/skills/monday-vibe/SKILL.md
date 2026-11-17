@@ -104,7 +104,7 @@ Design: [light/dark/mixed]. Colors: [brand colors or direction]. Typography: [fo
 ## Design & performance best practices (fold in, confirm against docs)
 
 - **Batch API calls** — combine queries; avoid one call per entity.
-- **Keep UI simple** — no complex charts, animations, decorative high-perf elements.
+- **Keep UI simple** — no complex charts or decorative motion. Feedback motion only (press, hover, menus, sheets, ~150–250ms ease-out); no entrance animations on app screens. Details: bastis-vibe-design:vibe-motion-pass.
 - **Server-side calculations** — read pre-calculated values; use the **aggregation
   API** for counts and totals instead of fetching every item.
 - **Load only what's needed** — query fewer columns (e.g. just name + status), filter

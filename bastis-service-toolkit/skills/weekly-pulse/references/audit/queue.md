@@ -35,3 +35,7 @@ Rule: an item leaves this queue only when a grade A/B source answers it. Ask via
 20. **Vibe public sharing gate (US 50%)** — confirm 100% and that it matches C014. Owner: Amichay Even Chen.
 21. **Shared-agent permission model** (Slack answer, grade D) — need support doc. Owner: agents team.
 22. **Vibe external guest access** — contributor permissions + direct app invite timing pending. Owner: Amichay Even Chen.
+
+## Added 2026-11-17 (from bastis-vibe-design decision D3)
+23. **Does Vibe offer a source/code download?** `platform-facts.md` L198 says not supported; `vibe-prompt-injection` L67 and `vibe-board-builder` L381 rely on it. Owner: Vibe team (#ask-vibe-ai).
+24. **Boards per Vibe app / connected boards:** support article 34101891654034 now says "connect up to five boards at a time"; `platform-facts.md` cites the same article as 20 (see C007, item 10).

@@ -6,6 +6,30 @@ covers what weekly-pulse has caught so far, so still confirm anything
 stakes-sensitive against support.monday.com and Slack per the main skill
 instructions.
 
+## 2026-11-16 to 2026-11-30
+
+Vibe FAQ rerun (owner-maintained doc, single source — treat as unverified until a second source agrees) plus board/Slack digests (grade C/D).
+Source for FAQ items: Vibe FAQ doc https://monday.monday.com/docs/18397954182 (pasted by Basti 2026-11-24).
+
+- **Conflicts with earlier toolkit text (skills now flag both sides)** — (1) Admins can NOT restrict AI models/vendors yet ("in development, no committed ETA"); the 9–16 Nov board digest said they could. (2) Viewers CAN open apps read-only on Growth; the support article says viewers can't. (3) Opus build prompts ~200–600 credits (was 50–500); Opus now runs a newer model, rolling out. (4) Runtime AI ~4 credits per AI call, not per field; the "8 per file extraction" figure is from an older CX article. (5) Public apps read and write board data — the Sep 403 write bug is probably fixed, not confirmed.
+- **Free apps with AI credits ended 18 June 2026** — Accounts that got free apps before then (e.g. 5 on Enterprise, 3 on Pro) keep them until renewal, then apps revert to draft (never deleted). Slack (Amichay, 23 Nov): up to 5 published at once, swappable by unpublish/publish. A customer saw "0/5" next to "Contact Sales" and a July quote of $2,766 — explain it as a legacy entitlement, not a new one.
+  Source: FAQ; Slack #ask-vibe-ai https://monday.slack.com/archives/C094ZQJJ8GH/p1795427426428989
+- **Packaging** — Buckets 10/25/50/100; 10 apps $100/mo, 25 apps $250/mo; Enterprise 50+ seats must start at 25; free-tier accounts can't build. 10-app package: 5 boards, no public apps, no viewers. Growth: 20 boards, public apps, viewers. Limit can't be raised per account; Growth trial via CPQ at up to 100% discount with VP RevOps approval.
+- **Board limit 20 → 50** — FAQ: planned Q4 2026; board digest: "by end of November". Portfolio drill-down: "later" (FAQ) / "Q1" (board). Do not promise a date.
+  Source: FAQ; board https://monday.monday.com/boards/18411697232/pulses/13579691531
+- **Grandfathered accounts** — Bought Vibe before 6 May 2026: now on the credits model for building, with ~25K extra credits a month as compensation.
+- **Trial** — 14 days for touch accounts (admin starts in product), 7 days for no-touch or via Big Brain. Unlimited publishing during trial; apps revert to draft if not bought. Trial includes no AI credits. Extensions via Business Lounge; a trial can't be paused.
+- **Admin tooling** — Credits per app and per user (build vs runtime, ~1 day delay) under Administration → AI governance → Vibe apps. "Request to publish" with admin approval (rolling out). Admins can transfer ownership, unpublish or delete any app; they can't view a draft without taking ownership. App quota is account-wide, not per user or team.
+- **Collaboration** — Multiple editors rolling out: 1 editor on unpublished apps, up to 400 collaborators on published apps; only the owner can unpublish, delete or transfer.
+- **New or clarified capabilities** — Apps can read URL parameters (Oct 2026). Password-protected public apps: one shared password, 15-minute sessions, left-pane apps created since Sep 2026. Multi-level subitems supported; rollup columns on them are not. Vibe has its own API quota, separate from the account's API and automation limits.
+- **Not supported** — Capacity Manager data; formulas that depend on mirror columns; renaming an app; offline use; embedding an agent in an app (trigger it through the board instead); background or scheduled sync; converting a board-view app to a left-pane app; Vibe apps inside Template Center templates (known issue). Public template links can't be revoked yet.
+- **Service-account writes (workaround)** — API Requests integration with a user's monday token; writes run as that user and board permissions are not enforced for it; 1 credit per call.
+- **Compliance** — HIPAA: yes except web search. Guardian DLP covers data written to boards through Vibe.
+- **External users** — FAQ: editing by external users planned, extra cost per user, ETA end of 2026. Slack (Or Ron, 22 Nov): leaning early December, email first, SSO next quarter, 600 credits per user. Unverified.
+  Source: FAQ; Slack https://monday.slack.com/archives/C094ZQJJ8GH/p1795339485833429
+- **Ownership change** — Vibe PM is now Niv Yahav; Or Ron leads the developers. Amichay Even Chen moved to brilliant.ai (internal only, not client-facing).
+  Source: board https://monday.monday.com/boards/18411697232/pulses/13579697546
+
 ## 2026-11-09 to 2026-11-16
 
 Board/Slack digests (grade C/D, unverified); confirm against support.monday.com before quoting to clients.

@@ -28,7 +28,7 @@ on an Enterprise service trial) and flag-gated blocks were reported the same wee
 | REST call | HTTP request and API call (15947681) | action | |
 | MCP | Run any MCP action (22629575); also Run any monday / GitHub / Slack action (MCP) | action | |
 | Custom code | Code (23557427) | action | |
-| Human approval | Send email and wait for response - Gmail (123941304), Outlook (124356611) | wait-trigger | **No Slack block**; Aug note says Teams has one (not re-checked) |
+| Human approval | Send email and wait for response - Gmail (123941304), Outlook (124356611) | wait-trigger | **No Slack block**; Aug note says Teams has one; board digest 22 Nov 2026 says the Human Approval block supports MS Teams and approvers need no monday seat (grade C, unverified) |
 | Two boards, one workflow | Not possible | - | One root trigger, one board |
 
 Block kinds and outgoing routes: trigger (direct) · wait-trigger (triggered, ttlExpired) ·

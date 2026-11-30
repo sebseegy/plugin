@@ -472,7 +472,7 @@ pricing pages before quoting a client:**
   not a free retry.
 - **Official framing (support "AI Models and Credits" article, via Company Brain 2026-09-24):**
   each prompt's cost depends on task complexity and the **AI model chosen in Vibe**; published
-  apps that use AI also charge at runtime (in-app AI actions ~8 credits per run, integration
+  apps that use AI also charge at runtime (in-app AI actions ~8 credits per run in this source; the Vibe FAQ, Nov 2026, says ~4 per AI call; integration
   triggers and external API calls 1 credit each). There is no official per-prompt price table.
 - **Observed per-prompt cost (Wren and WHSmith, 2026-09):** 35 credits for a small targeted
   fix, 141–221 for a scoped change, 417–454 for large multi-part prompts. Keep prompts to one job.

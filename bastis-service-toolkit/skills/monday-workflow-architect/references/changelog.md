@@ -11,6 +11,22 @@ triage - see `monday-workflow-specialist/references/changelog.md` and its
 `evidence-ledger.md`. Both changelogs are fed by the same weekly-pulse run and
 share one claims ledger (`weekly-pulse/references/audit/claims.csv`).
 
+## 2026-11-16 to 2026-11-30
+
+- **MCP tool change (grade A, seen live 2026-11-30)** — `invoke_workflow_expert` is no longer in the monday MCP tool list. `invoke_workflow_reader`, `invoke_workflow_updater` and `manage_workflow_permissions` appeared. SKILL.md still names `invoke_workflow_expert` as the builder (7 mentions across architect and specialist) — body not yet changed because the new tools' behaviour has not been tested. Check the live tool list before following the build steps.
+- **If block with fixed conditions — Released, all tiers** (grade C, Release Board card as source).
+  Source: board https://monday.monday.com/boards/18411697232/pulses/13590745400
+- **Human Approval via MS Teams — Released** — approvers need no monday seat (grade C).
+  Source: board https://monday.monday.com/boards/18411697232/pulses/13610868019
+- **Notetaker trigger "When Notetaker summary is ready" — Released** — outputs summary and action items directly; does not fire if no summary exists (grade C).
+  Source: board https://monday.monday.com/boards/18411697232/pulses/13567400861
+- **Every Time Period trigger** — working-days-only option and monthly patterns (first/last working day, every 2nd Monday); uses the company default schedule; gradual release (grade C).
+  Source: board https://monday.monday.com/boards/18411697232/pulses/13610923186
+- **Loop block** — "Max 500" label removed; digest says the loop engine has no iteration limit (grade C, unverified).
+  Source: board https://monday.monday.com/boards/18411697232/pulses/13610868021
+- **Operations** — Autopilot Hub filters workflows by triggering board; batch actions warn before triggering many automations (grade C).
+  Source: board https://monday.monday.com/boards/18411697232/pulses/13610884713 ; https://monday.monday.com/boards/18411697232/pulses/13610870801
+
 ## 2026-11-09 to 2026-11-16
 
 Board digests (grade C, unverified).

@@ -16,3 +16,6 @@ Evidence: B - support 28451758349842.
 ## Do NOT change yet
 - Board limit (C007): two B sources disagree (5 vs 20). Resolve via article modified dates or owner first.
 - External APIs (C032): a support article still says "not yet"; owner posts/board say released. Resolve before touching text.
+
+## Status 2026-11-30
+P1 and P2 are superseded: the Credits and Permissions rows were rewritten directly on Basti's instruction (v1.6.4) using the Nov 2026 Vibe FAQ, with both sides of each conflict stated. See changelog 2026-11-16 to 2026-11-30 and claims C002, C006, C041.

@@ -6,6 +6,16 @@ trigger types, skill additions, org-sharing changes, and any confirmed bugs or
 regressions that affect agent reliability. For platform incidents that cut across
 all AI features, see `../monday-scaling-watch/references/changelog.md`.
 
+## 2026-11-16 to 2026-11-30
+
+Slack Q&A (grade D, unverified).
+
+- **Shared-agent credits are charged to the creator (open question)** — A customer reported that all credits from colleagues' queries on a shared agent were attributed to the agent's creator, with no per-user limit. No owner answer seen as of 23 Nov. Do not promise per-user credit control on shared agents.
+  Source: Slack #ask-ai-agents https://monday.slack.com/archives/C0A8K7NDS8L/p1795430987315729
+- **API triggers with text ids** — fix merged 23 Nov: triggers created with ids sent as text never fired; after deploy new ones work, existing ones need recreating until a backfill runs.
+  Source: Slack #ask-ai-agents https://monday.slack.com/archives/C0A8K7NDS8L/p1795425507061269
+- **Embedding an agent in a Vibe app** — not available; trigger the agent through the board (status change, mention, update) and let the app read the reply (Vibe FAQ, Nov 2026).
+
 ## 2026-11-09 to 2026-11-16
 
 Board/Slack digests (grade C/D, unverified); confirm against the Release Board before promising.

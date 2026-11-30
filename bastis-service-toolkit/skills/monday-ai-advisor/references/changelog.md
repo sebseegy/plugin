@@ -5,6 +5,17 @@ automatically by `weekly-pulse` each time it runs. Check this before
 explaining a feature so the explanation reflects current capability, not
 just the static description in SKILL.md.
 
+## 2026-11-16 to 2026-11-30
+
+Board digests (grade C, unverified) unless noted.
+
+- **Correction to the 9–16 Nov entry** — "Vibe admin controls for integrations and AI vendor" conflicts with the Vibe FAQ (Nov 2026), which says restricting models/vendors is not available yet. Do not use it as a governance answer until an owner confirms.
+- **Sidekick Follow-up Suggestions V2 — Released, all tiers** — suggests next actions after a task.
+  Source: board https://monday.monday.com/boards/18411697232/pulses/13614529101
+- **Service AI Playbook handoff rules — Released** — per-channel handoff behaviour, form summary in the handoff reply.
+  Source: board https://monday.monday.com/boards/18411697232/pulses/13614529068
+- **Shared-agent credits** — charged to the agent's creator, no per-user limit (open question in #ask-ai-agents); matters for governance design.
+
 ## 2026-11-09 to 2026-11-16
 
 Board/Slack digests (grade C/D, unverified).

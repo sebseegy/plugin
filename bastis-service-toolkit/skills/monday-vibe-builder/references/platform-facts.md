@@ -75,7 +75,7 @@ Vibe FAQ (https://monday.monday.com/docs/18397954182), 2026 Release Board
 |---|---|
 | Build prompt — Gemini Flash | ~10–20 |
 | Build prompt — Claude Sonnet (default) | ~30–50 |
-| Build prompt — Claude Opus | ~50–500 (FAQ says up to 1,000+) |
+| Build prompt — Claude Opus | ~200–600 per Vibe FAQ Nov 2026 (support article: 50–500; older FAQ: up to 1,000+) |
 | Plan mode | "a bit more" than a plain build prompt, often fewer prompts overall |
 | Runtime AI action (summarize, translate, web search, chatbot answer) | 8 per call |
 | File/PDF/image extraction | 8 per file |
@@ -106,8 +106,9 @@ Vibe FAQ (https://monday.monday.com/docs/18397954182), 2026 Release Board
 - **Guests**: "anything except building" — must be invited to the app AND every
   connected board. Guests: desktop yes; mobile guest access was reported not to work
   (Aug) — verify before promising.
-- **Viewers**: cannot open Vibe apps (technical limitation). RM: read-only viewer
-  access, Growth only, ~end Oct 2026 (ETAs have shifted repeatedly).
+- **Viewers**: sources conflict (2026-11-24). Vibe FAQ: viewers can open and use apps read-only,
+  Growth only, live for all Growth accounts. Support article 28451758349842: viewers cannot open
+  apps that show board data. Confirm on the account before promising.
 - Same-domain users can't be made guests to avoid seats (by design).
 - Mobile: apps run in the monday mobile app; admins can set a Vibe app as a user
   group's mobile home (Admin → Mobile apps → Create mobile experience). No offline

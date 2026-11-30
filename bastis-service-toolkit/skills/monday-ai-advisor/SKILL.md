@@ -53,7 +53,7 @@ Before explaining a feature, check `references/changelog.md` — a dated log of 
 
 - **Agents:** proactive daily cards, Agent City (install pre-built agents), Gemini/TikTok Ads/Slack connectors. Governance questions: agent actions run as a scoped agent user, not the triggering user (see monday-agents for the caveat).
 - **Sidekick:** can build Vibe apps and agents from prompts.
-- **Vibe:** admin controls for integrations and AI vendor; public link sharing is plan-gated.
+- **Vibe:** public link sharing is plan-gated. Admin controls for integrations and AI vendor were reported by a board digest but the Vibe FAQ (Nov 2026) says model/vendor restriction is not available yet — do not promise it.
 - **Credits:** admins can buy AI credits in-platform; Enterprise can pay for Vibe with AI credits since 4 Nov 2026.
 - **Notetaker:** mobile recordings now fire "When notetaker ends" workflow triggers.
 

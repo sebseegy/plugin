@@ -39,3 +39,12 @@ Rule: an item leaves this queue only when a grade A/B source answers it. Ask via
 ## Added 2026-11-17 (from bastis-vibe-design decision D3)
 23. **Does Vibe offer a source/code download?** `platform-facts.md` L198 says not supported; `vibe-prompt-injection` L67 and `vibe-board-builder` L381 rely on it. Owner: Vibe team (#ask-vibe-ai).
 24. **Boards per Vibe app / connected boards:** support article 34101891654034 now says "connect up to five boards at a time"; `platform-facts.md` cites the same article as 20 (see C007, item 10).
+
+## Added 2026-11-30 (Vibe FAQ rerun + pulse 16-23 Nov)
+25. **C067 - can admins restrict Vibe integrations or the AI vendor?** Board digest says yes, Vibe FAQ says "not yet". Owner: Niv Yahav / Or Ron (#ask-vibe-ai).
+26. **C002 - viewers on Growth: can they open Vibe apps read-only?** FAQ says yes, support article 28451758349842 says no. Owner: Niv Yahav.
+27. **C041 - Opus build prompt range: 200-600 (FAQ) or 50-500 (support article)?** Check the article's modified date.
+28. **C008 - public app writes:** FAQ says public apps write board data. Test one write on a throwaway public app, then drop the 403 warning.
+29. **C068 - `invoke_workflow_expert` removed from the monday MCP.** Test `invoke_workflow_reader` / `invoke_workflow_updater`, then rewrite the build steps in monday-workflow-architect (and one mention in monday-workflow-specialist).
+30. **C069 - shared-agent credits charged to the creator:** is there a per-user limit or a workaround? Owner: agents PM (#ask-ai-agents thread p1795430987315729).
+31. **"Enterprise can pay for Vibe with AI credits since 4 Nov":** not mentioned in the Vibe FAQ, which says the AI credits add-on no longer grants app slots. Owner: #ask-ai-pricing.

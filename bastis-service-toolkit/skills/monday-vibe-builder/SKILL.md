@@ -97,16 +97,18 @@ lacks server generation — tell the user what they lose (public, Vibe DB, API)
 before falling back to `object`.
 
 **b) Package tier fit** — boards per app: 5 on the 10-app package, 20 on Growth
-(25-app). Cannot be raised. Public apps, password protection and (upcoming) viewer
-read-only access are Growth-only. Enterprise (the default assumption) with 50+ seats must buy Growth
+(25-app). Cannot be raised. Public apps, password protection and viewer
+read-only access (per Vibe FAQ Nov 2026; the support article still says viewers can't open apps) are Growth-only. Enterprise (the default assumption) with 50+ seats must buy Growth
 anyway. If the design needs >5 boards or external access, flag the Growth
 requirement now, not at publish time.
 
-**c) Access model** — the app runs with the *viewing* user's permissions. Viewers
-cannot open Vibe apps at all today (read-only for Growth expected ~end Oct 2026,
-unconfirmed). Guests work if invited to the app AND every connected board. Public
+**c) Access model** — the app runs with the *viewing* user's permissions. Viewers:
+sources conflict — the Vibe FAQ (Nov 2026) says read-only viewer access is live on Growth; the
+support article still says viewers can't open apps that show board data. Confirm on the account. Guests work if invited to the app AND every connected board. Public
 apps have no user identity (one shared password at most) and — as of 2026-09-24 —
-public fullstack apps have an open bug where all server-side writes fail 403. If
+public fullstack apps have an open bug where all server-side writes fail 403 (the Vibe FAQ,
+Nov 2026, says public apps read and write board data, so this is probably fixed — test one
+write on the target account before relying on it). If
 outsiders only need to *submit* data (intake, uploads), a WorkForm feeding the
 boards + an internal Vibe app is usually the stronger design today. For large
 unlicensed populations see the options table in `platform-facts.md` (incl. the
@@ -144,8 +146,8 @@ Present, compactly: account · variant · workspace · board_ids (names + IDs) �
 layer · access model + tier requirement · the numbered prompt sequence with model per
 prompt · credit estimate (see below) · known risks. Wait for explicit approval.
 
-Credit estimate: Flash ~10–20, Sonnet ~30–50, Opus ~50–500+ per prompt; a
-medium app is typically ~2,000 credits over 20+ prompts. Failed prompts are free;
+Credit estimate: Flash ~10–20, Sonnet ~30–50, Opus ~200–600 per prompt (Vibe FAQ Nov 2026; the support article says 50–500); a
+medium app is typically ~2,000 credits over 20+ prompts. Whether failed prompts charge is not documented — budget as if they do;
 stopped prompts are charged up to the stop. If the IC is building on a client
 account, remind them of the BigBrain "Internal AI Build" exemption
 (`delivery-playbook.md`) so the client's credits aren't burned.

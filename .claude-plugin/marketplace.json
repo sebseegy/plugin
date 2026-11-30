@@ -3,13 +3,25 @@
   "owner": {
     "name": "Sebastian Seegy"
   },
+  "description": "Basti Seegy's monday.com toolkit: build, client delivery, internal project management",
   "plugins": [
     {
-      "name": "bastis-service-toolkit",
-      "source": "./bastis-service-toolkit",
-      "description": "monday.com delivery toolkit \u2014 discovery, scoping, solution architecture, UAT, AI config, Vibe board builder, and full client lifecycle.",
+      "name": "monday-build",
+      "source": "./monday-build",
+      "description": "Build on monday.com: board architecture, formulas, workflows, agents, Sidekick, AI columns, Vibe apps (prompting, MCP builds, design passes), scoping and AI advice - plus the two-weekly claim audit that keeps the product facts current.",
+      "homepage": "https://github.com/sebseegy/plugin"
+    },
+    {
+      "name": "client-delivery",
+      "source": "./client-delivery",
+      "description": "Run a client engagement end to end: project setup and context, handover, kickoff, discovery, solution card and build plan, UAT, go/no-go, hypercare, closure, call prep, follow-ups, status and client-ready documents.",
+      "homepage": "https://github.com/sebseegy/plugin"
+    },
+    {
+      "name": "internal-pm",
+      "source": "./internal-pm",
+      "description": "Basti's own work management: weekly client review (Friday board updates and manager 1:1 prep), plus the deepen and debrief thinking tools.",
       "homepage": "https://github.com/sebseegy/plugin"
     }
-  ],
-  "description": "Basti Seegy's monday.com delivery toolkit"
+  ]
 }

@@ -1,0 +1,8 @@
+# Last update per high-level item. Item IDs come from references/accounts.md.
+query ($ids: [ID!]) {
+  items(ids: $ids) {
+    id
+    name
+    updates(limit: 1) { created_at creator { name } }
+  }
+}

@@ -28,7 +28,7 @@
 | `monday-build:monday-vibe` | Design and prompt monday vibe apps — monday.com's AI-powered no-code app builder at monday.com/vibe. |
 | `monday-build:monday-vibe-builder` | Build monday vibe apps END-TO-END through the monday MCP (vibe_create, vibe_update, vibe_get, vibe_ask, vibe_publication, vibe_list, vibe_rename) — variant selection,... |
 | `monday-build:monday-workflow-architect` | Design AND build monday.com workflow logic — block-based Workflow Builder (triggers, conditions, if/else, delay/wait, AI blocks, MCP/HTTP blocks) and classic board... |
-| `monday-build:monday-workflow-specialist` | Specialist for the ADVANCED blocks of monday.com's Workflow Builder - the webhook trigger ('When a webhook is received'), the Code block (Python), HTTP request and... |
+| `monday-build:monday-workflow-specialist` | Specialist for the ADVANCED blocks of monday.com's Workflow Builder - webhook trigger, Code block (Python), HTTP request and API call, Run any MCP action, JSON... |
 | `monday-build:vibe-board-builder` | Architects the full backend for any monday.com Vibe app AND generates the production-ready Vibe prompt to build the UI. |
 | `monday-build:vibe-break-test` | QA phase for a monday Vibe app, before UAT or go-live: stress-tests each screen with realistic worst-case data (long hyphenated names, unbreakable emails, one-letter... |
 | `monday-build:vibe-design` | Front door for the Vibe design skills in monday-build. |

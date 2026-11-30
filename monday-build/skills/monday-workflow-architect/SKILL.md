@@ -1,6 +1,6 @@
 ---
 name: monday-workflow-architect
-description: "Design AND build monday.com workflow logic — block-based Workflow Builder (triggers, conditions, if/else, delay/wait, AI blocks, MCP/HTTP blocks) and classic board Automations — from trigger-to-action architecture through live execution via the monday MCP (invoke_process_planner, create_workflow, invoke_workflow_expert, validate_workflow, publish_workflow, create_automation). Use for workflow LOGIC, not board schema: 'design/build a workflow for X', 'automation or workflow?', 'what blocks do I need', 'why did my workflow get disabled', 'set up an automation when Z happens', any multi-step trigger/condition/action ask — even without the words 'workflow'/'automation', e.g. 'when a deal closes, do three things automatically'. Pulls monday-scaling-watch for current limits, aitp-advisor for AI scope, hands off to monday-build-docs. Not for board/dashboard architecture (monday-solution-architecture) or formulas (monday-formulas)."
+description: "Design AND build monday.com workflow logic — block-based Workflow Builder (triggers, conditions, if/else, delay/wait, AI blocks, MCP/HTTP blocks) and classic board Automations — from trigger-to-action architecture through live execution via the monday MCP (invoke_process_planner, create_workflow, invoke_workflow_updater, invoke_workflow_reader, validate_workflow, create_automation). Use for workflow LOGIC, not board schema: 'design/build a workflow for X', 'automation or workflow?', 'what blocks do I need', 'why did my workflow get disabled', 'set up an automation when Z happens', any multi-step trigger/condition/action ask — even without the words 'workflow'/'automation', e.g. 'when a deal closes, do three things automatically'. Pulls monday-scaling-watch for current limits, aitp-advisor for AI scope, hands off to monday-build-docs. Not for board/dashboard architecture (monday-solution-architecture) or formulas (monday-formulas)."
 ---
 
 # monday Workflow Architect (design → build)
@@ -285,25 +285,42 @@ rather than improvising queries against them.
 2. **`create_workflow`** — creates one empty workflow shell in a workspace and
    returns `workflowObjectId` + `workflowDraftId`. Do this once per new flow you
    decomposed in the design.
-3. **`invoke_workflow_expert`** — the actual builder. It works on **one workflow
-   at a time** and takes plain-language instructions ("add a trigger for when
-   status changes to Done", "add an if/else branch on priority", "add an action
-   that notifies the assignee"). It resolves board/column/people/channel names to
-   IDs itself — pass resources the way the user or your design doc named them, and
-   pass along any ID you already have to save it a lookup. Build **incrementally,
-   one block or step at a time**, checking the result as you go, rather than
-   describing an entire multi-branch flow in a single prompt — the tool is
-   designed for iterative construction, and large one-shot instructions are where
-   it's most likely to misplace a branch.
-4. **`validate_workflow`** — call after structural changes and before proposing a
-   publish. Returns an `issues` array; empty means fully configured. Use this
-   instead of eyeballing the canvas.
-5. **`publish_workflow`** — promotes draft to live and (by default) activates it.
-   It validates internally too and will hand back issues instead of publishing if
-   something's unresolved. **Get explicit approval before calling this for a
-   demo or client workspace** — `shouldActivate` defaults to true, meaning it goes
-   live immediately unless you say otherwise, and that's an irreversible-feeling,
-   externally-visible action the same way publishing a board build is.
+3. **`invoke_workflow_updater`** — the builder (replaced `invoke_workflow_expert`,
+   which is gone from the MCP as of 2026-11-30). It changes **one workflow draft**
+   from a plain-language request and needs `workflowObjectId` **and**
+   `workflowDraftId`. Write the prompt as **one specific change per numbered
+   line**: the operation (add, remove, change), the target step by number, title
+   or app, where a new step goes (after/before a step, or on a branch), and values
+   by name (board, person, status label, channel) — no IDs needed, and add nothing
+   the user did not ask for. It reads the workflow itself, so don't describe the
+   current state. Handle the result by its `status`:
+   - `applied` — saved. Answer `openQuestions` yourself only if the request
+     already states the answer; otherwise ask the user.
+   - `clarification_needed` — follow the tool's retry rule, or wait for the
+     user's answer and send it with `priorTurnId` set to the result's `turnId`.
+   - `partial` — saved but not ready (`validationIssues`) or some fields not saved
+     (`notSavedFields`). Never report it as done; name what is missing. One retry
+     only, and only with new information; after that the user sets the field in
+     the step panel.
+   - `failed` — stop, don't retry (with `write_unknown` the change may be saved).
+   - Accounts: never guess one. Ask the user to pick from `notPickedAccounts`
+     candidates and resend with `stepCredentials`; if there are none, call the
+     connect-account tool with `accountsToConnect`.
+   Keep requests small (a few numbered changes per call) and check the result
+   before the next call.
+4. **`invoke_workflow_reader`** — read-only questions about ONE workflow: what it
+   does, its steps, how each is configured. Use it to audit an existing workflow
+   or confirm what the updater built. Without `workflowDraftId` it reads your open
+   draft if there is one, else the published version, and says which.
+5. **`validate_workflow`** — call after structural changes and before telling the
+   user it is ready. Returns an `issues` array; empty means fully configured.
+   Without `workflowDraftId` it checks the LIVE version.
+6. **Publishing is not an MCP step.** No publish tool is exposed (checked
+   2026-11-30). Hand over with `get_workflow_editor_link` and let the user publish
+   in the editor. Say so plainly; never claim a workflow is live.
+7. **`manage_workflow_permissions`** — only when the user asks who can access the
+   workflow: list, add, set role (editor / viewer), remove, transfer ownership
+   (needs an explicit confirm).
 
 ## Classic Automations use a separate, simpler pair
 
@@ -321,22 +338,24 @@ rather than improvising queries against them.
 
 - **`run_workflow_once`**, **`get_workflow_run_once_status`**,
   **`stop_workflow_run_once`**, **`get_run_once_trigger_entities`** - test-run
-  tooling for a workflow (the last one presumably lists candidate trigger
-  entities). Behaviour not yet verified by this skill; confirm the schema and do
-  a harmless dry test before relying on it, and never run against live client
-  data without approval.
+  tooling. Poll status at most twice per run; `isTerminal: false` is not a
+  failure, and `waiting` means parked on a wait step (don't poll again). Not yet
+  exercised end to end by this skill: read the schema, do a harmless dry test
+  first, and never run against live client data without approval.
 - **`get_workflow_editor_link`** - creates the editor link plus a short handoff
   summary shown in the editor chat. Call it after the last change to a workflow;
   never hand-write a workflow URL.
-- The developer docs also list an "Update Workflow" MCP tool that this connection
-  did not expose (2026-10-23); `invoke_workflow_expert` is what edits workflows here.
+- Tool history: `invoke_workflow_expert` (the builder until Nov 2026) and
+  `publish_workflow` are no longer exposed. If either reappears, or the updater
+  is missing, check the live tool list before following these steps.
 
 ## Build sequence
 
-`create_workflow` → `invoke_workflow_expert` (repeat per block, checking in) →
-`validate_workflow` → fix any issues → `validate_workflow` again → optionally a
-run-once test on the draft → **explicit approval** → `publish_workflow` →
-`get_workflow_editor_link` for the handoff.
+`create_workflow` → `invoke_workflow_updater` (small numbered requests, checking
+each result's status) → `validate_workflow` → fix any issues →
+`validate_workflow` again → optionally `invoke_workflow_reader` to confirm and a
+run-once test on the draft (with approval) → `get_workflow_editor_link` for the
+handoff → the user publishes in the editor.
 
 ## Don't confuse with: CRM sequences
 
@@ -355,7 +374,7 @@ through this skill's tools.
   blocks. If a client wants a block that isn't in the catalog
   (`references/blocks-catalog.md`), say plainly that it needs a custom app block
   built and scoped as its own development effort — don't try to fake it by
-  contorting `invoke_workflow_expert` into approximating a block that doesn't
+  contorting `invoke_workflow_updater` into approximating a block that doesn't
   exist.
 - Treat every number in `references/limits-and-failure-modes.md` as **last-known-
   good, not current** — verify tier limits, add-on pricing, and AI credit costs
@@ -366,7 +385,7 @@ through this skill's tools.
   the internal `#ask-ai-workflows` channel (grade D: colleagues' reports, many
   unanswered). They are marked *reported*; treat them as risks to test for, not as
   confirmed product behaviour, and say so to clients.
-- If `validate_workflow` or `invoke_workflow_expert` surfaces a limitation you
+- If `validate_workflow` or `invoke_workflow_updater` surfaces a limitation you
   didn't expect, report it plainly rather than working around it silently — a
   workaround that isn't disclosed becomes your problem at go-live, not theirs.
 

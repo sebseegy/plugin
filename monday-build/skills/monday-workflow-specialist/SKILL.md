@@ -137,11 +137,11 @@ Answering these first turns "just write me some Code" into a scoped, handover-sa
 ## Step 4 - Build sequence (delegates to monday-workflow-architect Part B)
 
 1. Capture ONE real payload from the sender. Never map from memory.
-2. Create the shell and trigger via MCP (`create_workflow`, `invoke_workflow_expert`). The expert tool cannot set the Code editor (requires-schema-override, A).
+2. Create the shell and trigger via MCP (`create_workflow`, `invoke_workflow_updater`; the old `invoke_workflow_expert` is gone as of 2026-11-30). The old expert tool could not set the Code editor (requires-schema-override, A); not re-tested with the updater, so expect to paste code in the step panel.
 3. User pastes Code as a FULL file, declares inputs/outputs in UI, saves. Inputs bound from an earlier block auto-name as `<source field label>_<step number>` (e.g. a "Board ID" field from step 1 -> `board_id_1`); if the source label has no Latin/English characters the name falls back to a generic `input_1`, `input_2`... (B, uploaded Code Block guide, authorship/date not independently confirmed - ledger #23). Rename to something readable if you prefer; corrects the earlier `code_output_<field>` guess.
 4. Test Code in the editor with the captured payload plus negative cases. The editor Run hits live data.
 5. Add conditions and notify blocks only after Code outputs are saved.
-6. `validate_workflow`, then explicit approval before `publish_workflow`. Omitting `workflowDraftId` addresses the LIVE version.
+6. `validate_workflow`, then hand over with `get_workflow_editor_link`; the user publishes in the editor (no publish tool is exposed, 2026-11-30). Omitting `workflowDraftId` addresses the LIVE version.
 7. Post-publish: send one real event, read Run history, confirm Output, record the editor link via `get_workflow_editor_link`.
 
 ## Output format when advising

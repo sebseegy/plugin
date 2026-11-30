@@ -25,10 +25,14 @@ on an Enterprise service trial) and flag-gated blocks were reported the same wee
 | AI classify + route | Categorize with AI (124966296) then if text matches (123665702, switch) or Smart condition (13698140) | action + switch / condition | Categorize does not branch by itself |
 | Delay | Wait for duration (10380177) | wait-trigger | routes triggered / ttlExpired |
 | Loop | loopEnter / loopExit pair over a collection (e.g. Get all items 121568574) | loop markers | Not a standalone block; planner leaves the body to be configured by hand |
+| Loop limits | - | - | The loop engine has no iteration limit; only the "Get all..." blocks are capped at 500 entities. For more, a Code block fetcher can feed the loop's list (owner post 3 Nov 2026, grade B) |
 | REST call | HTTP request and API call (15947681) | action | |
 | MCP | Run any MCP action (22629575); also Run any monday / GitHub / Slack action (MCP) | action | |
 | Custom code | Code (23557427) | action | |
-| Human approval | Send email and wait for response - Gmail (123941304), Outlook (124356611) | wait-trigger | **No Slack block**; Aug note says Teams has one; board digest 22 Nov 2026 says the Human Approval block supports MS Teams and approvers need no monday seat (grade C, unverified) |
+| Human approval | Send email and wait for response - Gmail (123941304), Outlook (124356611); MS Teams approval (owner post 3 Nov 2026, grade B, block id not captured) | wait-trigger | **No Slack block**. Teams works like the email option; the approver needs no monday seat |
+| Branch on any earlier value | If conditions are met (owner post 10 Nov 2026, grade B; id not captured) | condition | Value + operator + compare-to, Yes/No routes, And/Or between conditions; text, numbers, dates, hours, checkboxes, lists |
+| Subitems | When subitem update created (trigger); Wait until column changes / status changes to / update is created (waits); Get all connected items of a subitem (announced 22 Nov 2026) | trigger / wait / action | Owner posts 3 and 22 Nov 2026, grade B. Workflow Builder only, not classic automations yet |
+| Notetaker | When Notetaker meeting summary is ready | trigger | Outputs: summary and action items. Fires only if a summary exists; mobile in-person recordings fire triggers since 9 Nov 2026 (grade B) |
 | Two boards, one workflow | Not possible | - | One root trigger, one board |
 
 Block kinds and outgoing routes: trigger (direct) · wait-trigger (triggered, ttlExpired) ·

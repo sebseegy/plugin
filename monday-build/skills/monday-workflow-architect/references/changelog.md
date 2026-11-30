@@ -13,7 +13,11 @@ share one claims ledger (`weekly-pulse/references/audit/claims.csv`).
 
 ## 2026-11-16 to 2026-11-30
 
-- **MCP tool change (grade A, seen live 2026-11-30)** — `invoke_workflow_expert` is no longer in the monday MCP tool list. `invoke_workflow_reader`, `invoke_workflow_updater` and `manage_workflow_permissions` appeared. SKILL.md still names `invoke_workflow_expert` as the builder (7 mentions across architect and specialist) — body not yet changed because the new tools' behaviour has not been tested. Check the live tool list before following the build steps.
+- **MCP tool change (grade A, schemas read 2026-11-30) - SKILL.md Part B rewritten** — `invoke_workflow_expert` and `publish_workflow` are gone. New: `invoke_workflow_updater` (changes one draft from numbered plain-language requests; structured statuses applied / clarification_needed / partial / failed; account picking via stepCredentials), `invoke_workflow_reader` (read-only questions about one workflow), `manage_workflow_permissions` (owner / editor / viewer sharing, like a board). Publishing now happens in the editor after `get_workflow_editor_link`. The updater has not been exercised on a real build yet.
+- **Auto-fix of broken steps (owner post 25 Nov, grade B)** — changing a step, or duplicating a workflow and switching the trigger board to one with the same structure, now auto-repairs dependent steps and shows the fixes. Makes "duplicate per board" cheaper; one trigger / one board per workflow still stands (multi-board trigger ask of 23 Nov in #ask-ai-workflows is unanswered).
+  Source: https://monday.slack.com/archives/C0BG0BT74G1/p1795611654392609
+- **Owner posts confirm the digest items below (now grade B)** — If conditions are met (10 Nov), Human approval via MS Teams (3 Nov), subitem parity (3 Nov), loop "Max 500" label (3 Nov: only "Get all..." blocks cap at 500), Notetaker summary trigger (17 Nov), batch-action warning at 100+ items / 100+ automations (17 Nov), Every Time Period options (22 Nov, gradual release), per-block feedback in product (22 Nov), "Get all connected items of a subitem" block (22 Nov).
+  Source: #ai-workflows-product-updates (C0BG0BT74G1), #partners-workflows-updates https://monday.slack.com/archives/C084VE8H0KU/p1795085112299659
 - **If block with fixed conditions — Released, all tiers** (grade C, Release Board card as source).
   Source: board https://monday.monday.com/boards/18411697232/pulses/13590745400
 - **Human Approval via MS Teams — Released** — approvers need no monday seat (grade C).

@@ -1,0 +1,10 @@
+{
+  "name": "internal-pm",
+  "version": "0.1.0",
+  "description": "Basti's own work management: weekly client review (Friday board updates and manager 1:1 prep), plus the deepen and debrief thinking tools.",
+  "homepage": "https://github.com/sebseegy/plugin",
+  "author": {
+    "name": "Sebastian Seegy",
+    "email": "sebastianse@monday.com"
+  }
+}

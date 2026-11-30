@@ -1,0 +1,10 @@
+{
+  "name": "client-delivery",
+  "version": "2.0.0",
+  "description": "Run a client engagement end to end: project setup and context, handover, kickoff, discovery, solution card and build plan, UAT, go/no-go, hypercare, closure, call prep, follow-ups, status and client-ready documents.",
+  "homepage": "https://github.com/sebseegy/plugin",
+  "author": {
+    "name": "Sebastian Seegy",
+    "email": "sebastianse@monday.com"
+  }
+}

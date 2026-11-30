@@ -1,0 +1,10 @@
+{
+  "name": "monday-build",
+  "version": "2.0.0",
+  "description": "Build on monday.com: board architecture, formulas, workflows, agents, Sidekick, AI columns, Vibe apps (prompting, MCP builds, design passes), scoping and AI advice - plus the two-weekly claim audit that keeps the product facts current.",
+  "homepage": "https://github.com/sebseegy/plugin",
+  "author": {
+    "name": "Sebastian Seegy",
+    "email": "sebastianse@monday.com"
+  }
+}

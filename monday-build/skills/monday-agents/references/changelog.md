@@ -6,6 +6,20 @@ trigger types, skill additions, org-sharing changes, and any confirmed bugs or
 regressions that affect agent reliability. For platform incidents that cut across
 all AI features, see `../monday-scaling-watch/references/changelog.md`.
 
+## 2026-11-30 to 2026-12-01
+
+Owner post (grade B) plus board digests (grade C, unverified).
+
+- **Chats and activity: Expand view and mark read/unread (B)** — One table of every run with trigger, credits used and time; search, filter, rename or delete own chats; flag runs as unread. Useful for per-run credit checks.
+  Source: Meira Wislovsky, #ai-agents-product-updates, 30 Nov 2026
+- **Human-in-the-loop approval cards render in Slack (C, unverified)** — Approve/reject an agent's sensitive action from the Slack thread.
+  Source: board https://monday.monday.com/boards/18411697232/pulses/13652506049 (cites #ai-agents-product-updates)
+- **Workspace 2.0 features for all agents, not only workspace agents (C, unverified)** — Release Board card says fully released in November.
+  Source: board https://monday.monday.com/boards/18411697232/pulses/13667955411
+- **Ownership transfer — tier unclear (C, unverified)** — A 25 Nov digest says it is rolling out to Enterprise; the 9–16 Nov entry below says admins on all tiers. Check the account before promising it.
+  Source: board https://monday.monday.com/boards/18411697232/pulses/13637854937
+- **MCP baseline (A)** — Agent tools in the monday MCP as of 2026-12-01: create_agent, manage_agent (create, get, update, delete, activate, deactivate, run), manage_agent_jobs / _knowledge / _skills / _tools / _triggers, list_agents_in_account (with credits used), agent_catalog, connect_external_agent. Built-in tools selectable: notetaker, web_search, browser_agent, image_generation, kremer, bigbrain.
+
 ## 2026-11-16 to 2026-11-30
 
 Slack Q&A (grade D, unverified).

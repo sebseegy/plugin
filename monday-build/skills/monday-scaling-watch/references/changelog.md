@@ -7,6 +7,11 @@ about for a short window after they happen, fed automatically by
 fast — check current status before repeating a claim from this file if it's
 more than a few weeks old.
 
+## 2026-11-30 to 2026-12-01
+
+- **⚠️ Upgrade popup shown for features the plan already includes (C, unverified)** — Rare, also on Enterprise; no ETA. Dismiss and retry; it is not a plan limit.
+  Source: board https://monday.monday.com/boards/18411697232/pulses/13652513877
+
 ## 2026-10-12 to 2026-10-19
 
 - **⚠️ Agent credit display discrepancy (fix in progress)** — My Agents view under-counted credits (one ID key after mid-cycle backend switch); Admin view correct.

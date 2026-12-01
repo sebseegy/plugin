@@ -11,6 +11,18 @@ triage - see `monday-workflow-specialist/references/changelog.md` and its
 `evidence-ledger.md`. Both changelogs are fed by the same weekly-pulse run and
 share one claims ledger (`weekly-pulse/references/audit/claims.csv`).
 
+## 2026-11-30 to 2026-12-01
+
+MCP tool list (grade A), owner post (grade B), board digests (grade C).
+
+- **Roles: Owner, Editor, Viewer (A + B)** — Each workflow has one Owner who controls access, Editors who can change it, Viewers who can only look; ownership can be transferred. Available through MCP `manage_workflow_permissions` (list, add, set_role, remove, transfer_ownership). Owner says no regression against the old model. Whether this changes the "creator is the single point of failure" behaviour is not confirmed.
+  Source: Ziv Pitshon https://monday.slack.com/archives/C050HR7DV46/p1795522873563839 ; doc https://monday.monday.com/docs/18441314929 (not read) ; monday MCP tool list 2026-12-01
+- **Active-workflow caps re-checked (B)** — Standard 3, Pro 20, Enterprise 250 per the AI Credits article; "Get started with AI workflows" says Pro and Enterprise only, so Standard is unclear. 200 blocks per workflow still stated.
+  Source: support.monday.com/hc/en-us/articles/29544502265746 ; .../11065311570066 (no modified dates visible)
+- **MCP workflow tools unchanged since 30 Nov (A)** — updater, reader, create, validate, run-once, editor link, permissions; still no publish tool.
+- **Sticky notes on the canvas — Released, all tiers (C)**; **AI section in the block menu — Released 26 Nov (C)**.
+  Source: board https://monday.monday.com/boards/18411697232/pulses/13652506591 ; https://monday.monday.com/boards/18411697232/pulses/13667955346
+
 ## 2026-11-16 to 2026-11-30
 
 - **MCP tool change (grade A, schemas read 2026-11-30) - SKILL.md Part B rewritten** — `invoke_workflow_expert` and `publish_workflow` are gone. New: `invoke_workflow_updater` (changes one draft from numbered plain-language requests; structured statuses applied / clarification_needed / partial / failed; account picking via stepCredentials), `invoke_workflow_reader` (read-only questions about one workflow), `manage_workflow_permissions` (owner / editor / viewer sharing, like a board). Publishing now happens in the editor after `get_workflow_editor_link`. The updater has not been exercised on a real build yet.

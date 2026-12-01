@@ -19,3 +19,14 @@ Evidence: B - support 28451758349842.
 
 ## Status 2026-11-30
 P1 and P2 are superseded: the Credits and Permissions rows were rewritten directly on Basti's instruction (v1.6.4) using the Nov 2026 Vibe FAQ, with both sides of each conflict stated. See changelog 2026-11-16 to 2026-11-30 and claims C002, C006, C041.
+
+## 2026-12-01 - new patch (awaiting approval; NOT applied)
+
+### P4 - "No background jobs" row (SKILL.md ~L157) [C070]
+Old: `| No background jobs | Apps run only while someone has them open; board-triggered work belongs in monday automations |`
+New: `| Background jobs (limited rollout) | By default apps run only while someone has them open. Background apps (scheduled reports, Gmail/Outlook sends with nobody in the app) are rolling out to first customers from 29 Nov 2026 and are enabled per account on request via #ask-vibe-ai - not GA, credit cost not published. Until it is confirmed on the account, keep board-triggered and scheduled work in monday automations/workflows |`
+Evidence: B - Niv Yahav (Vibe PM) https://monday.slack.com/archives/C094ZQJJ8GH/p1795944378523359 ; Or Ron https://monday.slack.com/archives/C094ZQJJ8GH/p1796024261903739. One owner team, no support article: the limitation is softened, not reversed.
+
+### No patch needed
+- Connected boards row (C007): now verified B (owner post 30 Nov: Starter 5 / Growth 20); current wording already matches.
+- Permissions row (C002, C067): integrations toggle confirmed by owner (Administration > AI governance > AI permissions > monday Vibe > "Allow integrations in Vibe apps"); vendor restriction and viewer access still conflicted - keep both-sides wording.

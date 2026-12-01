@@ -19,3 +19,17 @@ Evidence: B - support 37168858812306.
 
 ## Do NOT change yet
 - Board limit text "5 on 10-app, 20 on Growth" (C007): unresolved conflict between support articles; internal packaging SOT supports the current wording.
+
+## 2026-12-01 - new patches (awaiting approval; NOT applied)
+Evidence: A - monday MCP tool list read 2026-12-01 (snapshots/monday-mcp-tools.txt). Tools not exercised on a real app; test on a throwaway app first (queue 38).
+
+### P5 - Duplicate for another client / board set (~L266) [C072]
+Old: `- **Duplicate for another client / board set** → UI only (Duplicate → connect new ...`
+New: `- **Duplicate for another client / board set** → vibe_duplicate(app_id, name, workspace_id, replacement_board_ids) behind the same approval gate as vibe_create; fall back to the UI (Duplicate → connect new boards) if the call fails.`
+
+### P6 - Editors (~L255) [C072, C033]
+Old: `Ownership transfer to the client and adding client editors happen in the UI.`
+New: `Ownership transfer to the client happens in the UI. Client editors can be added with vibe_collaborators(action add, role EDITOR, user_id) after approval, or in the UI.`
+
+### P7 - Frontmatter tool list (L3)
+Add `vibe_duplicate, vibe_collaborators, vibe_delete` to the listed tools. vibe_delete stays behind an explicit approval gate (irreversible).

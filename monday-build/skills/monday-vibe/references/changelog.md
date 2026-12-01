@@ -6,6 +6,21 @@ covers what weekly-pulse has caught so far, so still confirm anything
 stakes-sensitive against support.monday.com and Slack per the main skill
 instructions.
 
+## 2026-11-30 to 2026-12-01
+
+Owner posts in #ask-vibe-ai (grade B) and the monday MCP tool list (grade A). Support articles re-fetched where reachable; none shows a modified date.
+
+- **Background apps — rolling out to first customers (B, limited)** — Apps can run in the background with nobody in them: scheduled reports, weekly snapshots, Gmail/Outlook notifications. Enabled per account on request to the Vibe team; not GA, no support article, credit cost not published. This contradicts the "No background jobs" row in SKILL.md and the "Not supported: background or scheduled sync" line below — patch proposed, not applied.
+  Source: Niv Yahav https://monday.slack.com/archives/C094ZQJJ8GH/p1795944378523359 ; board https://monday.monday.com/boards/18411697232/pulses/13671448197
+- **Packaging confirmed by owner (B)** — Starter $100/month: 10 published apps, 5 connected boards per app. Growth $250/month: 25 apps, 20 boards per app, public apps and viewer access. Credits $0.01 each; showing and updating board data is free. Resolves the 5-vs-20 question (C007). Viewer access: the support article still says viewers can't open apps that show board data — conflict stays open (C002).
+  Source: Or Ron https://monday.slack.com/archives/C094ZQJJ8GH/p1796037574454799
+- **Integrations (B)** — An Outlook send from an app is an integration run, 1 AI credit per run; mail goes from the mailbox connected when the integration was added and can be switched to a shared mailbox. Admins can switch integrations off under Administration → AI governance → AI permissions → monday Vibe ("Allow integrations in Vibe apps"). Restricting the AI vendor is still unconfirmed.
+  Source: Or Ron https://monday.slack.com/archives/C094ZQJJ8GH/p1796024261903739
+- **External users — announced, not live (B)** — Inviting external users to an app without a monday seat, 600 credits per user per month, "is coming". No date.
+- **Correction to the entry below: renaming (A)** — The monday MCP exposes `vibe_rename`, so "renaming an app: not supported" (FAQ) is wrong at least for MCP. The MCP also exposes `vibe_duplicate` (with replacement boards and target workspace), `vibe_collaborators` (add/remove editors) and `vibe_delete`. Not exercised on a real app yet.
+  Source: monday MCP tool list, read 2026-12-01
+- **Support article check** — "Get started" still says 5 boards and viewers can't open apps; "best practices" says twenty boards and 5,000 import rows. Four other Vibe articles could not be fetched this run.
+
 ## 2026-11-16 to 2026-11-30
 
 Vibe FAQ rerun (owner-maintained doc, single source — treat as unverified until a second source agrees) plus board/Slack digests (grade C/D).

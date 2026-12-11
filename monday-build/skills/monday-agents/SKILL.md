@@ -50,6 +50,7 @@ agent that does what they want.
 ## Recent capabilities to know (board/Slack digests, Nov 2026 — unverified; confirm against the Release Board before promising)
 
 - **Proactive agents:** each working day at 9:00 the agent reviews yesterday's activity and sends short action cards; nothing runs until the user approves; each suggestion type can be set to ask / run automatically / stop suggesting.
+- **Safe by default (owner post, 9 Dec 2026, grade B):** agents ask for approval before creating, editing or deleting anything in external platforms (Gmail, Slack, MCP tools); reads run without a prompt; users can switch this off. Use it as the first answer to "will the agent send things on its own?"
 - **Agent City:** directory to browse, preview and install pre-built agents — the low-effort entry for hesitant clients.
 - **New connectors:** Google Gemini, TikTok Ads, Slack.
 - **MCP-created workflows:** an agent that builds a workflow hands it to the user with a card and opens the automation page.

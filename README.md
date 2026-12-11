@@ -41,7 +41,7 @@ Full list of all skills with one line each: [docs/SKILL-INDEX.md](docs/SKILL-IND
 
 See the tables in `monday-build/skills/monday-build-help/SKILL.md`. Short version:
 
-- **Decide:** `monday-solution-architect` (answer a how-to), `monday-solution-architecture` (design boards), `monday-ai-advisor` / `monday-ai-suggester` (which AI), `monday-scaling-watch` (limits).
+- **Decide:** `monday-solution-architect` (answer a how-to), `monday-solution-architecture` (design boards), `monday-ai-advisor` / `monday-ai-suggester` (which AI), `monday-scaling-watch` (limits), `monday-mls-advisor` (multi-level subitems or not).
 - **Build:** `monday-formulas`, `monday-workflow-architect`, `monday-workflow-specialist`, `monday-agents`, `monday-sidekick`, `monday-ai-columns`, `monday-build-replicator`, `monday-dev-center`.
 - **Vibe:** `monday-vibe` (prompt only), `monday-vibe-builder` (via MCP), `vibe-board-builder` (multi-board, client), `vibe-prompt-injection` (change an existing app), then the design passes `vibe-design-direction` → `vibe-screen-review` → `vibe-motion-pass` → `vibe-mobile-pass` → `vibe-break-test`.
 - **Document:** `monday-build-docs`.

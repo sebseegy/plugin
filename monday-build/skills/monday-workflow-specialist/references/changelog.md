@@ -3,6 +3,12 @@
 Newest first. Fed by weekly-pulse for advanced-block changes (webhook, Code, HTTP, MCP, JSON, loops, manual trigger).
 For general Workflow Builder / Automations releases outside advanced blocks (tiers, limits, native triggers/conditions, AI blocks, build sequence) see `monday-workflow-architect/references/changelog.md` - the two changelogs together are the full release feed; claims for both skills share one ledger at `weekly-pulse/references/audit/claims.csv`.
 
+## 2026-12-01 to 2026-12-11 - weekly-pulse (manual run)
+- Code block: API usage now scoped and metered, so Editors (not only owners) can edit code blocks (C, unverified - board https://monday.monday.com/boards/18411697232/pulses/13728277836; ledger C081).
+- JSON Parser block fully released to all tiers (C, unverified - board https://monday.monday.com/boards/18411697232/pulses/13724965084). Relevant to C056 (parsing webhook bodies); still untested.
+- Loop (iterator) blocks: gradual release to customers from 7 Dec, blocks inside loops last (C, conflicting status - board https://monday.monday.com/boards/18411697232/pulses/13704303946; ledger C079). No change to C062 (no iteration cap).
+- Roles: Owner/Editor/Viewer and ownership transfer documented in support 41314631661586 (B) - the code-block attribution question (C061) now depends on who owns the workflow after a transfer; still open.
+
 ## 2026-11-11 - Step 1b intake gate, Code block fact corrections, #ai-workflows-product-updates sweep
 - Added "Step 1b - Code intake" gate (12-question checklist) before any Code block is written.
 - Corrected input auto-naming claim (was `code_output_<field>`, now `<field label>_<step number>`, fallback `input_1` for non-Latin labels, B - ledger #23) in SKILL.md and code-block-cookbook.md.

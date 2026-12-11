@@ -6,6 +6,23 @@ covers what weekly-pulse has caught so far, so still confirm anything
 stakes-sensitive against support.monday.com and Slack per the main skill
 instructions.
 
+## 2026-12-01 to 2026-12-11
+
+Owner posts (B), the monday MCP tool list (A), board digests (C, unverified) and bot answers in #ask-vibe-ai (D, unverified).
+
+- **MCP can now edit app code (A)** — New tools `vibe_edit_code` (search/replace edits, full files and deletes under `src/generated/`; lint, typecheck and a security review run before build and deploy; a rejected save changes nothing) and `vibe_answer` (answer the questions a build is waiting on). `vibe_get` returns the code hash to edit against. Contradicts "MCP cannot read/edit app code" in monday-vibe-builder; patch proposed, not applied. Not exercised on a real app yet.
+  Source: monday MCP tool list, read 2026-12-11
+- **External users — dates from owner (B)** — Invite people outside the account to an app: authentication beta expected the week of 14 Dec, data scoping and SSO early Q1 2027. Digests put the price at ~600 credits per user per month. Today a login-based portal still needs guests invited to the app and all its boards; public apps share one password and show everyone the same data.
+  Source: Or Ron https://monday.slack.com/archives/C094ZQJJ8GH/p1796853095058609 ; https://monday.slack.com/archives/C094ZQJJ8GH/p1796851681466239
+- **Notifications to Slack and WhatsApp (C, unverified)** — Scheduled (digests, threshold alerts) and event-driven notifications; subscribers opt in from the bell icon. Board status: Released.
+  Source: board https://monday.monday.com/boards/18411697232/pulses/13693985866
+- **AI blocks in apps share the AI Workflow credit bucket (C, unverified)** — No separate Vibe AI allocation. Board status: Released, all tiers.
+  Source: board https://monday.monday.com/boards/18411697232/pulses/13704295121
+- **Background apps — still Beta, first customers (C)** — No change since the 30 Nov owner posts.
+  Source: board https://monday.monday.com/boards/18411697232/pulses/13671448197
+- **Q&A, unverified (D)** — The Vibe label can be hidden from app settings on Growth (Or Ron); the "Sent by vibe app" email footer was just added and has no off switch yet. Changes an app makes to board data run as the signed-in user and appear in the board activity log; there is no Vibe-specific activity log or app version history. Buying the Vibe add-on with AI credits (10 apps = 10,000 credits/month) failed self-serve for a Pro account; eligibility on Pro is unconfirmed. BAA/PHI coverage and audit-log coverage of Vibe actions: no answer.
+  Source: #ask-vibe-ai, 7–10 Dec 2026
+
 ## 2026-11-30 to 2026-12-01
 
 Owner posts in #ask-vibe-ai (grade B) and the monday MCP tool list (grade A). Support articles re-fetched where reachable; none shows a modified date.

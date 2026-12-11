@@ -7,6 +7,27 @@ cross-board capabilities, integration releases, and anything that changes how
 a solution should be architected — including features that lift previous
 workarounds or constraints.
 
+## 2026-12-01 to 2026-12-11
+
+Enablement and support (B) where noted; digests (C, unverified) otherwise.
+
+- **Views Management — full release (B)** — View creators and board owners set who can see a view and who can edit its setup (public, specific members, only me). Up to 100 public views per board; private/restricted views have their own limit. Replaces the Alpha entry of 19 Oct.
+  Source: #cco-enablement-updates 3 Dec ; https://monday.monday.com/boards/9970212055/pulses/13706757069
+- **Item page views work like board views (B)** — Reorder, duplicate, pin, hide; Pin replaces Favorites/Default and only board owners pin (applies to everyone); Manage view sets see/customize access; Updates, Activity Log and Files tabs can be pinned/reordered/hidden but not renamed or deleted. Each tab has its own URL (C).
+  Source: https://support.monday.com/hc/en-us/articles/41302171908242-The-Item-Page ; https://monday.slack.com/archives/CJWBFTNTU/p1796925104249419
+- **Item view edit-vs-view permissions (C)** — Parity with board views.
+  Source: board https://monday.monday.com/boards/18411697232/pulses/13683005580
+- **Rollup supports dropdown and person columns (C, gradual, Pro+)** — Full release expected Dec 2026; widens cross-board reporting.
+  Source: board https://monday.monday.com/boards/18411697232/pulses/13739464675
+- **Managed templates sync automations to instances (C, Enterprise)** — Removes per-instance re-creation.
+  Source: board https://monday.monday.com/boards/18411697232/pulses/13683030713
+- **Portfolio & Dashboard at Scale beta (C)** — Item-level widgets (Workload, Gantt, Timeline), chart/battery drill-down, mirror columns, duplicate a regular portfolio into a scale portfolio.
+  Source: board https://monday.monday.com/boards/18411697232/pulses/13704301924
+- **WhatsApp Business in monday CRM (B, beta)** — Read-only sync of chats to the contact/lead/deal timeline; each rep connects their own number.
+  Source: https://support.monday.com/hc/en-us/articles/41299317662866-WhatsApp-integration-in-monday-CRM
+- **Standalone files in the workspace left pane (C, internal only)** — Not client-facing yet.
+  Source: board https://monday.monday.com/boards/18411697232/pulses/13728277296
+
 ## 2026-11-30 to 2026-12-01
 
 Owner announcement (grade B) and board digests (grade C, unverified).

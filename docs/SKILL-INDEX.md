@@ -20,6 +20,7 @@
 | `monday-build:monday-dev-center` | Work on a live monday.com CLIENT account through the Developer Center (API playground). |
 | `monday-build:monday-formulas` | Write, fix, and explain monday.com Formula column formulas using only officially supported functions. |
 | `monday-build:monday-magic-prompt-architect` | Generates production-ready Monday Magic prompts from a client use-case description. |
+| `monday-build:monday-mls-advisor` | Decides whether a client really needs multi-level subitems, what they gain and lose, and which alternative architecture meets the same goal; drafts the client recommendation. |
 | `monday-build:monday-scaling-watch` | Reference knowledge of monday.com's scaling limits and scale initiatives, PLUS a Slack workflow that checks whether any of it has changed. |
 | `monday-build:monday-scoping` | Scopes monday.com implementation work — runs discovery and turns the answers into a client-ready scope spec with workstreams, phasing, and effort estimates. |
 | `monday-build:monday-sidekick` | Runs a structured interview with the consultant and produces an optimized monday.com Sidekick instruction prompt — specific, grounded in the board context, and ready... |

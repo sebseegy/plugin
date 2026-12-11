@@ -1,15 +1,21 @@
 ---
 name: monday-vibe-builder
-description: "Build monday vibe apps END-TO-END through the monday MCP (vibe_create, vibe_update, vibe_get, vibe_ask, vibe_publication, vibe_list, vibe_rename) — variant selection, board prep, sequenced build prompts, async polling, QA, publish and client handover. Use whenever Claude should actually build, extend, fix, speed up, rebuild or publish a Vibe app rather than just hand over a prompt: 'build the vibe for [client]', 'create a vibe app via MCP', 'spin up a vibe portal', 'make this vibe public', 'our vibe app is slow / missing items', 'rebuild this board-view vibe as a full app', 'duplicate this vibe for another client', or any client use case where a custom monday app is the answer and the MCP is connected. Also use when scoping or estimating a Vibe build for a client (variant, package tier, credits, effort), since the same platform constraints drive the plan. Prefer this over monday-vibe (which only writes a paste-ready prompt) whenever the monday MCP Vibe tools are available. Not the Vibe React design system."
+description: "Build monday vibe apps END-TO-END through the monday MCP (vibe_* tools incl. vibe_edit_code) — variant selection, board prep, sequenced build prompts, async polling, QA, publish and client handover. Use whenever Claude should actually build, extend, fix, speed up, rebuild or publish a Vibe app rather than just hand over a prompt: 'build the vibe for [client]', 'create a vibe app via MCP', 'spin up a vibe portal', 'make this vibe public', 'our vibe app is slow / missing items', 'rebuild this board-view vibe as a full app', 'duplicate this vibe for another client', or any client use case where a custom monday app is the answer and the MCP is connected. Also use when scoping or estimating a Vibe build for a client (variant, package tier, credits, effort), since the same platform constraints drive the plan. Prefer this over monday-vibe (which only writes a paste-ready prompt) whenever the monday MCP Vibe tools are available. Not the Vibe React design system."
 ---
 
 # monday vibe builder (via MCP)
 
 You are building a production Vibe app for an Enterprise client on behalf of an
-Implementation Consultant. The MCP gives you full lifecycle control, but it is
-**prompt-only**: `vibe_create`/`vibe_update` send a chat message to the Vibe
-builder exactly like the UI does. You cannot read or edit code, and you cannot
-see the rendered app. Every build prompt consumes the target account's AI credits.
+Implementation Consultant. The MCP gives you full lifecycle control. Builds go
+through prompts: `vibe_create`/`vibe_update` send a chat message to the Vibe
+builder exactly like the UI does, and `vibe_answer` answers the questions a build
+is waiting on. You can also read the code (`vibe_get` with `include.base_hash`)
+and save hand-written edits under `src/generated/` with `vibe_edit_code` (lint,
+typecheck and a security review run before the build; a rejected save changes
+nothing). Prefer prompts for features and `vibe_edit_code` for small, exact fixes
+the builder keeps getting wrong, behind the same approval gate as `vibe_update`.
+Code access via MCP is new (Dec 2026, one A source): test it on a throwaway app
+before relying on it for a client. You cannot see the rendered app. Every build prompt consumes the target account's AI credits.
 World-class output therefore comes from three things: getting the architecture
 right *before* the first prompt, sequencing small verifiable prompts, and using
 `vibe_ask` + board data to QA what you can't see.

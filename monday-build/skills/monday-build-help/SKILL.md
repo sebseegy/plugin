@@ -19,6 +19,7 @@ If two fit, name the first one to run and say when the second takes over.
 | AI is in scope as a package: tier, discovery questions, objections | `aitp-advisor` |
 | You need workstreams, phasing and an effort estimate | `monday-scoping` |
 | Will it hold at this volume? Limits, scale risks | `monday-scaling-watch` |
+| Client wants multi-level subitems / a deep WBS: do they need it, and what's the alternative? | `monday-mls-advisor` |
 
 ## 2. Build it
 

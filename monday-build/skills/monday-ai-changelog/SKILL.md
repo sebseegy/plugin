@@ -28,6 +28,32 @@ something evolved.
 
 ---
 
+## 2026-12-01 to 2026-12-11
+
+Grades: A machine/live, B owner/official, C digest, D chat — C/D unverified. Detail lives in each skill's `references/changelog.md`.
+
+### Agents
+- **Writes need approval by default (B, 9 Dec)** — reads run freely; users can change it.
+- **Agents in Make scenarios (C, Beta)**; add agents from the board prompt (C, Released); Slack thread follow-up setting (C).
+- **⚠️ Enterprise report: AI-permission role restriction not stopping agent creation (D).**
+
+### Workflows / credits
+- **AI in automations repriced by actual AI work (B, 2 Dec)**; roles + ownership transfer documented (B).
+- Loop blocks gradual from 7 Dec (C, conflict); choose LLM per AI block (C, conflict); JSON Parser, persistent drafts, zero-action runs (C, Released).
+
+### Vibe
+- **MCP `vibe_edit_code` and `vibe_answer` (A)** — code edits via MCP now possible.
+- **External users: auth beta mid-Dec, SSO/data scoping Q1 2027 (B).**
+- Slack/WhatsApp notifications (C, Released); AI blocks share the workflow credit bucket (C); background apps still Beta.
+
+### Platform / Enterprise
+- Views Management full release, 100 public views per board (B); item page views like board views (B).
+- Pro: 150 private boards at 2027 renewal for ~6K accounts (B; scope conflict with a digest); Project product on Pro blocked (C, conflict).
+- Enterprise Organisation Hub v1 (C); managed-template automation sync (C, Enterprise); Portfolio at Scale beta upgrades (C).
+
+### Sidekick
+- "Needs you" home (C, internal only).
+
 ## 2026-08-24 to 2026-08-31
 
 ### Sidekick

@@ -6,6 +6,25 @@ trigger types, skill additions, org-sharing changes, and any confirmed bugs or
 regressions that affect agent reliability. For platform incidents that cut across
 all AI features, see `../monday-scaling-watch/references/changelog.md`.
 
+## 2026-12-01 to 2026-12-11
+
+Owner post (B), board digests (C, unverified) and #ask-ai-agents (D, unverified).
+
+- **Safe by default: writes need approval (B)** — Agents now ask before they create, edit or delete anything in external platforms (Gmail, Slack, MCP tools). Reads run without a prompt. Default for all agent integrations; users can change it. Patch proposed for the "Recent capabilities" list in SKILL.md.
+  Source: Rona Neev https://monday.slack.com/archives/C0AR4A570F8/p1796807152329829
+- **Agents run inside Make scenarios (C, Beta)** — A Make scenario fires when someone chats with, @mentions or assigns the agent; the agent replies. Bridge to apps with no native integration.
+  Source: board https://monday.monday.com/boards/18411697232/pulses/13694002557 ; https://community.make.com/t/feature-spotlight-run-monday-com-agents-in-your-make-scenarios/121141
+- **Add agents from the board prompt (C)** — Fully released.
+  Source: board https://monday.monday.com/boards/18411697232/pulses/13724958336
+- **Slack setting: stop picking up untagged thread follow-ups (C)** — Default on (agent keeps replying in threads it joined).
+  Source: board https://monday.monday.com/boards/18411697232/pulses/13739452866
+- **Group chats with people and agents (C, internal only)** — monday.monday only; not client-facing.
+  Source: board https://monday.monday.com/boards/18411697232/pulses/13683005585
+- **Agent inventory and agent activity via API: not for customers (D, unverified)** — `custom_agents` with `include_all_account_agents` exists only in the unstable `dev` API behind a flag that is off for customers; the audit log can't be filtered to agent actions.
+  Source: #ask-ai-agents, 7 Dec 2026
+- **⚠️ Role restriction not enforced (D, unverified)** — An Enterprise customer reports a user whose role is excluded in AI permissions can still create agents. Support ticket route; agents team looped in. Check AI permissions on the account before promising role-based control.
+  Source: #ask-ai-agents, 7 Dec 2026
+
 ## 2026-11-30 to 2026-12-01
 
 Owner post (grade B) plus board digests (grade C, unverified).

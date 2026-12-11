@@ -33,3 +33,17 @@ New: `Ownership transfer to the client happens in the UI. Client editors can be 
 
 ### P7 - Frontmatter tool list (L3)
 Add `vibe_duplicate, vibe_collaborators, vibe_delete` to the listed tools. vibe_delete stays behind an explicit approval gate (irreversible).
+
+## 2026-12-11 - new patch (awaiting approval; NOT applied)
+Evidence: A - monday MCP tool schema read 2026-12-11 (vibe_edit_code, vibe_answer). One source; test on a throwaway app first (queue 40).
+
+### P8 - "prompt-only" framing (L9-12) [C013]
+Old: `The MCP gives you full lifecycle control, but it is **prompt-only**: ... You cannot read or edit code, and you cannot see the rendered app.`
+New: `The MCP gives you full lifecycle control. Builds go through prompts (vibe_create / vibe_update, answer builder questions with vibe_answer), and you can also read the code (vibe_get with include.base_hash) and save hand-written edits under src/generated/ with vibe_edit_code (lint, typecheck and security review run before build; a rejected save changes nothing). You cannot see the rendered app.`
+Keep a rule: prefer prompts for features, vibe_edit_code for small exact fixes the builder keeps getting wrong.
+
+### P9 - Frontmatter tool list (L3)
+Add `vibe_edit_code, vibe_answer`. vibe_edit_code behind the same approval gate as vibe_update.
+
+## 2026-12-11 - APPLIED
+P8 and P9 applied to SKILL.md on Basti's approval (chat, 2026-12-11). P8 applied with a test-first caveat because it rests on one A source.

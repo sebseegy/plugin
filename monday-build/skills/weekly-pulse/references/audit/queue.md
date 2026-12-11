@@ -59,3 +59,13 @@ Resolved this run: items 10 and 24 (C007 - owner post 30 Nov: Starter 5 boards /
 37. **Eval Q03 answer key looks outdated:** key says viewers cannot open Vibe apps; FAQ and the 30 Nov owner post say Growth includes viewer access. Basti to confirm and re-key (the audit never edits keys).
 38. **C072 / C073 - MCP has vibe_duplicate, vibe_collaborators, vibe_rename, vibe_delete.** Try vibe_duplicate with replacement_board_ids on a throwaway app before approving patches P5/P6 in proposed/monday-vibe-builder.md.
 39. **Support article 34101891654034 wording:** item 24 recorded "up to five boards at a time"; today's fetch reads "up to twenty boards at a time". One of the two retrievals was wrong or the article changed; no modified date to tell.
+
+## Added 2026-12-11 (manual run requested by Basti: "update all my skills")
+Resolved this run: C037 (Manage Views full release, B). C071 re-confirmed with the support article.
+40. **C013 - vibe_edit_code is in the monday MCP.** Run one small edit on a throwaway app (vibe_get include.base_hash, then vibe_edit_code) before approving patch P8 in proposed/monday-vibe-builder.md. Also answers item 23 (code access) for read; download still open.
+41. **C077 - Pro 150 private boards / 25K quota:** existing ~6K Pro touch accounts at 2027 renewal (CCO enablement) or new customers (Partners Group digest)? Is the 25K merged quota real? Owner: pricing (#ask-ai-pricing / CCO enablement poster).
+42. **C078 - Project product on Pro:** fully blocked or new accounts only? Read Release Board card 13556991975.
+43. **C079 / C080 - loop blocks and LLM choice:** release status per Release Board cards 13237275538 and the loops card. Owner: Eyal Mutzary / Amir Matalon.
+44. **C076 - AI automation credit repricing:** get the per-action numbers from the AI Credits support article (29544502265746) once updated; which ~220 accounts are excluded?
+45. **BBC (Enterprise, account 3841444):** user with role "Team Admin NEW" could create agents despite AI permissions excluding the role (#ask-ai-agents 7 Dec). Is role-based agent-creation permission enforced? Owner: Sagi Linshits.
+46. **C074 - Vibe external users:** confirm the auth beta date and credit price (600/user/month) once the support article ships.

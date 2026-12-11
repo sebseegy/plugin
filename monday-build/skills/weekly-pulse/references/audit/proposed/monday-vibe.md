@@ -30,3 +30,11 @@ Evidence: B - Niv Yahav (Vibe PM) https://monday.slack.com/archives/C094ZQJJ8GH/
 ### No patch needed
 - Connected boards row (C007): now verified B (owner post 30 Nov: Starter 5 / Growth 20); current wording already matches.
 - Permissions row (C002, C067): integrations toggle confirmed by owner (Administration > AI governance > AI permissions > monday Vibe > "Allow integrations in Vibe apps"); vendor restriction and viewer access still conflicted - keep both-sides wording.
+
+## 2026-12-11 - new patch (awaiting approval; NOT applied)
+### P-ext - "Sharing" / limits table: external users [C074]
+Add: `External users (no monday seat, ~600 credits/user/month): announced; authentication beta expected mid-Dec 2026, data scoping and SSO early Q1 2027 (Or Ron, 9 Dec, grade B). Until live, login-based portals need guests invited to the app and all its boards.`
+Evidence: B - https://monday.slack.com/archives/C094ZQJJ8GH/p1796853095058609
+
+## 2026-12-11 - APPLIED
+P-ext applied to SKILL.md on Basti's approval (chat, 2026-12-11). P8 applied with a test-first caveat because it rests on one A source.

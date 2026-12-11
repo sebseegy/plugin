@@ -11,6 +11,29 @@ triage - see `monday-workflow-specialist/references/changelog.md` and its
 `evidence-ledger.md`. Both changelogs are fed by the same weekly-pulse run and
 share one claims ledger (`weekly-pulse/references/audit/claims.csv`).
 
+## 2026-12-01 to 2026-12-11
+
+Owner posts and enablement (B), board digests (C, unverified), #ai-workflow-group (D).
+
+- **AI credit repricing for automations (B)** — Released to all accounts 2 Dec. AI used in automations now shows under "Workflows and automations" on the AI credit usage page, and AI actions cost credits by how much AI work they do. About 220 sensitive accounts keep the old pricing. Per-action numbers not yet in a support article — don't quote them.
+  Source: Chen Beber, #ai-workflow-group, 2 Dec 2026
+- **Workflow roles and ownership transfer (B)** — Owner / Editor / Viewer roles; crowned members became Editors, people who only viewed became Viewers; owners can transfer a workflow without rebuilding it.
+  Source: https://support.monday.com/hc/en-us/articles/41314631661586-AI-workflow-roles-and-ownership-transfer
+- **Loop blocks: gradual release from 7 Dec (C, conflict)** — Repeat steps per item in a list; blocks inside loops are the final stage. The board marks it "Coming soon" while its source says release starts 7 Dec; check the account.
+  Source: board https://monday.monday.com/boards/18411697232/pulses/13704303946
+- **Choose the LLM per AI block (C, conflict)** — Board says Released, its text says gradual rollout.
+  Source: board https://monday.monday.com/boards/18411697232/pulses/13693989859
+- **Run history shows zero-action runs (C)** — A run that did nothing now appears; useful when a client says the workflow "isn't working".
+  Source: board https://monday.monday.com/boards/18411697232/pulses/13693996918
+- **Save drafts of live workflows (C)** — Persistent drafts, all tiers and regions.
+  Source: board https://monday.monday.com/boards/18411697232/pulses/13724965154
+- **Auto fix for failed runs (D, internal only)** — "Auto fix" in Run history; the Smart builder explains the failure, proposes a fix, saves to a draft after approval. monday.com account only for now.
+  Source: Ariel Kachevsky, #ai-workflow-group, 6 Dec 2026
+- **Managed templates sync automations to every instance (C, Enterprise only)** — Update the recipe in the template, all instances inherit it.
+  Source: board https://monday.monday.com/boards/18411697232/pulses/13683030713
+- **AI cost visualization on admin and Autopilot Hub usage pages (C)** — Fully released, all tiers.
+  Source: board https://monday.monday.com/boards/18411697232/pulses/13693989717
+
 ## 2026-11-30 to 2026-12-01
 
 MCP tool list (grade A), owner post (grade B), board digests (grade C).

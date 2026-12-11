@@ -5,6 +5,26 @@ automatically by `weekly-pulse` each time it runs. This skill still pulls
 fresh data every time it runs (Step 2 in SKILL.md) — this log is a
 quick-start baseline, not a replacement for that pull.
 
+## 2026-12-01 to 2026-12-11
+
+Baseline for idea generation (B where noted, else C/D unverified). Still pull fresh per Step 2.
+
+**Agents**
+- Safe-by-default writes (B): reads free, writes need approval — lowers the bar for connecting Gmail/Slack/MCP tools.
+- Agents inside Make scenarios (Beta): reach any app without a native integration.
+
+**Workflows**
+- Loop blocks (gradual from 7 Dec): batch per-item work in one workflow.
+- JSON Parser block (Released): webhook/API payloads to columns without Code.
+- Choose LLM per AI block (rolling out): heavy model for reasoning, light for classification.
+
+**Vibe**
+- Slack/WhatsApp notifications (Released) and background apps (Beta): digests, threshold alerts, approval pings without opening the app.
+- External users (auth beta mid-Dec): partner/vendor portals — don't promise before it ships.
+
+**Docs / Sidekick**
+- "Turn doc into" (Beta): meeting notes → action items/brief.
+
 ## 2026-10-19 to 2026-10-26
 
 Board/Slack digests (grade C/D, unverified).

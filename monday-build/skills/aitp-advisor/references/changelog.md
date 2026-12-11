@@ -8,6 +8,17 @@ content changes, org-sharing or governance capabilities relevant to AITP
 deployment, and any commercial changes (credit models, add-on pricing) that
 affect AITP scoping conversations.
 
+## 2026-12-01 to 2026-12-11
+
+Owner posts and enablement (B) where noted; digests (C, unverified) otherwise.
+
+- **Governance levers (Assess/Align)** — Agent writes need approval by default (B); AI workflow Owner/Editor/Viewer roles and ownership transfer (B, support 41314631661586); AI cost visualization on admin and Autopilot Hub pages (C). Together they answer "who controls what the AI does and what it costs".
+  Source: https://monday.slack.com/archives/C0AR4A570F8/p1796807152329829 ; https://support.monday.com/hc/en-us/articles/41314631661586
+- **Credit scoping** — AI in automations repriced by actual AI work (B, 2 Dec) and Vibe AI blocks share the workflow credit bucket (C). Re-baseline any credit estimate made before December.
+  Source: Chen Beber, #ai-workflow-group ; board https://monday.monday.com/boards/18411697232/pulses/13704295121
+- **Do not scope on yet** — Vibe external users (auth beta mid-Dec, SSO Q1 2027), Vibe background apps (Beta on request), group chats with agents (internal), Sidekick "Needs you" home (internal), brilliant.ai (separate beta product).
+- **⚠️ Permissions check** — One Enterprise report (7 Dec, unverified) of a role excluded in AI permissions still creating agents. Test role restrictions on the client account during Assess.
+
 ## 2026-10-19 to 2026-10-26
 
 Board/Slack digests (grade C/D, unverified).

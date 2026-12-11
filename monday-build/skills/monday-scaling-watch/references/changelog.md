@@ -7,6 +7,11 @@ about for a short window after they happen, fed automatically by
 fast — check current status before repeating a claim from this file if it's
 more than a few weeks old.
 
+## 2026-12-01 to 2026-12-11
+
+- **⚠️ AI permissions role restriction not applied to agent creation (D, unverified)** — Enterprise customer (7 Dec): a user whose role is excluded in AI permissions can still build agents. Escalated via support; agents team looped in. Check before relying on role-based AI governance.
+  Source: #ask-ai-agents, 7 Dec 2026
+
 ## 2026-11-30 to 2026-12-01
 
 - **⚠️ Upgrade popup shown for features the plan already includes (C, unverified)** — Rare, also on Enterprise; no ETA. Dismiss and retry; it is not a plan limit.

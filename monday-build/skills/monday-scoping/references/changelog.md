@@ -6,6 +6,19 @@ and packaging changes, new add-ons or credit models, changes to import limits
 or row caps that affect data-migration effort, new product tiers or bundling,
 and anything that changes how an engagement should be sized or priced.
 
+## 2026-12-01 to 2026-12-11
+
+Enablement (B) where noted; digests (C, unverified) otherwise.
+
+- **Pro: 150 private boards + Enterprise upgrade offer (B, scope conflict)** — About 6K Pro touch accounts were emailed 1 Dec: a 150 private board limit at their 2027 renewal and an early Enterprise offer; other Pro accounts unaffected for now. A board digest instead says it applies to new customers and adds a merged 25K automation+integration quota (was 50K counted separately). Confirm which applies before sizing a Pro client's automation volume.
+  Source: #cco-enablement-updates 2 Dec 2026 ; board https://monday.monday.com/boards/18411697232/pulses/13693996574
+- **Project product blocked on Pro (C, conflict)** — 8 Dec digest says fully blocked for Pro; the Nov entry below said new Pro accounts only. Check the account.
+  Source: board https://monday.monday.com/boards/18411697232/pulses/13739464828
+- **Enterprise Organisation Hub v1 (C)** — Centralised IT admin hub, Enterprise only, fully released 9 Dec.
+  Source: board https://monday.monday.com/boards/18411697232/pulses/13759247159
+- **Vibe add-on bought with AI credits (D, unverified)** — 10 apps = 10,000 credits/month; self-serve failed for a 45-seat Pro account. Don't scope on Pro until confirmed.
+  Source: #ask-vibe-ai 7 Dec 2026
+
 ## 2026-11-16 to 2026-11-30
 
 Board digest and Vibe FAQ (grade C/D, unverified).

@@ -5,6 +5,23 @@ automatically by `weekly-pulse` each time it runs. Check this before
 explaining a feature so the explanation reflects current capability, not
 just the static description in SKILL.md.
 
+## 2026-12-01 to 2026-12-11
+
+Owner posts (B) where noted; board digests (C, unverified) otherwise.
+
+- **Agent writes need approval by default (B)** — Reads run freely, writes to Gmail/Slack/MCP tools pause for approval; user can change it. The clean answer to "will the agent act on its own?"
+  Source: https://monday.slack.com/archives/C0AR4A570F8/p1796807152329829
+- **AI credit repricing for automations (B)** — Credits by actual AI work; AI from automations reported under Workflows and automations.
+  Source: Chen Beber, #ai-workflow-group, 2 Dec 2026
+- **AI cost visualization (C)** — Admin page and Autopilot Hub usage page. Use when a client asks "where do our credits go?".
+  Source: board https://monday.monday.com/boards/18411697232/pulses/13693989717
+- **Vibe apps become proactive (C/B)** — Slack/WhatsApp notifications (Released, C) and background apps (Beta, owner-confirmed). External users with authentication: beta mid-Dec (B).
+  Source: board https://monday.monday.com/boards/18411697232/pulses/13693985866 ; https://monday.slack.com/archives/C094ZQJJ8GH/p1796853095058609
+- **"Turn doc into" (C, Beta)** — AI converts a monday Doc into another format/structure; full release planned Dec 2026.
+  Source: board https://monday.monday.com/boards/18411697232/pulses/13683028757
+- **brilliant.ai (C, Beta)** — Separate monday AI app builder connecting monday, Salesforce, Jira, Gmail, Slack, Notion; positioned against Make/Zapier. Not part of the monday platform — don't confuse it with Vibe in client conversations.
+  Source: board https://monday.monday.com/boards/18411697232/pulses/13739485904
+
 ## 2026-11-16 to 2026-11-30
 
 Board digests (grade C, unverified) unless noted.

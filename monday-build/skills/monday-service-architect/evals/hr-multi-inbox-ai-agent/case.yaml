@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: hr-multi-inbox-ai-agent
+expected_outcome: |
+  A Service proposal for three HR inboxes that separates confidential payroll tickets (own board or item permissions), routes by Channel column, handles business-hours SLA honestly (no holiday calendar), and pushes back on autonomous AI auto-replies (no approval mode; plan constraints such as Pro vs Enterprise features) with a safer phased alternative.

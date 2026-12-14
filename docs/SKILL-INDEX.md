@@ -1,9 +1,9 @@
 # Skill index (generated - do not edit; run scripts/build-index.py)
 
 
-60 skills across 3 plugins.
+62 skills across 3 plugins.
 
-## monday-build (33 skills)
+## monday-build (35 skills)
 
 | Skill | What it does |
 |---|---|
@@ -20,14 +20,15 @@
 | `monday-build:monday-dev-center` | Work on a live monday.com CLIENT account through the Developer Center (API playground). |
 | `monday-build:monday-formulas` | Write, fix, and explain monday.com Formula column formulas using only officially supported functions. |
 | `monday-build:monday-magic-prompt-architect` | Generates production-ready Monday Magic prompts from a client use-case description. |
-| `monday-build:monday-mls-advisor` | Decides whether a client really needs multi-level subitems, what they gain and lose, and which alternative architecture meets the same goal; drafts the client recommendation. |
+| `monday-build:monday-mls-advisor` | Decision advisor for monday.com multi-level subitems (MLS, multi-level boards, nested subitems, sub-subitems, rollup columns). |
 | `monday-build:monday-scaling-watch` | Reference knowledge of monday.com's scaling limits and scale initiatives, PLUS a Slack workflow that checks whether any of it has changed. |
 | `monday-build:monday-scoping` | Scopes monday.com implementation work — runs discovery and turns the answers into a client-ready scope spec with workstreams, phasing, and effort estimates. |
+| `monday-build:monday-service-architect` | Produce a monday Service solution scope and build proposal for a client — ticket architecture, channels, threading, SLAs, routing, AI triage, portal, cross-product... |
 | `monday-build:monday-sidekick` | Runs a structured interview with the consultant and produces an optimized monday.com Sidekick instruction prompt — specific, grounded in the board context, and ready... |
 | `monday-build:monday-solution-architect` | Research and propose a high-quality solution to a monday.com product problem from a client. |
 | `monday-build:monday-solution-architecture` | Design AND build monday.com board architecture — the craft skill spanning solution design through API/MCP execution. |
 | `monday-build:monday-vibe` | Design and prompt monday vibe apps — monday.com's AI-powered no-code app builder at monday.com/vibe. |
-| `monday-build:monday-vibe-builder` | Build monday vibe apps END-TO-END through the monday MCP (vibe_create, vibe_update, vibe_get, vibe_ask, vibe_publication, vibe_list, vibe_rename) — variant selection,... |
+| `monday-build:monday-vibe-builder` | Build monday vibe apps END-TO-END through the monday MCP (vibe_* tools incl. |
 | `monday-build:monday-workflow-architect` | Design AND build monday.com workflow logic — block-based Workflow Builder (triggers, conditions, if/else, delay/wait, AI blocks, MCP/HTTP blocks) and classic board... |
 | `monday-build:monday-workflow-specialist` | Specialist for the ADVANCED blocks of monday.com's Workflow Builder - webhook trigger, Code block (Python), HTTP request and API call, Run any MCP action, JSON... |
 | `monday-build:vibe-board-builder` | Architects the full backend for any monday.com Vibe app AND generates the production-ready Vibe prompt to build the UI. |

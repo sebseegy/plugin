@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: wren-aftercare-feedback
+expected_outcome: |
+  A client-presentable Solution Scope and Proposed Setup for Wren's aftercare inbox in monday Service that answers each of Becky's six feedback points accurately (threading by conversation not case number, no subject edit on replies, new email from ticket for third parties), handles portal-notification duplicates, sets SLAs from the contract with the 7 vs 28 day conflict raised as a decision, and lists plan/entitlement checks separately for Basti.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: it-helpdesk-threading-complaint
+expected_outcome: |
+  A response to an IT helpdesk client's complaints that correctly explains header-based threading (forwards create new tickets, subject not used), states subject-line editing on replies is not available with workarounds, treats CC replies as an unresolved behaviour to test, and proposes concrete fixes without promising roadmap items.

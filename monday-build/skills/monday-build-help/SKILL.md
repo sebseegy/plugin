@@ -14,6 +14,7 @@ If two fit, name the first one to run and say when the second takes over.
 |---|---|
 | Client asks "how do I do X in monday?" and you need a researched answer | `monday-solution-architect` |
 | You need the board structure designed (and built via MCP) | `monday-solution-architecture` |
+| monday Service: ticketing, shared inboxes, SLAs, portal, a Service scope/proposal or client feedback on a Service build | `monday-service-architect` |
 | "Should this be AI at all, and which AI feature?" | `monday-ai-advisor` |
 | You want AI use-case ideas for a specific client | `monday-ai-suggester` |
 | AI is in scope as a package: tier, discovery questions, objections | `aitp-advisor` |

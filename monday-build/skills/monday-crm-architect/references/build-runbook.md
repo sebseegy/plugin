@@ -3,6 +3,7 @@
 Mark each line: done / manual by client / not in scope / blocked (why).
 
 ## 0. Preconditions
+- [ ] Optional prototype: install the "Perfect CRM" workspace template in monday-demo-eu1, adapt it with the client's terms, show it, then rebuild in the client account (or `monday-build-replicator`).
 - [ ] Design approved (link). Plan confirmed: ____. CRM enabled on the account.
 - [ ] Target account and workspace confirmed with Basti; write access confirmed. No MCP in the client account → build in a demo account, then `monday-build-replicator`.
 - [ ] Existing boards listed (name collisions, data to keep).
@@ -19,7 +20,7 @@ Mark each line: done / manual by client / not in scope / blocked (why).
 - [ ] Extra columns per board (within the plan's column cap); item creation form with required fields.
 - [ ] Missing connections (Deal → Account, Deal → Products), mirror columns.
 - [ ] Lead conversion: "Move to contacts" + automations that create the deal and link the account.
-- [ ] Duplicate rules (Manage duplicates); account association setting.
+- [ ] Duplicate rules (Manage duplicates); account association setting. Ultimate account from before 4 Apr 2025 → submit the "Account Association Turn On" form (board 9159194313) with your own email.
 
 ## 3. Views and reporting
 - [ ] Pipeline / Kanban by stage; "My deals"; stale deals; closing this month.

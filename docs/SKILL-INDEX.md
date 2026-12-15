@@ -1,9 +1,9 @@
 # Skill index (generated - do not edit; run scripts/build-index.py)
 
 
-63 skills across 3 plugins.
+64 skills across 3 plugins.
 
-## monday-build (35 skills)
+## monday-build (36 skills)
 
 | Skill | What it does |
 |---|---|
@@ -17,6 +17,7 @@
 | `monday-build:monday-build-docs` | Creates client-facing build documentation and process flow diagrams for monday.com implementations. |
 | `monday-build:monday-build-help` | Navigator for the monday-build plugin: given what Basti wants to build, fix or decide on monday.com, names the ONE skill to run next, why, and what to bring. |
 | `monday-build:monday-build-replicator` | Replicate a monday.com build (workspace, folders, boards, groups, columns incl. |
+| `monday-build:monday-crm-architect` | Structure and set up monday CRM in a client's account: discovery, pipeline and board design (Leads, Contacts, Accounts, Deals, Activities, custom boards), plan-gated... |
 | `monday-build:monday-dev-center` | Work on a live monday.com CLIENT account through the Developer Center (API playground). |
 | `monday-build:monday-formulas` | Write, fix, and explain monday.com Formula column formulas using only officially supported functions. |
 | `monday-build:monday-magic-prompt-architect` | Generates production-ready Monday Magic prompts from a client use-case description. |

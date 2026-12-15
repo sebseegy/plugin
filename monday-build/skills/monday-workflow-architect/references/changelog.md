@@ -11,6 +11,23 @@ triage - see `monday-workflow-specialist/references/changelog.md` and its
 `evidence-ledger.md`. Both changelogs are fed by the same weekly-pulse run and
 share one claims ledger (`weekly-pulse/references/audit/claims.csv`).
 
+## 2026-12-11 to 2026-12-15
+
+The monday MCP tool list (A), support articles with modified dates (B), Release Board cards (B), board digests (C) and #ask-ai-workflows (D, unverified).
+
+- **`invoke_workflow_expert` is back in the monday MCP (A)** — Exposed again with `mode` live|draft next to `invoke_workflow_updater` and `invoke_workflow_reader`; still no publish tool. SKILL.md says the expert is gone; patch proposed, not applied. A directory review flagged expert and reader as duplicates (D), so expect more changes.
+  Source: monday MCP tool list, read 2026-12-15
+- **Standard plan: 3 active workflows on the monday AI work platform (B)** — Both support articles now agree: Standard 3, Pro 20, Enterprise 250 active workflows; 200 blocks per workflow; Owner / Editor / Viewer roles. AI blocks cost 8 credits per action, counted once per item per 24 hours.
+  Source: https://support.monday.com/hc/en-us/articles/29544502265746 ; https://support.monday.com/hc/en-us/articles/11065311570066 (both last modified 2 Dec 2026)
+- **LLM choice per AI block — sources disagree (B vs B)** — Release Board: Fully Released, all tiers. Support article (2 Dec): AI blocks use a fixed model. Do not promise it.
+  Source: https://monday.monday.com/boards/18432545655/pulses/13237275538 ; https://support.monday.com/hc/en-us/articles/36207944364434
+- **AI blocks run-history analysis with fix suggestions (B, gradual release)** — All tiers.
+  Source: https://monday.monday.com/boards/18432545655/pulses/13237273252
+- **Released, all tiers (B)** — Sticky notes on the workflow canvas; destination folder in the "Create from template" block; extra control over working days for date triggers.
+  Source: https://monday.monday.com/boards/18432545655/pulses/13647269601 ; https://monday.monday.com/boards/18432545655/pulses/13568308319 ; https://monday.monday.com/boards/18432545655/pulses/13570556980
+- **Reported problems, unverified (D)** — `create_board_automation` (API version dev) returns USER_UNAUTHORIZED for every caller since 13 Dec, fix not confirmed. "Find matching item (multiple filters)" fails the run when nothing matches and has no not-found path. A "wait for" block missed changes made by an agent because the agent acted too fast (workaround: delay block). An Enterprise account at the 250 active-workflow limit had to ask for a manual increase.
+  Source: #ask-ai-workflows, 11–15 Dec 2026
+
 ## 2026-12-01 to 2026-12-11
 
 Owner posts and enablement (B), board digests (C, unverified), #ai-workflow-group (D).

@@ -5,6 +5,15 @@ automatically by `weekly-pulse` each time it runs. Check this before
 explaining a feature so the explanation reflects current capability, not
 just the static description in SKILL.md.
 
+## 2026-12-11 to 2026-12-15
+
+- **Enterprise admins can disable one AI vendor (B, gradual release)** — Enterprise only. Whether it also limits the Vibe builder's models is not stated.
+  Source: https://monday.monday.com/boards/18432545655/pulses/13349363390
+- **Enterprise Organisation Hub v1 — fully released (B)** — Enterprise only.
+  Source: https://monday.monday.com/boards/18432545655/pulses/13320197898
+- **MCP (A)** — New tools `get_notetaker_settings` and `update_notetaker_settings` (auto-join on/off and scope) and `invite_users`; `list_action_items` now appears as `list_meeting_action_items`.
+  Source: monday MCP tool list, read 2026-12-15
+
 ## 2026-12-01 to 2026-12-11
 
 Owner posts (B) where noted; board digests (C, unverified) otherwise.

@@ -6,6 +6,11 @@ and packaging changes, new add-ons or credit models, changes to import limits
 or row caps that affect data-migration effort, new product tiers or bundling,
 and anything that changes how an engagement should be sized or priced.
 
+## 2026-12-11 to 2026-12-15
+
+- **Project product blocked on Pro — Release Board: fully released (B)** — Card tier reads "Pro +". Whether existing Pro accounts are affected is still open; read the spec before telling a Pro client.
+  Source: https://monday.monday.com/boards/18432545655/pulses/13556991975
+
 ## 2026-12-01 to 2026-12-11
 
 Enablement (B) where noted; digests (C, unverified) otherwise.

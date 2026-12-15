@@ -6,6 +6,27 @@ covers what weekly-pulse has caught so far, so still confirm anything
 stakes-sensitive against support.monday.com and Slack per the main skill
 instructions.
 
+## 2026-12-11 to 2026-12-15
+
+Vibe team posts in #ask-vibe-ai (B), the API schema (A), support articles re-fetched (B, two with a modified date) and board digests (C, unverified).
+
+- **Edit apps from any AI agent — announced (B, confirms the 11 Dec entry)** — Agents connected to the monday MCP (Claude, Cursor, ChatGPT, Copilot) and monday agents can read an app's code and save changes; the app is live about a minute later. Only the app's owners and editors can save; every save is a new version in the app's history, so it can be rolled back; the security review uses a small amount of AI credits.
+  Source: Eliyahu Many, #ask-vibe-ai, 15 Dec 2026 10:27 CET
+- **Viewer access — conflict closed (B)** — The support article now says both "Viewers cannot view vibe apps that display board information" and "Viewer access is included on the Vibe Growth package." Matches the 30 Nov owner post. SKILL.md still words this as a conflict; patch proposed, not applied.
+  Source: https://support.monday.com/hc/en-us/articles/28451758349842 (last modified 19 Nov 2026)
+- **Opus build prompts ~50–500 credits (B)** — Support article dated 2 Dec 2026: Flash ~10–20, Sonnet ~30–50, Opus ~50–500, Auto-Select varies; charged per message in Chat and Build mode. Supersedes the FAQ's 200–600; patch proposed.
+  Source: https://support.monday.com/hc/en-us/articles/36207944364434 (last modified 2 Dec 2026)
+- **Vibe Automations — beta on request (B, limited)** — New name for background apps: builders describe scheduled background tasks in the Vibe chat and they run with nobody in the app. "Rolling out to customers in the coming weeks"; beta access per account on request. Not GA, no support article, credit cost not published.
+  Source: Or Ron https://monday.slack.com/archives/C094ZQJJ8GH/p1797148309001059 ; board https://monday.monday.com/boards/18411697232/pulses/13782991733
+- **Custom MCP servers with OAuth — in the API schema, not announced (A)** — New types describe connecting a custom MCP server to Vibe with no auth, an API token, or OAuth sign-in with automatic client registration (manual OAuth: "not supported yet"). Contradicts "API-key only, no OAuth" in the 31 Aug and 12 Oct entries at schema level; customer availability unknown.
+  Source: GraphQL schema, read 2026-12-15 (VibeCustomMcpAuthMethod, VibeCustomMcpFeatureKind, VibePreparedCustomMcp)
+- **External users — no beta announcement yet (A/B)** — The schema now distinguishes internal, external ("an external user invited to the app") and anonymous viewers in app analytics. The authentication beta expected this week has not been announced as of 15 Dec.
+  Source: GraphQL schema (VibeAppAnalyticsViewerType); Or Ron 9 Dec https://monday.slack.com/archives/C094ZQJJ8GH/p1796853095058609
+- **Form-to-Vibe (C, unverified)** — Turn an existing monday Form into a Vibe app that manages its submissions. Roadmap, timing not confirmed.
+  Source: board https://monday.monday.com/boards/18411697232/pulses/13782972674
+- **Open questions in #ask-vibe-ai, unanswered (D)** — Direct links to pages inside a board-view app return 404 on reload; apps on office TV dashboards show as a static image; no allowlist for outbound API calls (only the "Allow integrations in Vibe apps" permission); which credits pay for Vibe under the individual/pooled credit model.
+  Source: #ask-vibe-ai, 11–15 Dec 2026
+
 ## 2026-12-01 to 2026-12-11
 
 Owner posts (B), the monday MCP tool list (A), board digests (C, unverified) and bot answers in #ask-vibe-ai (D, unverified).

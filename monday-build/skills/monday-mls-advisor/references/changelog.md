@@ -2,6 +2,11 @@
 
 Newest first. Each line: date · matrix ID · change · grade · source.
 
+## 2026-12-11 to 2026-12-15
+
+- **CAL-04 annotated: formula over rollup (B, one source)** — The Release Board card reads Fully Released, all tiers. The "can't" in the matrix is annotated, not removed, until a second source or a live test confirms it.
+  Source: https://monday.monday.com/boards/18432545655/pulses/13275637752
+
 ## 2026-12-11: grading converted to the plugin A–D scale
 - All rows: doc-sourced A → B (schema checks stay A); C → D. VIEW-02 and PRM-03 (sourced only from one IC's go-live list, S9) B → D. Client-safety rule unchanged: only A/B goes to clients.
 

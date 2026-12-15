@@ -1,0 +1,15 @@
+# Support article extract - Vibe (claim-relevant quotes only, NOT full article text)
+# Fetched 2026-12-01 via web fetch. Modified dates: page shows a "Last modified on" label with no value -> date unknown.
+[28451758349842] Get started with monday vibe - fetched OK - modified: not visible
+- "Viewers cannot view vibe apps that display board information, even if they have access to the board."
+- "You also have the ability to create vibe apps that use data from up to 5 boards."
+[34101891654034] monday vibe: best practices, features, and capabilities - fetched OK - modified: not visible
+- "You can connect up to twenty boards at a time."
+- "Row limit: 5,000 rows per file"
+- "Only the first 5,000 rows will be imported; the rest will be truncated."
+- database/storage limits: not stated
+- items-per-read limits: not stated
+[32833842348178] monday vibe: Permissions and Pricing - FETCH FAILED (client error)
+[32833743243282] monday vibe: FAQs and Troubleshooting - FETCH FAILED (client error)
+[37168858812306] Make your Vibe app public - FETCH FAILED (client error)
+[37230283024530] monday vibe: manage apps and data with agents - FETCH FAILED (client error)

@@ -1,0 +1,20 @@
+# Support article extract - AI credits, workflows, agents (claim-relevant quotes only, NOT full article text)
+# Fetched 2026-12-01 via web fetch. Modified dates: page shows a "Last modified on" label with no value -> date unknown.
+[29544502265746] AI Credits - fetched OK - modified: not visible
+- "Standard plan accounts can have up to 3 active workflows, Pro up to 20, and Enterprise up to 250."
+- Sidekick per message: "Simple (~10–30 credits), Intermediate (~30–80 credits), Complex (~80–150 credits), Extra complex (~150+ credits),"
+- Notetaker: "120 credits per meeting hour."
+- Vibe: "for each message (prompt) you send, credits are consumed based on complexity."
+- "Usage is measured per AI-powered run."
+- AI blocks: "8 credits per action."
+- per-workflow / per-block credit breakdown: not stated (breakdown by feature only)
+[36207944364434] AI Models and Credits: understanding and optimizing consumption - fetched OK - modified: not visible
+- Vibe per message: Gemini Flash "~10–20", Claude Sonnet (default) "~30–50", Claude Opus "~50–500"
+- Agents per task: Simple "~10–50", Intermediate "~50–150", Complex "~150–250", Extra complex "~250+"
+- "Credit amounts, ranges, and examples shown in this article are intended as general guidance."
+[11065311570066] Get started with AI workflows - fetched OK - modified: not visible
+- "Available on Pro and Enterprise plans."
+- "You can build a workflow with up to 200 blocks."
+- triggers per workflow: not stated; boards per workflow: not stated; person-assigned trigger: not stated; webhook trigger: not stated
+[33515393103378] HTTP request block - FETCH FAILED (client error)
+[36885999990930] Bring your external agent into monday.com - FETCH FAILED (client error)

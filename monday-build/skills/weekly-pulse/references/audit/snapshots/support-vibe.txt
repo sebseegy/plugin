@@ -1,14 +1,17 @@
 # Support article extract - Vibe (claim-relevant quotes only, NOT full article text)
-# Fetched 2026-12-01 via web fetch. Modified dates: page shows a "Last modified on" label with no value -> date unknown.
-[28451758349842] Get started with monday vibe - fetched OK - modified: not visible
+# Fetched 2026-12-15 via web fetch (stored copies where noted).
+[28451758349842] Get started with monday vibe - fetched OK - modified: "Last modified on November 19, 2026 11:47"
 - "Viewers cannot view vibe apps that display board information, even if they have access to the board."
-- "You also have the ability to create vibe apps that use data from up to 5 boards."
-[34101891654034] monday vibe: best practices, features, and capabilities - fetched OK - modified: not visible
+- "Viewer access is included on the Vibe Growth package."
+- "Members and guests can view vibe apps (including when it incorporates board information) as long as they have access to those boards."
+- "create vibe apps that use data from up to 5 boards."
+- "Trial accounts can build apps but cannot publish them."
+- "Publishing an app requires a Vibe app package."
+[34101891654034] monday vibe: best practices, features, and capabilities - fetched OK - modified: not visible (label with no value)
 - "You can connect up to twenty boards at a time."
-- "Row limit: 5,000 rows per file"
+- "Row limit 5,000 rows per file"
 - "Only the first 5,000 rows will be imported; the rest will be truncated."
-- database/storage limits: not stated
-- items-per-read limits: not stated
+- database/storage limits: not stated; background/scheduled automations: not stated; external users: not stated
 [32833842348178] monday vibe: Permissions and Pricing - FETCH FAILED (client error)
 [32833743243282] monday vibe: FAQs and Troubleshooting - FETCH FAILED (client error)
 [37168858812306] Make your Vibe app public - FETCH FAILED (client error)

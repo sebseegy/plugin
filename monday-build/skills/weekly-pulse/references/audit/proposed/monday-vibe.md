@@ -38,3 +38,20 @@ Evidence: B - https://monday.slack.com/archives/C094ZQJJ8GH/p1796853095058609
 
 ## 2026-12-11 - APPLIED
 P-ext applied to SKILL.md on Basti's approval (chat, 2026-12-11). P8 applied with a test-first caveat because it rests on one A source.
+
+## 2026-12-15 - new patches (awaiting approval; NOT applied)
+
+### P5 - Permissions row, viewer sentence (SKILL.md L161) [C002]
+Old: `Viewer seats: sources conflict — the support article says viewers can't open vibe apps that show board data; the Vibe FAQ (Nov 2026) says viewers can open apps read-only on the Growth package. Confirm on the account before promising either.`
+New: `Viewer seats can't open vibe apps that show board data, except on the Vibe Growth package, which includes viewer access (support article, modified 19 Nov 2026; Vibe team 30 Nov).`
+Evidence: B + B - support.monday.com/hc/en-us/articles/28451758349842 ("Viewer access is included on the Vibe Growth package."); Or Ron https://monday.slack.com/archives/C094ZQJJ8GH/p1796037574454799.
+The same sentence appears in monday-vibe-builder/SKILL.md L106-107 and L111-113; change all three together.
+
+### P6 - Credits row, Opus range (SKILL.md L162) [C041]
+Old: `Opus ~200–600 (support article still says 50–500)`
+New: `Opus ~50–500 (support article, modified 2 Dec 2026; the Nov Vibe FAQ said ~200–600)`
+Evidence: B - support.monday.com/hc/en-us/articles/36207944364434.
+
+### P4b - refresh of P4 wording (SKILL.md L157) [C070]
+In P4's new text, name the feature "Vibe Automations" and replace "rolling out to first customers from 29 Nov 2026" with "rolling out to customers in the coming weeks (Or Ron, 13 Dec 2026); beta access on request with the account's BB id". Still one team, no support article: soften, do not reverse.
+Evidence: B - https://monday.slack.com/archives/C094ZQJJ8GH/p1797148309001059

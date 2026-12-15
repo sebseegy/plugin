@@ -6,6 +6,15 @@ trigger types, skill additions, org-sharing changes, and any confirmed bugs or
 regressions that affect agent reliability. For platform incidents that cut across
 all AI features, see `../monday-scaling-watch/references/changelog.md`.
 
+## 2026-12-11 to 2026-12-15
+
+- **Agents can edit Vibe apps (B)** — monday agents can read and change a Vibe app's code with the permissions of the user they act for; only app owners and editors can save.
+  Source: Eliyahu Many, #ask-vibe-ai, 15 Dec 2026 10:27 CET
+- **External agents still Beta (B)** — "Bring Your Own Agent is currently in Beta"; a connected agent has no access until granted per asset; no extra cost for now.
+  Source: https://support.monday.com/hc/en-us/articles/36885999990930 (last modified 5 Nov 2026)
+- **AI Brain wiki instructions were cut at 4,000 characters — fixed (C, unverified)** — Rules near the end of a long wiki were dropped silently. Re-test agents with long instructions.
+  Source: board https://monday.monday.com/boards/18411697232/pulses/13782992208
+
 ## 2026-12-01 to 2026-12-11
 
 Owner post (B), board digests (C, unverified) and #ask-ai-agents (D, unverified).

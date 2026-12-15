@@ -1,7 +1,7 @@
 # Skill index (generated - do not edit; run scripts/build-index.py)
 
 
-62 skills across 3 plugins.
+63 skills across 3 plugins.
 
 ## monday-build (35 skills)
 
@@ -43,7 +43,7 @@
 | `monday-build:vibe-screen-review` | UI-improvements phase for a monday Vibe app whose core screens already work: reviews screenshots of each screen against an evidence-based rubric for app screens (does... |
 | `monday-build:weekly-pulse` | Basti's claim audit of the toolkit, run every two weeks. |
 
-## client-delivery (24 skills)
+## client-delivery (25 skills)
 
 | Skill | What it does |
 |---|---|
@@ -64,6 +64,7 @@
 | `client-delivery:project-setup` | Create the shared-drive folder structure for an IC engagement — at whichever level is needed: a brand-new client (root + Client Context + All Calls + first SKU +... |
 | `client-delivery:pull-gong-transcripts` | On-demand, targeted retrieval of FULL verbatim Gong transcripts for specific calls. |
 | `client-delivery:refresh-check` | Lightweight context freshness check that delivery tasks run first, automatically. |
+| `client-delivery:risk-mitigation` | Run a monday.com Risk Mitigation Package (EMEA PS policy) end to end: check the request is a Package and not a Consultation or product referral, then produce the... |
 | `client-delivery:services-help` | The navigator for the monday.com Services toolkit. |
 | `client-delivery:setup-context` | Internal context-fetch engine, normally run BY project-setup — not a direct entry point. |
 | `client-delivery:solution-build` | Orchestrates building a monday.com solution for a project — turns the process map and handover brief into an architecture and (for demos/client workspaces) builds it... |

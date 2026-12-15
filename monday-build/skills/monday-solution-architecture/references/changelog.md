@@ -7,6 +7,17 @@ cross-board capabilities, integration releases, and anything that changes how
 a solution should be architected — including features that lift previous
 workarounds or constraints.
 
+## 2026-12-11 to 2026-12-15
+
+- **API: view restrictions (A)** — New mutations `update_view_restriction_type` (EVERYONE, ONLY_ME, SPECIFIC_MEMBERS: "who can see or customize a view") and `update_view_restriction_permittee` (add or remove a user or team). Not exercised.
+  Source: GraphQL schema, read 2026-12-15
+- **API: managed-template structure and rollback types (A)** — TemplateStructure, TemplateConnectedBoard, DisconnectTemplateBoardsResult, RollbackRequest. Plumbing only; behaviour not confirmed.
+  Source: GraphQL schema, read 2026-12-15
+- **MCP: `invite_users` (A)** — Invite people by email with role (guest, viewer, member, admin) and product.
+  Source: monday MCP tool list, read 2026-12-15
+- **Left pane reorder — fully released for Pro and Enterprise (B)**
+  Source: https://monday.monday.com/boards/18432545655/pulses/13556986377
+
 ## 2026-12-01 to 2026-12-11
 
 Enablement and support (B) where noted; digests (C, unverified) otherwise.

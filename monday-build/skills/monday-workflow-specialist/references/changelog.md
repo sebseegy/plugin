@@ -3,6 +3,15 @@
 Newest first. Fed by weekly-pulse for advanced-block changes (webhook, Code, HTTP, MCP, JSON, loops, manual trigger).
 For general Workflow Builder / Automations releases outside advanced blocks (tiers, limits, native triggers/conditions, AI blocks, build sequence) see `monday-workflow-architect/references/changelog.md` - the two changelogs together are the full release feed; claims for both skills share one ledger at `weekly-pulse/references/audit/claims.csv`.
 
+## 2026-12-11 to 2026-12-15
+
+- **MCP (A)** — `invoke_workflow_expert` is exposed again (prompt, workflowObjectId, mode live|draft). Step 2 says it is gone; patch proposed, not applied. Not tested, so the Code editor limitation is unchanged.
+  Source: monday MCP tool list, read 2026-12-15
+- **HTTP request block re-verified (B)** — GET, POST, PUT; token from the Credentials app referenced as `{{token}}` in a header; URL must be http/https and must not point to internal or private addresses. No domain allowlist, timeout or size limits documented.
+  Source: https://support.monday.com/hc/en-us/articles/33515393103378 (last modified 16 Apr 2026)
+- **Unverified (D)** — A customer's ChatGPT connector gets INVALID_ARGUMENT from `validate_workflow` and `invoke_workflow_reader` because the exposed schemas lack `mode`. An open question asks whether MCP blocks support OAuth sign-in; no answer.
+  Source: #ask-ai-workflows, 11–15 Dec 2026
+
 ## 2026-12-01 to 2026-12-11 - weekly-pulse (manual run)
 - Code block: API usage now scoped and metered, so Editors (not only owners) can edit code blocks (C, unverified - board https://monday.monday.com/boards/18411697232/pulses/13728277836; ledger C081).
 - JSON Parser block fully released to all tiers (C, unverified - board https://monday.monday.com/boards/18411697232/pulses/13724965084). Relevant to C056 (parsing webhook bodies); still untested.

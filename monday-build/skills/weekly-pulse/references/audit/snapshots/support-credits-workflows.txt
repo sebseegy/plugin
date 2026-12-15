@@ -1,20 +1,31 @@
 # Support article extract - AI credits, workflows, agents (claim-relevant quotes only, NOT full article text)
-# Fetched 2026-12-01 via web fetch. Modified dates: page shows a "Last modified on" label with no value -> date unknown.
-[29544502265746] AI Credits - fetched OK - modified: not visible
+# Fetched 2026-12-15 via web fetch (stored copies dated 13-15 Dec for the first four; live for the fifth).
+[29544502265746] AI Credits - fetched OK - modified: "Last modified on December 02, 2026 14:41"
 - "Standard plan accounts can have up to 3 active workflows, Pro up to 20, and Enterprise up to 250."
-- Sidekick per message: "Simple (~10–30 credits), Intermediate (~30–80 credits), Complex (~80–150 credits), Extra complex (~150+ credits),"
-- Notetaker: "120 credits per meeting hour."
-- Vibe: "for each message (prompt) you send, credits are consumed based on complexity."
-- "Usage is measured per AI-powered run."
 - AI blocks: "8 credits per action."
-- per-workflow / per-block credit breakdown: not stated (breakdown by feature only)
-[36207944364434] AI Models and Credits: understanding and optimizing consumption - fetched OK - modified: not visible
-- Vibe per message: Gemini Flash "~10–20", Claude Sonnet (default) "~30–50", Claude Opus "~50–500"
+- "All actions carried out on the same item within a 24-hour period are counted once."
+- AI workflows and automations: "Credit consumption is based on the complexity of each run."
+- Sidekick per message: "Simple (~10–30 credits), Intermediate (~30–80 credits), Complex (~80–150 credits), Extra complex (~150+ credits)."
+- Notetaker: "120 credits per meeting hour"
+- Vibe: "for each message (prompt) you send, credits are consumed based on complexity."
+- per-workflow / per-block credit breakdown: not stated; repricing of AI in automations: not stated
+[36207944364434] AI Models and Credits: understanding and optimizing consumption - fetched OK - modified: "Last modified on December 02, 2026 10:29"
+- Vibe per message: Gemini Flash "~10–20", Claude Sonnet (default) "~30–50", Claude Opus "~50–500", Auto-Select "Varies"
+- "Credits are charged per message in both modes."
 - Agents per task: Simple "~10–50", Intermediate "~50–150", Complex "~150–250", Extra complex "~250+"
-- "Credit amounts, ranges, and examples shown in this article are intended as general guidance."
-[11065311570066] Get started with AI workflows - fetched OK - modified: not visible
+- AI blocks: Model select "No"; "Other features currently use a fixed model."
+[11065311570066] Get started with AI workflows - fetched OK - modified: "Last modified on December 02, 2026 09:29"
 - "Available on Pro and Enterprise plans."
+- "Standard accounts have access to AI workflows on the monday AI work platform, limited to 3 active workflows."
 - "You can build a workflow with up to 200 blocks."
-- triggers per workflow: not stated; boards per workflow: not stated; person-assigned trigger: not stated; webhook trigger: not stated
-[33515393103378] HTTP request block - FETCH FAILED (client error)
-[36885999990930] Bring your external agent into monday.com - FETCH FAILED (client error)
+- "You can share an AI workflow with your team as an Editor or Viewer. Each workflow has one owner."
+- Loop block: named as a feature, no details; trigger types (webhook, person assigned, manual): not listed; multiple triggers: not stated
+[33515393103378] HTTP request block - fetched OK - modified: "Last modified on April 16, 2026 08:51"
+- "Supported methods:" GET, POST, PUT
+- "Tokens are managed through the Credentials app."; header placeholder {{token}}, e.g. Authorization:Bearer {{token}}
+- URL: "Must use http or https"; "Must not point to internal/private network addresses."
+- domain allowlist: not stated; timeouts, body size, rate limits: not stated
+[36885999990930] Bring your external agent into monday.com - fetched OK - modified: "Last modified on November 05, 2026 14:42"
+- "Attention: Bring Your Own Agent is currently in Beta."
+- "By default, a connected agent has no access to any content in your account."
+- plans: not stated; "currently available at no additional cost. This may change in the future."

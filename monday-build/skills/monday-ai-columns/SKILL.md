@@ -31,11 +31,18 @@ There are three entry modes:
 
 ## Mode A: Interview
 
-Run ONE question at a time. Ask one follow-up if vague. Skip anything already answered.
+Collect everything the conversation, the client files and the board already answer. Then ask for
+what's missing in **one message**, as a short numbered list (or the question tool, if there is
+one). Skip the message if nothing important is missing.
 
-**If working on a client project**, pre-fill from existing context and only ask what's missing.
+- **Never assume, always ask:** the source column, and for classify the full list of labels.
+  If the labels exist on the board, read them there.
+- **Everything else:** pick a sensible default and carry on.
+- **After the answers, deliver.** Put an `Assumptions` list above the output, one line each, so
+  Basti can correct them in one reply. Ask a second time only if an answer contradicts another
+  or leaves one of the "never assume" points open.
 
-### Interview questions (in order):
+### What to cover
 
 1. **The data**: What text or content does this AI column need to work with? Where does that text come from — a form submission, manual updates, another column, an email?
 
@@ -55,7 +62,7 @@ Run ONE question at a time. Ask one follow-up if vague. Skip anything already an
 
 ## Writing the AI Column Configuration
 
-Produce a complete, ready-to-configure specification. Be precise — vague AI column prompts produce inconsistent results.
+Produce a complete, ready-to-configure specification, with the `Assumptions` list above it. Be precise — vague AI column prompts produce inconsistent results.
 
 ```
 ## AI Column: [Column name]

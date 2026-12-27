@@ -7,20 +7,23 @@ channel list changes, update this file only.
 > exist in the current Slack workspace; if a channel errors or is renamed, note it
 > in "Sources pulled" and continue — never block the whole run on one channel.
 
-## Tier 1 — AI feature channels (read recent messages in full)
+## How to search
 
-Use `Slack:slack_read_channel` (limit ~100, last 30 days) on these — they carry the
-highest-signal AI release news:
+Slack search treats spaces as AND and has no OR. Use one short query per feature, scoped to a
+channel, last 30 days: `Sidekick in:#cco-enablement-updates after:YYYY-MM-DD`. Read the few
+results that matter, and open a thread only when it could change the answer. Don't read whole
+channels.
+
+## Tier 1 — AI feature channels (search first)
+
+These carry the highest-signal AI release news:
 
 - `#cco-enablement-updates` — official enablement announcements (releases, betas, limit changes)
 - `#ask-ai-workflows` — AI workflow blocks and capabilities
 - `#ask-ai-agents` — agents / digital workforce
 - `#ask-vibe-ai` — monday vibe
 
-## Tier 2 — product channels (search with AI keywords)
-
-Use `Slack:slack_search_public_and_private`, scoped per channel, query shape:
-`Sidekick OR Agent OR Vibe OR "Magic AI" OR MCP OR Notetaker in:#channel-name`
+## Tier 2 — product channels (search only if the feature touches them)
 
 - `#ask-boards`, `#ask-dashboards-widgets`, `#ask-work-management`,
   `#ask-monday-db`, `#ask-projects`
@@ -31,8 +34,8 @@ Use `Slack:slack_search_public_and_private`, scoped per channel, query shape:
 
 ## Modes
 
-- **AI feature research** (monday-ai-suggester): run Tier 1 in full + Tier 2/3
-  keyword search. Look for announcements (🎉, "now live", "GA", "beta"), new
+- **AI feature research** (monday-ai-suggester): search Tier 1 per candidate feature, then
+  Tier 2/3 only for what's still open. Look for announcements (🎉, "now live", "GA", "beta"), new
   capabilities, plan-tier info, limitations other consultants flagged, and use
   cases others built. Skip user troubleshooting unless it reveals a feature/limit.
 - **General build inspiration** (monday-discovery build-ideas): search Tier 3 +

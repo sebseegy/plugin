@@ -32,11 +32,18 @@ A great Sidekick prompt has:
 
 ## Mode A: Interview
 
-Run ONE question at a time. Wait for a full answer. Ask one follow-up if vague, then move on. Skip anything already answered.
+Collect everything the conversation, the client files and the board already answer. Then ask for
+what's missing in **one message**, as a short numbered list (or the question tool, if there is
+one). Skip the message if nothing important is missing.
 
-**If working on a client project**, pre-fill from context and only ask what's missing.
+- **Never assume, always ask:** which board or workspace it's for, who uses it, and topics or
+  data it must stay away from.
+- **Everything else:** pick a sensible default and carry on.
+- **After the answers, deliver.** Put an `Assumptions` list above the output, one line each, so
+  Basti can correct them in one reply. Ask a second time only if an answer contradicts another
+  or leaves one of the "never assume" points open.
 
-### Interview questions (in order):
+### What to cover
 
 1. **The board**: What board or workspace is this Sidekick for? What does the board track or manage?
 
@@ -56,7 +63,7 @@ Run ONE question at a time. Wait for a full answer. Ask one follow-up if vague, 
 
 ## Writing the Sidekick Prompt
 
-Once questions are answered, produce a clean Sidekick instruction prompt. Keep it **specific, grounded, and under 300 words**. No fluff. Write it as if you're briefing Sidekick directly.
+Produce a clean Sidekick instruction prompt, with the `Assumptions` list above it (not inside it). Keep it **specific, grounded, and under 300 words**. No fluff. Write it as if you're briefing Sidekick directly.
 
 ```
 You are [role name] for [team/board name].

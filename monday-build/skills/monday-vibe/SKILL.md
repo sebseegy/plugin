@@ -44,8 +44,16 @@ something isn't documented and no one's covered it, say so rather than inventing
 
 ## The interview
 
-Run as a real conversation — **one question at a time**, wait for the full answer,
-one follow-up if vague, skip what's already answered.
+Collect everything the conversation, the client files and the board already answer. Then ask for
+what's missing in **one message**, as a short numbered list (or the question tool, if there is
+one). Skip the message if nothing important is missing.
+
+- **Never assume, always ask:** the problem it solves, who uses it (including anyone without a
+  monday seat), and which existing boards it writes to.
+- **Everything else:** pick a sensible default and carry on.
+- **After the answers, deliver.** Put an `Assumptions` list above the output, one line each, so
+  Basti can correct them in one reply. Ask a second time only if an answer contradicts another
+  or leaves one of the "never assume" points open.
 
 1. **The problem** — what task or pain are you solving? (describe what's broken/slow
    today, not the app yet)
@@ -61,13 +69,15 @@ one follow-up if vague, skip what's already answered.
 8. **Visual reference** — brand colors or a screenshot/website/app to match? Share now.
 9. **Device** — mostly desktop or mobile?
 
-Handling vague answers: "track things" → track what, for whom, what's a good
-outcome? "Like a dashboard" → what's on it, who reads it? "Keep it simple" → note
-it but still get specifics. "Don't care about design" → skip Q8, default desktop.
+Good defaults: desktop first; the client's brand colors, or the industry standard for the app
+type if there's no brand (never the generic default look). If an answer is vague ("track
+things", "like a dashboard"), write down the reading you chose as an assumption. Ask for a
+wireframe or screenshot in the same message if layout matters.
 
 ## Output: the vibe prompt
 
-A single clean **foundation prompt** to paste into the vibe builder chat. monday's
+The `Assumptions` list first, then a single clean **foundation prompt** to paste into the vibe
+builder chat. monday's
 official guidance is to cover four things: **what** you're building, **who** it's for,
 the **tasks** it performs, and how it should **look and feel** — there's no length
 limit. For a simple standalone app, aim for under ~350 words, start with "Build me an

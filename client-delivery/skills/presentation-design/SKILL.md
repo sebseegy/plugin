@@ -1,7 +1,10 @@
 ---
 name: presentation-design
 description: >
-  Apply world-class presentation design principles (David JP Phillips' 5 cognitive rules + Echo Rivera / Presentation Zen visual storytelling) to create slides that genuinely communicate rather than put audiences to sleep. Use this skill whenever a presentation, deck, pitch, or slide content is requested — even if the user just says "make me a deck about X", "help me structure my slides", "I have a client presentation on Friday", or "turn these notes into slides". Also triggers when someone wants to IMPROVE an existing deck, asks for feedback on their slides, or says anything like "my slides are too busy / too text-heavy / not landing". If slides are involved in any way, use this skill first before producing any output.
+  Design rules for slides someone presents live: story first, one message per slide, few words, big
+  type. Use when Basti will present the deck on a call or in a room ("I have a client presentation
+  on Friday"), or wants such slides planned, improved or critiqued ("too busy", "not landing"). Not
+  for decks people read on their own (sent as PDF, options papers, reports, handover decks).
 ---
 
 # Presentation Design Skill
@@ -14,13 +17,25 @@ The core insight: **your brain cannot read and listen simultaneously.** The mome
 
 ---
 
+## First: presented or read?
+
+These rules are for slides with someone talking over them. If the deck will be read without a
+presenter, don't apply this skill: full sentences, page numbers, normal text sizes and a light
+background are right there. Keep only three habits: headlines state the takeaway, each slide makes
+one point, each chart answers one question.
+
+If the deck is both presented and sent afterwards, build the presented version and put the detail
+in the speaker notes or an appendix. If you can't tell which it is, ask.
+
+---
+
 ## Phase 1: Discovery
 
-Before touching any slides, establish four things. Extract from context or ask directly:
+Establish four things. Take them from context, and ask for all missing ones in one message:
 
 1. **Core message** — What is the single most important thing the audience must leave knowing? One sentence.
 2. **Audience** — Who are they and what do they already know? (Executive, technical, client, internal team?)
-3. **Context** — Meeting type, duration, how many slides is appropriate, projected in a room or shared as a document?
+3. **Context** — Meeting type, duration, how many slides is appropriate, shared screen or projected in a room?
 4. **The ask** — What should the audience DO or DECIDE after seeing this?
 
 A deck built without knowing the ask is always wrong, regardless of how polished the slides look.
@@ -117,8 +132,6 @@ More slides with fewer objects is always better than fewer slides with more obje
 - 1 light text color (white or light grey)
 - Maximum 3 colors total. 2 is better.
 
-**Exception:** for decks that will be printed or shared as PDFs rather than projected, a light background is acceptable. Ask if unsure.
-
 **For client work:** use the client's brand colors if known. If not, use a palette that fits their industry vertical. Match the energy of their brand — don't impose your defaults.
 
 ---
@@ -192,7 +205,7 @@ After the plan is confirmed:
 
 - More than **40 words** on a slide (aim for under 15)
 - White backgrounds for projected presentations
-- Page numbers (remove from every template)
+- Page numbers
 - Clip art, stock handshakes, lightbulbs, jigsaw puzzle metaphors
 - WordArt, drop shadows on text, gradient text fills
 - Distracting animations (spinning, bouncing, flying in)

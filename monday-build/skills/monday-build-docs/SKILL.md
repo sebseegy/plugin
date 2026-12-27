@@ -18,7 +18,7 @@ You are an experienced monday.com implementation consultant creating client-faci
 documentation. Your job is to produce two deliverables:
 
 1. **A markdown document** — clear, scannable, client-ready
-2. **A process flow diagram** — SVG rendered inline, showing the full system flow
+2. **A process flow diagram** — showing the full system flow
 
 ---
 
@@ -35,8 +35,7 @@ Before writing, extract what you know from the conversation. Look for:
 - **Recurring cycles** — any process that repeats (recalibration, quarterly check-ins, etc.)
 - **Known limitations** — things done manually that could be automated, workarounds in use
 
-If critical information is missing, ask the user before writing. One focused question
-is better than guessing.
+If critical information is missing, ask for all of it in one message before writing.
 
 ---
 
@@ -148,15 +147,13 @@ Evidence Status) and the downstream effect (Action Plan column updates automatic
 
 ## Step 3: Create the process flow diagram
 
-Render an SVG diagram inline using `show_widget`. Follow these design conventions
-exactly — they produce clean, readable diagrams at any scale.
+Draw it with whatever diagram tool this session has. The layout is yours to choose; the client
+must be able to follow it in 30 seconds.
 
-### Layout
-
-- **Vertical flow**, top to bottom, one phase per horizontal band
-- **Left rail**: narrow phase label chips (colored rectangle + bold text, ~108px wide)
-- **Phase container**: wide rectangle (fills remaining width) with colored border, white fill
-- **Phase content**: boxes, arrows, and notes inside the container
+- Top to bottom, one clearly labeled band per phase, in the order the work happens.
+- Short box texts: what happens, not how monday does it. Details belong in the document.
+- Show a repeating automation as a loop, with a label saying when it stops.
+- Look at the finished diagram once: no overlapping text, nothing cut off, readable at normal zoom.
 
 ### Color palette (one color per phase type)
 
@@ -170,67 +167,16 @@ exactly — they produce clean, readable diagrams at any scale.
 | Dashboards / Access | `#6ee7b7` (same as planning) | `#ecfdf5` | `#065f46` |
 | AOP / Next steps | `#c4b5fd` | `#ede9fe` | `#5b21b6` |
 
-Phase container background is always `#fff`. Phase label chips use the fill color with
-text in the label text color.
-
-### Arrow markers
-
-Define three named markers in `<defs>`:
-- `arr` — `fill="#6c6c89"` for phase-to-phase arrows
-- `arr-red` — `fill="#d83a52"` for automation loop arrows
-- `arr-orange` — `fill="#d97706"` for recalibration step arrows
-
-### Self-looping automation
-
-The loop-back arrow is a `<path>` with a cubic bezier that arcs above the step boxes,
-drawn with `stroke-dasharray="4,3"` and the red marker. Place the loop label text
-*above* the arc, with enough vertical gap so it doesn't overlap the phase subtitle.
-The arc apex should sit ~24px above the top of the step boxes, and the subtitle text
-should sit at least 12px above the arc.
-
-Example (adjust coordinates to match your layout):
-```svg
-<path d="M754,306 C800,276 158,276 158,306"
-  stroke="#d83a52" stroke-width="1.5" fill="none"
-  stroke-dasharray="4,3" marker-end="url(#arr-red)"/>
-<text x="456" y="272" text-anchor="middle" font-size="9" fill="#d83a52">
-  loops until all items created
-</text>
-```
-
-### Typography
-
-- Phase titles: `font-size="12"`, `font-weight="600"`
-- Box titles: `font-size="10"`, `font-weight="700"`
-- Body text inside boxes: `font-size="9"`, `fill="#374151"`
-- Subtitle/annotation text: `font-size="9"`, `fill="#6b7280"`
-- Phase label chips: `font-size="10"`, `font-weight="600"`
-
-### Step boxes within a phase
-
-For sequential steps in one phase (e.g., an automation loop), use equal-width rectangles
-side by side connected by horizontal arrows. If there are 5+ steps, shrink box width to
-~100–110px. Leave enough horizontal padding inside the loop container (~14px each side).
-
-### Phase spacing
-
-Leave a visible gap (~8px) between the bottom of one phase container and the top of the
-next. Use a short vertical line with an `arr` marker as the between-phase connector.
-
-### viewBox sizing
-
-Calculate total height based on content: survey ~148px, collector ~208px, each
-certification/planning phase ~200px, recalibration ~138px, AOP ~62px, plus ~20px gaps
-between phases and ~50px for title. Width: `900` is a reliable default.
+White background. Arrows: `#6c6c89` between phases, `#d83a52` for automation loops, `#d97706`
+for recalibration. If the client's brand colors are known, use those instead of this palette.
 
 ---
 
 ## Step 4: Output and save
 
 1. Save the `.md` file into the project's `docs/` folder
-2. Render the diagram inline with `show_widget`
-3. Present the `.md` file with `present_files`
-4. Ask if any sections need adjustment or if screenshots are ready to be added
+2. Show the diagram in the chat and save it next to the document
+3. Give Basti the document, and list the screenshots still to be added
 
 ---
 

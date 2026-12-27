@@ -81,10 +81,16 @@ around that.
 
 ## Mode A — Interview
 
-Run ONE question at a time. Wait for a full answer. One follow-up if vague, then
-move on. Skip anything already answered. If on a client project, pre-fill from
-context (board structure, workflow, roles, pain points), say what you're
-pre-filling, and ask only what's missing.
+Collect everything the conversation, the client files and the board already answer. Then ask for
+what's missing in **one message**, as a short numbered list (or the question tool, if there is
+one). Skip the message if nothing important is missing.
+
+- **Never assume, always ask:** the trigger, which boards it writes to, and anything it sends or
+  changes outside monday or in front of a client.
+- **Everything else:** pick a sensible default and carry on.
+- **After the answers, deliver.** Put an `Assumptions` list above the output, one line each, so
+  Basti can correct them in one reply. Ask a second time only if an answer contradicts another
+  or leaves one of the "never assume" points open.
 
 1. **The problem** — what workflow/task should this own? What happens manually now,
    or not at all because no one has time?
@@ -102,7 +108,7 @@ pre-filling, and ask only what's missing.
 
 ## Writing the configuration
 
-When all questions are answered, produce a complete config. **Specific, concrete,
+Produce a complete config, with the `Assumptions` list above it. **Specific, concrete,
 under 400 words. No fluff. Omit empty sections.** Use the user's real board/column/
 doc names; keep it copy-paste ready and free of decorative markdown the builder
 won't need.

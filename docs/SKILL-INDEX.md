@@ -8,7 +8,7 @@
 | Skill | What it does |
 |---|---|
 | `monday-build:aitp-advisor` | Expert advisor for monday.com's AI Transformation Package (AITP) methodology, client scoping, discovery, and AI tool recommendations. |
-| `monday-build:karpathy-guidelines` | Enforce Karpathy-inspired coding discipline on every project. |
+| `monday-build:karpathy-guidelines` | Basti's rules for writing or changing code: scope, testing limits and approvals. |
 | `monday-build:monday-agents` | Design, instruct, and build monday.com native AI Agents (Agent Factory / the AI Agent builder — digital workforce, monday service AI, CRM AI Sales Agent). |
 | `monday-build:monday-ai-advisor` | Explains monday.com AI features clearly, helps the consultant understand when to use each one, and acts as a decision guide when she's unsure which AI tool fits a... |
 | `monday-build:monday-ai-changelog` | Dated log of confirmed monday.com AI/Vibe/platform releases and incidents, built from weekly-pulse runs. |
@@ -60,7 +60,7 @@
 | `client-delivery:meeting-followup` | Drafts and saves a post-meeting follow-up email to Gmail drafts using the monday.com AI notetaker summary, with automatic fallback to Gong email summaries (from... |
 | `client-delivery:monday-discovery` | Map a customer's current workflows, tools, team structure, pain points, and goals from a call transcript — producing a written discovery summary AND a visual process map. |
 | `client-delivery:officecli` | Create, analyze, proofread, and modify Office documents (.docx, .xlsx, .pptx) using the officecli CLI tool. |
-| `client-delivery:presentation-design` | Apply world-class presentation design principles (David JP Phillips' 5 cognitive rules + Echo Rivera / Presentation Zen visual storytelling) to create slides that... |
+| `client-delivery:presentation-design` | Design rules for slides someone presents live: story first, one message per slide, few words, big type. |
 | `client-delivery:project-setup` | Create the shared-drive folder structure for an IC engagement — at whichever level is needed: a brand-new client (root + Client Context + All Calls + first SKU +... |
 | `client-delivery:pull-gong-transcripts` | On-demand, targeted retrieval of FULL verbatim Gong transcripts for specific calls. |
 | `client-delivery:refresh-check` | Lightweight context freshness check that delivery tasks run first, automatically. |

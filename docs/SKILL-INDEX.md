@@ -1,7 +1,7 @@
 # Skill index (generated - do not edit; run scripts/build-index.py)
 
 
-64 skills across 3 plugins.
+63 skills across 3 plugins.
 
 ## monday-build (36 skills)
 
@@ -44,7 +44,7 @@
 | `monday-build:vibe-screen-review` | UI-improvements phase for a monday Vibe app whose core screens already work: reviews screenshots of each screen against an evidence-based rubric for app screens (does... |
 | `monday-build:weekly-pulse` | Basti's claim audit of the toolkit, run every two weeks. |
 
-## client-delivery (25 skills)
+## client-delivery (24 skills)
 
 | Skill | What it does |
 |---|---|
@@ -59,7 +59,6 @@
 | `client-delivery:local-setup-context` | Local counterpart to client-delivery:setup-context (v2). |
 | `client-delivery:meeting-followup` | Drafts and saves a post-meeting follow-up email to Gmail drafts using the monday.com AI notetaker summary, with automatic fallback to Gong email summaries (from... |
 | `client-delivery:monday-discovery` | Map a customer's current workflows, tools, team structure, pain points, and goals from a call transcript — producing a written discovery summary AND a visual process map. |
-| `client-delivery:morph-ppt` | Use this skill when the user wants a .pptx with smooth cross-slide animation — PowerPoint Morph transitions, Keynote-style continuous motion, shapes that grow / move... |
 | `client-delivery:officecli` | Create, analyze, proofread, and modify Office documents (.docx, .xlsx, .pptx) using the officecli CLI tool. |
 | `client-delivery:presentation-design` | Apply world-class presentation design principles (David JP Phillips' 5 cognitive rules + Echo Rivera / Presentation Zen visual storytelling) to create slides that... |
 | `client-delivery:project-setup` | Create the shared-drive folder structure for an IC engagement — at whichever level is needed: a brand-new client (root + Client Context + All Calls + first SKU +... |

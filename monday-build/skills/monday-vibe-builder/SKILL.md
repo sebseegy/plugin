@@ -1,6 +1,6 @@
 ---
 name: monday-vibe-builder
-description: "Build monday vibe apps END-TO-END through the monday MCP (vibe_* tools incl. vibe_edit_code) — variant selection, board prep, sequenced build prompts, async polling, QA, publish and client handover. Use whenever Claude should actually build, extend, fix, speed up, rebuild or publish a Vibe app rather than just hand over a prompt: 'build the vibe for [client]', 'create a vibe app via MCP', 'spin up a vibe portal', 'make this vibe public', 'our vibe app is slow / missing items', 'rebuild this board-view vibe as a full app', 'duplicate this vibe for another client', or any client use case where a custom monday app is the answer and the MCP is connected. Also use when scoping or estimating a Vibe build for a client (variant, package tier, credits, effort), since the same platform constraints drive the plan. Prefer this over monday-vibe (which only writes a paste-ready prompt) whenever the monday MCP Vibe tools are available. Not the Vibe React design system."
+description: "Build monday vibe apps END-TO-END through the monday MCP (vibe_* tools incl. vibe_edit_code, vibe_duplicate, vibe_collaborators) — variant selection, board prep, sequenced build prompts, async polling, QA, publish and client handover. Use whenever Claude should actually build, extend, fix, speed up, rebuild or publish a Vibe app rather than just hand over a prompt: 'build the vibe for [client]', 'create a vibe app via MCP', 'spin up a vibe portal', 'make this vibe public', 'our vibe app is slow / missing items', 'rebuild this board-view vibe as a full app', 'duplicate this vibe for another client', or any client use case where a custom monday app is the answer and the MCP is connected. Also use when scoping or estimating a Vibe build for a client (variant, package tier, credits, effort), since the same platform constraints drive the plan. Prefer this over monday-vibe (which only writes a paste-ready prompt) whenever the monday MCP Vibe tools are available. Not the Vibe React design system."
 ---
 
 # monday vibe builder (via MCP)
@@ -32,6 +32,7 @@ over the in-channel "vibe support bot", which is often wrong.
 
 | File | Read it when |
 |---|---|
+| `../monday-vibe/references/vibe-facts.md` | First, for viewer access, boards per app, credits, background work and the board-ID rule. It wins over the files below |
 | `references/platform-facts.md` | Any claim about limits, tiers, pricing, credits, access, release status |
 | `references/prompt-playbook.md` | Writing the prompt sequence; proven fix/perf prompts; anti-patterns |
 | `references/data-layer.md` | Choosing boards vs Vibe DB, >500 items, subitems, files, sync |
@@ -104,13 +105,12 @@ before falling back to `object`.
 
 **b) Package tier fit** — boards per app: 5 on the 10-app package, 20 on Growth
 (25-app). Cannot be raised. Public apps, password protection and viewer
-read-only access (per Vibe FAQ Nov 2026; the support article still says viewers can't open apps) are Growth-only. Enterprise (the default assumption) with 50+ seats must buy Growth
+access are Growth-only. Enterprise (the default assumption) with 50+ seats must buy Growth
 anyway. If the design needs >5 boards or external access, flag the Growth
 requirement now, not at publish time.
 
-**c) Access model** — the app runs with the *viewing* user's permissions. Viewers:
-sources conflict — the Vibe FAQ (Nov 2026) says read-only viewer access is live on Growth; the
-support article still says viewers can't open apps that show board data. Confirm on the account. Guests work if invited to the app AND every connected board. Public
+**c) Access model** — the app runs with the *viewing* user's permissions. Viewer
+seats can't open apps that show board data, except on Growth, which includes viewer access. Guests work if invited to the app AND every connected board. Public
 apps have no user identity (one shared password at most) and — as of 2026-09-24 —
 public fullstack apps have an open bug where all server-side writes fail 403 (the Vibe FAQ,
 Nov 2026, says public apps read and write board data, so this is probably fixed — test one
@@ -118,7 +118,10 @@ write on the target account before relying on it). If
 outsiders only need to *submit* data (intake, uploads), a WorkForm feeding the
 boards + an internal Vibe app is usually the stronger design today. For large
 unlicensed populations see the options table in `platform-facts.md` (incl. the
-upcoming "External Users for Vibe").
+upcoming "External Users for Vibe"). Public apps also need the board owner to publish and the
+admin permission "Publish Vibe apps to the public web" (off by default); board views and
+widgets can't be public, and only apps created after the permission was enabled qualify
+(support 37168858812306).
 
 **d) Data layer** — boards when the data needs automations, agents, dashboards,
 forms or mirrors; Vibe DB (fullstack only) for high-volume app-owned data. Board
@@ -152,7 +155,7 @@ Present, compactly: account · variant · workspace · board_ids (names + IDs) �
 layer · access model + tier requirement · the numbered prompt sequence with model per
 prompt · credit estimate (see below) · known risks. Wait for explicit approval.
 
-Credit estimate: Flash ~10–20, Sonnet ~30–50, Opus ~200–600 per prompt (Vibe FAQ Nov 2026; the support article says 50–500); a
+Credit estimate: Flash ~10–20, Sonnet ~30–50, Opus ~50–500 per prompt (support article, modified 2 Dec 2026); a
 medium app is typically ~2,000 credits over 20+ prompts. Whether failed prompts charge is not documented — budget as if they do;
 stopped prompts are charged up to the stop. If the IC is building on a client
 account, remind them of the BigBrain "Internal AI Build" exemption
@@ -176,7 +179,8 @@ live. Never hand the raw `*.mondayvibe.app` deployment URL to a client.
 
 Pasting board IDs or column schemas into the prompt is unsupported: it hard-codes
 logic, degrades performance and breaks duplication, ownership transfer and making
-the app public. The `board_ids` param is the only correct way.
+the app public. For MCP builds use the `board_ids` param. (Prompts that Basti pastes himself
+follow a different rule: `../monday-vibe/references/vibe-facts.md`.)
 
 ### Phase 4 — Poll
 
@@ -258,7 +262,10 @@ Produce a build record (save to the project's `deliverables/` if one exists):
 app name/ID, editor link, variant, boards + workspace, access model, prompt log
 (prompt → model → outcome), known limitations, credit spend estimate, and next-step
 recommendations. Then point to `monday-build-docs` for client-facing documentation.
-Ownership transfer to the client and adding client editors happen in the UI.
+Ownership transfer to the client happens in the UI. Client editors can be added with
+`vibe_collaborators` (action add, role EDITOR) after approval, or in the UI. monday agents and
+external agents can also read app data, change items and manage publications (support
+37230283024530): mention it at handover.
 
 ## Commands for other lifecycle asks
 
@@ -269,8 +276,10 @@ Ownership transfer to the client and adding client editors happen in the UI.
   converted or duplicated into eligibility. Rebuild as a new `object_fullstack` app:
   ask the IC to copy the code from the builder, paste it into Prompt 0 of a new app,
   build on Opus (multi-page apps: one page per prompt). Gate 1 applies.
-- **Duplicate for another client / board set** → UI only (Duplicate → connect new
-  boards, or public template link cross-account). Explain the steps, then verify with
+- **Duplicate for another client / board set** → `vibe_duplicate` with
+  `replacement_board_ids`, behind the same approval gate as `vibe_create` (not yet run on a real
+  app: try a throwaway first). If it fails, or across accounts, use the UI (Duplicate → connect
+  new boards, or a public template link). Then verify with
   `vibe_ask` which board IDs the copy actually reads — re-pointing has kept the
   original boards in about half of reported cases.
 - **Connect/disconnect boards on an existing app** → not an MCP tool yet; UI Boards

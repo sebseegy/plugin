@@ -5,19 +5,8 @@ description: "Report the current status of a project — what's been done and wh
 
 # Project Status (task)
 
-> **First, run `refresh-check`** (lightweight, automatic): it does a cheap ID-only
-> check for new calls and pulls summaries for any genuinely new ones before this
-> task reads context. It's near-instant when nothing's new and silent unless it
-> pulls something. Then proceed.
->
-> **Environment guard — before judging any build progress:** read `build.stage` in
-> the project `meta.json`. If it's `transferred`, `client_build` or `live` and the
-> client account has no MCP access, do NOT call anything "not done" or "missing"
-> because it isn't in the Spaces/demo account — that workspace is a stale snapshot.
-> Use Notetaker calls, deliverables and Basti's confirmation instead, and mark
-> board-level facts "unverified — in <client> account". If `build.stage` is missing
-> or `unknown`, ask once where the build lives and save the answer. Details:
-> "monday environments" in PROJECT-STRUCTURE.md.
+> **Before you start:** follow "Before every delivery task" in `../PROJECT-STRUCTURE.md`
+> (run `refresh-check`; never judge build progress from a stale demo workspace).
 
 
 Give a grounded current-state read of a project. Read `PROJECT-STRUCTURE.md` for how

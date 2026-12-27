@@ -6,12 +6,9 @@ Source: https://support.monday.com/hc/en-us/articles/360001276465
 
 ## CRITICAL RULES (never break these)
 
-1. **No math symbols for operations** — NEVER use `+`, `-`, `*`, `/` for math. Use functions instead: `SUM()`, `MINUS()`, `MULTIPLY()`, `DIVIDE()`
-   - ❌ `{Revenue} - {Cost}`
-   - ✅ `MINUS({Revenue},{Cost})`
-   - ❌ `{Hours} * {Rate}`
-   - ✅ `MULTIPLY({Hours},{Rate})`
-   - NOTE: `>`, `<`, `=`, `>=`, `<=` ARE allowed inside conditions (e.g. `IF({Number}>100,...)`)
+1. **Arithmetic** — symbols (`+`, `-`, `*`, `/`, with parentheses) and functions (`SUM()`, `MINUS()`, `MULTIPLY()`, `DIVIDE()`) both work
+   - `{Revenue} - {Cost}` is the same as `MINUS({Revenue},{Cost})`
+   - Source: https://support.monday.com/hc/en-us/articles/360001235445 (modified 15 Sep 2026)
 
 2. **Column names in curly braces** — always `{Column Name}` exactly as it appears on the board, case-sensitive
 

@@ -1,5 +1,7 @@
 # Vibe platform facts
 
+> Viewer access, boards per app, credits, background work and the board-ID rule: `../../monday-vibe/references/vibe-facts.md` wins over this file.
+
 Loaded on demand from `vibe-board-builder`. Re-verify anything stakes-sensitive against the mondayall knowledge base or #ask-vibe-ai before quoting it to a client.
 
 ## What is Monday Vibe?
@@ -67,8 +69,8 @@ Vibe is monday.com's AI-powered app builder. It reads structured data from board
 - **Permission-bound on boards** — users see only board data they have access to. On **public**
   apps this guarantee disappears entirely (see below) — there is no per-user access model unless
   you build one yourself. Vibe DB has an entirely different visibility model, also covered below.
-  **Separately, viewer-license users cannot access Vibe apps at all — by design** (confirmed in a
-  live internal thread, 2026-08-20). This is a harder gate than the general public-app caveat: it
+  **Separately, viewer-license users can't open Vibe apps that show board data unless the account
+  has the Growth package** (support, modified 19 Nov 2026). This is a harder gate than the general public-app caveat: it
   blocks even fully authenticated internal monday users on a Viewer seat, not just external/public
   visitors. If a client's rollout includes viewer-tier internal staff, budget for either upgrading
   their license or building the public/token-based access path instead. Additionally: **guests can
@@ -263,8 +265,8 @@ Status as of 2026-08-21: **Full Release**, but heavily gated — don't assume it
   per-user gate, no login, no SSO, nothing — if you need one, you build it entirely out of board
   (or Vibe DB) data. Public apps read/write directly to the real connected boards, not an
   anonymized copy — an external user's edit goes straight to production board data.
-- **Viewer-license users cannot access Vibe apps at all — confirmed by design, not a bug** (live
-  internal thread, 2026-08-20). This is a harder, separate gate from the "no per-user access
+- **Viewer-license users can't open Vibe apps that show board data without the Growth package**
+  (support, modified 19 Nov 2026). This is a harder, separate gate from the "no per-user access
   model" point above — it applies even to fully authenticated internal monday users on a Viewer
   seat, not just external/public-link visitors.
 - **Guests can view on desktop but not on the mobile app** (confirmed live, 2026-08-14) — a real
@@ -325,7 +327,7 @@ management approves and project managers only work on their own project.
 **Who can get in**
 - Any account member can open a published private app; **board permissions are the floor** —
   the app reads and writes as the viewer and cannot elevate their access. Users need Member
-  access to every connected board their screens touch. Viewer seats can't open Vibe apps;
+  access to every connected board their screens touch. Viewer seats need the Growth package;
   guests need both the boards and the app object.
 - Anything narrower than that is the app's job, and **must be enforced server-side on every
   read and write**. Hidden navigation, a missing button or a `lock=1` URL parameter is not

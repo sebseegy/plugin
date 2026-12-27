@@ -47,6 +47,35 @@ Outputs, by mode:
   Pipedrive, Zoho), customer stories, webinars (e.g. "Win more bids with AI
   (Construction)", Oct 2026, agent use cases).
 - **Use Case Library account** (crm-usecases.monday.com) for demo and download of customisations.
+- **CRM Specialists workspace** (monday.monday.com/workspaces/866729; owners Dana Aviv,
+  Borahmie Chon, Lauren Lelli, Ron Kimhi):
+  - "How to set up your CRM demo workspace" (doc 18425619048): the **"Perfect CRM"
+    workspace template** (template center, search "perfect CRM", install as new
+    workspace) in monday-demo-us1/eu1/au1 or via the workspace app; Vibe templates
+    "CRM headquarters" and "Account Intelligence" install separately; the Sales demo
+    app fills timelines with dummy E&A data; Mockingbird (monday Tools extension)
+    fills empty homepage widgets. Fastest way to build a client prototype in a demo
+    account before rebuilding in the client account.
+  - "How to demo monday CRM" (doc 18424090727): the current story and the agent
+    roles: **Lexi** (lead sourcing to ICP, with scoring), **Alex** (calling and
+    qualifying), **Brett** (Prep Me meeting brief), **Piper** (pipeline health
+    report and deal-risk flags from the team's own stage times); qualified lead →
+    contact, account and opportunity created by a workflow; governance (agents only
+    run what's switched on, never delete data, credit controls, audit trail).
+  - "CRM + campaigns Email Features Comparison Table" (doc 18415772612): when to use
+    E&A, Sequences, Mass Email or campaigns.
+  - Forms: **"Account Association Turn On - ENT before April 4"** (board 9159194313;
+    use your own email, not the client's) and **"CRM Feature Early Granting"**
+    (board 18411977832, e.g. manual email association).
+  - Boards: "🔥 What's new? CRM 🔥" (3891747617), "✨ CRM AI Use Cases" (7786574081:
+    Sidekick, Vibe, agents, AI blocks, Notetaker ideas), "Q1 CRM Features Summary" (18404715277).
+- **Related plugins** (not installed; check before duplicating work):
+  `monday-crm-sales` (org marketplace, crm-cluster: crm-demo-builder turns a
+  discovery transcript into a tailored demo workspace, crm-discovery-prep (MEDDPICC),
+  crm-references, crm-sdr-outreach-prep) and **monday CRM** (Anthropic directory,
+  by monday.com: workspace-builder, automate-crm, data-cleanup, forecast,
+  run-sequence, meeting-to-deal, activity-insights). Use them for demos and
+  day-to-day CRM work; this skill stays the implementation method.
 
 ## Gate 0: Freshness
 

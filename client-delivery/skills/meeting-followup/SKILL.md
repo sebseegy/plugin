@@ -5,11 +5,7 @@ description: "Drafts and saves a post-meeting follow-up email to Gmail drafts us
 
 # Meeting Follow-Up Email Skill
 
-Turns a monday.com AI notetaker meeting summary into a warm, professional follow-up email saved as a Gmail draft — ready for the sender to review and send.
-
-> **Configure the sender once:** replace `[your-monday-email]` with your monday.com
-> address and `[Your name]` with your name (or set these in user preferences) so
-> the draft is addressed and signed correctly.
+Turns a monday.com AI notetaker meeting summary into a short, direct follow-up email saved as a Gmail draft — ready for the sender to review and send.
 
 ---
 
@@ -79,15 +75,15 @@ Cross-reference the notetaker participants (who actually joined) against the cal
 |---|---|---|
 | Client attendees who **joined** (non-@monday.com) | `to` | Non-@monday.com emails in notetaker participants list |
 | Client invitees who **did not join** (non-@monday.com) | `cc` | In calendar attendees but not in notetaker participants, and non-@monday.com |
-| monday.com CSM / AM / team (joined or invited) | `cc` | All @monday.com emails from both sources, excluding [your-monday-email] |
-| the sender ([your-monday-email]) | exclude | This is the sender |
+| monday.com CSM / AM / team (joined or invited) | `cc` | All @monday.com emails from both sources, excluding sebastianse@monday.com |
+| the sender (sebastianse@monday.com) | exclude | This is the sender |
 | Calendar resource emails (e.g. `@resource.calendar.google.com`) | exclude | These are room/resource bookings, not people |
 
-**Gmail API constraint:** `to` cannot be empty. If no external client emails are found, use `[your-monday-email]` as a placeholder and note it clearly.
+**Gmail API constraint:** `to` cannot be empty. If no external client emails are found, use `sebastianse@monday.com` as a placeholder and note it clearly.
 
 ### Step 4 — Write the email
 
-**Tone:** Warm and friendly — confident, direct, no fluff. monday.com brand voice. Active voice. No filler openers ("Hope this finds you well", "Just wanted to..."), no jargon.
+**Tone:** Basti's voice: short, direct, friendly, no flowery filler. Active voice. No filler openers ("Hope this finds you well", "Just wanted to..."), no jargon.
 
 **Subject line format:** `Follow up | [Client] <> Monday.com | [Date DD Month YYYY]`
 - Example: `Follow up | VM02 TCX <> Monday.com | 28 April 2026`
@@ -97,7 +93,7 @@ Cross-reference the notetaker participants (who actually joined) against the cal
 ```
 Hi [first name(s) of To recipients],
 
-[One warm, direct opener sentence]
+[One direct opener sentence]
 
 **Key Topics**
 - [Decision — past tense: "Aligned on...", "Confirmed that...", "Agreed to..."]
@@ -108,16 +104,16 @@ Hi [first name(s) of To recipients],
 2. **[Owner]:** [Action]
 [number list formatting each; bold owner; include all owners including the sender]
 
-** Recording:**[gong link]
+**Recording:** [link, if there is one]
 
 **Next Session**
 Our next session will be [Date and time if known, or "TBC".], where we will cover ...
 
 Kind regards,
-[Your name]
+Basti
 ```
 
-**Section headers:** Bold, no colons — `**Key Decisions**`, `**Action Items**`, `**Next Session**`
+**Section headers:** Bold, no colons — `**Key Topics**`, `**Action Items**`, `**Next Session**`
 
 **Opener by meeting type:**
 - Post-kickoff: "Thank you again for your time today."
@@ -125,7 +121,7 @@ Kind regards,
 - Longer/strategic: "Thanks for your time today — here are the key points from our meeting and next steps."
 
 **Sign-off:** `Kind regards,
-[Your name]` only — no "Best regards"
+Basti` only — no "Best regards"
 
 ### Step 5 — Save to Gmail drafts
 

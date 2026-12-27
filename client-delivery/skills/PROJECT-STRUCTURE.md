@@ -1,9 +1,21 @@
 # Drive structure & path contract (reference)
 
 The single source of truth for WHERE everything lives in the client shared drive.
-Every skill files its inputs and outputs according to this. Skills inline what they
-need, so they don't depend on this file at runtime — it's the maintainer reference.
+Every skill files its inputs and outputs according to this. Delivery tasks read it at
+runtime, starting with "Before every delivery task" below.
 Naming is plain and human (no phase numbers). Filesystem is case-insensitive.
+
+## Before every delivery task
+
+1. **Run `refresh-check`.** It looks for new calls by ID, pulls summaries only for new
+   ones, and stays silent when there are none.
+2. **Environment guard, before judging build progress.** Read `build.stage` in the project
+   `meta.json`. If it's `transferred`, `client_build` or `live` and the client account has
+   no MCP access, don't call anything "not done" or "missing" because it isn't in the
+   Spaces/demo account: that workspace is a stale snapshot. Use Notetaker calls,
+   deliverables and Basti's confirmation, and mark board-level facts "unverified — in
+   <client> account". If `build.stage` is missing or `unknown`, ask once where the build
+   lives and save the answer. Details: "monday environments" below.
 
 ## The hierarchy: Client → SKU/Contract → Project
 

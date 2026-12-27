@@ -11,7 +11,8 @@ the exported source. Every prompt you write goes through him, so each one must b
 copy-paste-ready, scoped to one job, and verifiable from what he can paste back.
 
 Platform facts (board limits, Vibe DB, public apps, credits, Memory) live in
-`vibe-board-builder` — read its relevant section before asserting a platform capability, and
+`vibe-board-builder`, and the shared ones in
+`../monday-vibe/references/vibe-facts.md` (which wins) — read the relevant section before asserting a platform capability, and
 re-verify anything stakes-sensitive against the mondayall knowledge base or #ask-vibe-ai.
 This skill holds the *loop* and the production lessons.
 
@@ -42,7 +43,7 @@ Before the first prompt of a session, establish (ask only for what's missing):
   on? Vibe DB in use (no draft/live split — draft tests write real data)?
 - **Source** — latest code export path, and which prompt it predates ("src 5 = before the last prompt").
 - **App Memory** — what Vibe has "Saved to memory". Stale memory re-imposes old rules.
-- **Who uses it** — roles, license types (Viewers can't open Vibe apps), internal vs public.
+- **Who uses it** — roles, license types (Viewers need the Vibe Growth package), internal vs public.
 
 If a project folder exists, keep the card and the prompt log in
 `<Project>/docs/vibe-prompt-log.md` so the next session starts from facts, not recall.
@@ -53,7 +54,7 @@ If a project folder exists, keep the card and the prompt log in
 |---|---|---|
 | App UI, app logic, server functions, in-app diagnostics | **Vibe** | Only Vibe edits the app |
 | Read/audit/fix board data or schema in an account you can't reach via MCP | **Sidekick** (read-only first, then gated writes) | Sidekick sees the account; Vibe only sees connected boards |
-| "When X happens on a board, create/link items" (provisioning, cross-board create) | **monday workflow/automation** | Native, event-driven; Vibe has no background jobs |
+| "When X happens on a board, create/link items" (provisioning, cross-board create) | **monday workflow/automation** | Native, event-driven; Vibe runs only while open by default |
 | Call an external service (REST API) | **Vibe**, via the API Requests integration | API-token auth only (no OAuth), GET/POST/PUT, 1 credit per call and per page. Basti adds the token in the integration; the prompt never contains the key and the code must never hardcode it |
 | Trigger on a mirror column | **Legacy recipe built by hand in the UI** | `create_automation` (workflow engine) rejects mirror triggers; the legacy recipe with `mirrorColumnConfig` works but isn't in the public API |
 | New board columns | **Sidekick / MCP / by hand first**, then a Vibe prompt that resolves them by ID and halts if missing | Keeps schema changes verifiable and out of app code (Wren pattern); Vibe's board-editing subagent exists but wasn't relied on |
@@ -111,7 +112,7 @@ Rules for every prompt:
 - **Plain words, exact labels.** Quote status/dropdown labels verbatim (including client typos
   like "Call Off Recieved").
 - **Credits are real.** Cost depends on complexity and the AI model chosen in Vibe; observed
-  35–454 credits per prompt. Large multi-part prompts cost most and failed prompts still charge.
+  35–454 credits per prompt. Large multi-part prompts cost most and failed runs have used credits too.
   Don't spend a prompt on cosmetics while correctness is open.
 - **Point, don't describe, for UI changes.** Tell Basti to click the element with the element
   selection tool and keep the prompt to what should change.

@@ -55,3 +55,6 @@ Evidence: B - support.monday.com/hc/en-us/articles/36207944364434.
 ### P4b - refresh of P4 wording (SKILL.md L157) [C070]
 In P4's new text, name the feature "Vibe Automations" and replace "rolling out to first customers from 29 Nov 2026" with "rolling out to customers in the coming weeks (Or Ron, 13 Dec 2026); beta access on request with the account's BB id". Still one team, no support article: soften, do not reverse.
 Evidence: B - https://monday.slack.com/archives/C094ZQJJ8GH/p1797148309001059
+
+## 2026-12-26 - APPLIED
+P4 (with the P4b wording), P5, P6 applied on Basti's approval (chat, 2026-12-26). The shared facts now live in monday-vibe/references/vibe-facts.md; update that file first.

@@ -285,8 +285,9 @@ rather than improvising queries against them.
 2. **`create_workflow`** — creates one empty workflow shell in a workspace and
    returns `workflowObjectId` + `workflowDraftId`. Do this once per new flow you
    decomposed in the design.
-3. **`invoke_workflow_updater`** — the builder (replaced `invoke_workflow_expert`,
-   which is gone from the MCP as of 2026-11-30). It changes **one workflow draft**
+3. **`invoke_workflow_updater`** — the builder for a draft.
+   (`invoke_workflow_expert`, with a live|draft mode, is exposed again since 2026-12-15 but
+   untested: keep using the updater, and check the live tool list.) It changes **one workflow draft**
    from a plain-language request and needs `workflowObjectId` **and**
    `workflowDraftId`. Write the prompt as **one specific change per numbered
    line**: the operation (add, remove, change), the target step by number, title
@@ -320,7 +321,9 @@ rather than improvising queries against them.
    in the editor. Say so plainly; never claim a workflow is live.
 7. **`manage_workflow_permissions`** — only when the user asks who can access the
    workflow: list, add, set role (editor / viewer), remove, transfer ownership
-   (needs an explicit confirm).
+   (needs an explicit confirm). Workflows have one Owner plus Editors and Viewers
+   (released Nov 2026): at handover, transfer ownership to the client's service or admin
+   account and leave yourself as viewer, or remove yourself.
 
 ## Classic Automations use a separate, simpler pair
 
@@ -345,9 +348,9 @@ rather than improvising queries against them.
 - **`get_workflow_editor_link`** - creates the editor link plus a short handoff
   summary shown in the editor chat. Call it after the last change to a workflow;
   never hand-write a workflow URL.
-- Tool history: `invoke_workflow_expert` (the builder until Nov 2026) and
-  `publish_workflow` are no longer exposed. If either reappears, or the updater
-  is missing, check the live tool list before following these steps.
+- Tool history: `invoke_workflow_expert` was removed on 2026-11-30 and is exposed again
+  since 2026-12-15; `publish_workflow` is still not exposed. The set keeps moving, so
+  check the live tool list before following these steps.
 
 ## Build sequence
 

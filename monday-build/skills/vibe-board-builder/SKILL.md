@@ -14,6 +14,9 @@ Facts in this skill were last verified against monday.com's internal mondayall k
 
 ## Platform essentials (read before designing)
 
+Shared Vibe facts (viewer access, boards per app, credits, background work, board-ID rule):
+`../monday-vibe/references/vibe-facts.md`. It wins over anything below.
+
 Full detail, dates and sources: [references/platform-facts.md](references/platform-facts.md). Read the
 relevant section there before asserting a capability to a client.
 
@@ -27,15 +30,15 @@ relevant section there before asserting a capability to a client.
   server-side where possible, or use Vibe DB.
 - **External APIs** — supported via the API Requests integration (API-token auth only, no
   OAuth, GET/POST/PUT, 1 credit per call and per page). Email via Gmail/Outlook.
-- **No background jobs** — apps run only while open. Nothing on a board can call into the app —
+- **Background work** — apps run only while open (Vibe Automations is in limited rollout). Nothing on a board can call into the app —
   see "Board → app signalling" in platform-facts.
 - **Access** — board permissions are the floor and the app cannot elevate them. Viewer seats
-  can't open Vibe apps. Public apps have no per-user layer. Private-app access and deep links:
+  need the Growth package. Public apps have no per-user layer. Private-app access and deep links:
   platform-facts → "Private app access and entry points".
 - **Memory** — Vibe saves App Memory on its own during builds; audit it after rule changes.
   Memory holds instructions, never data.
 - **Credits** — build/edit prompts charge by complexity and chosen model (observed 35–454 per
-  prompt), failed ones too; in-app AI actions ~8 credits per run.
+  prompt). Budget failed prompts as charged. In-app AI: see the shared facts.
 - **Plan mode** — the "Plan" toggle proposes features, design and a flowchart before building;
   Discuss mode is now described internally as limited/unreliable.
 - **No version control / staging** — duplicate the app before risky changes.
@@ -52,8 +55,8 @@ Ask (or infer from context):
 - **Audience & roles** — who uses the app and what can each role do? If any audience is external
   (no monday account), flag early that you'll need the Public Vibe Apps path and a homegrown
   auth pattern (platform-facts → Public Vibe Apps) — this materially changes the architecture,
-  not just the publish step. If any audience is internal-but-Viewer-license, flag that too — Vibe
-  apps are blocked for Viewer seats regardless of publish status. If any external audience is
+  not just the publish step. If any audience is internal-but-Viewer-license, flag that too — Viewer
+  seats need the Growth package. If any external audience is
   expected to use mobile, flag the guest-desktop-only limitation too.
 - **Role gates and entry points (internal apps)** — if roles see different things (e.g.
   management approves, PMs only enter their own project), identify the **people column** that
@@ -426,7 +429,7 @@ The Vibe filter UI displays label text verbatim — it's user-facing copy.
 - Scatter board/column IDs through the app's code — they live in one column map module
 - Vague Vibe prompt ("make it look good") — specify layout, colours, filter logic, empty states
 - Assume a public app has any access control by default — it doesn't; build it yourself
-- Assume a Viewer-license user can access any Vibe app, public or not — they can't, by design
+- Assume a Viewer-license user can open the app without the Vibe Growth package
 - Assume a guest can view a public app on mobile — desktop-only, confirmed
 - Trust a Vibe completion message about security/access logic without an independent code trace
 - Trust a generic "infrastructure-related" failure message as an actual diagnosis — it's often a

@@ -35,7 +35,7 @@ Full list of all skills with one line each: [docs/SKILL-INDEX.md](docs/SKILL-IND
 | "Where are we?" on one project | `status` |
 | Not sure what is next | `services-help` |
 | Need the exact words from a call | `pull-gong-transcripts` |
-| Slides or documents | `presentation-design`, `morph-ppt`, `officecli` |
+| Slides or documents | `presentation-design`, `officecli` |
 
 ### Building on monday.com (`monday-build`)
 

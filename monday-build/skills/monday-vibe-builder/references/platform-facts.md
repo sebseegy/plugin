@@ -1,5 +1,7 @@
 # Vibe platform facts (verified 2026-09-24)
 
+> Viewer access, boards per app, credits, background work and the board-ID rule: `../../monday-vibe/references/vibe-facts.md` wins over this file.
+
 Status legend: **GA** full release · **GR** gradual release · **RM** roadmap · **BUG**
 open bug · **?** unconfirmed. Re-verify anything client-facing that's >3 weeks old.
 Primary sources: #ask-vibe-ai (C094ZQJJ8GH), #vibe-mcp (C0B4W9FR9KM), monday.monday
@@ -57,7 +59,7 @@ Vibe FAQ (https://monday.monday.com/docs/18397954182), 2026 Release Board
 | Bucket | Price/mo | Boards/app | Public apps + password | Notes |
 |---|---|---|---|---|
 | 10 apps ("Starter") | $100 | 5 | No (business decision) | Not available to Enterprise 50+ seats |
-| 25 apps ("Growth") | $250 | 20 | Yes | Viewer read-only access coming here first |
+| 25 apps ("Growth") | $250 | 20 | Yes | Includes viewer access (support, 19 Nov 2026) |
 | 50 / 100 / 250 / 500 | $500 / $1k / $2.5k / $5k | 20 | Yes | Same features as Growth |
 - Board limit cannot be raised (higher limits in dev, no ETA, maybe not this year).
 - Quota counts **published** apps only (internal or public). Drafts free of quota;
@@ -75,7 +77,7 @@ Vibe FAQ (https://monday.monday.com/docs/18397954182), 2026 Release Board
 |---|---|
 | Build prompt — Gemini Flash | ~10–20 |
 | Build prompt — Claude Sonnet (default) | ~30–50 |
-| Build prompt — Claude Opus | ~200–600 per Vibe FAQ Nov 2026 (support article: 50–500; older FAQ: up to 1,000+) |
+| Build prompt — Claude Opus | ~50–500 (support, 2 Dec 2026) |
 | Plan mode | "a bit more" than a plain build prompt, often fewer prompts overall |
 | Runtime AI action (summarize, translate, web search, chatbot answer) | 8 per call |
 | File/PDF/image extraction | 8 per file |
@@ -106,9 +108,8 @@ Vibe FAQ (https://monday.monday.com/docs/18397954182), 2026 Release Board
 - **Guests**: "anything except building" — must be invited to the app AND every
   connected board. Guests: desktop yes; mobile guest access was reported not to work
   (Aug) — verify before promising.
-- **Viewers**: sources conflict (2026-11-24). Vibe FAQ: viewers can open and use apps read-only,
-  Growth only, live for all Growth accounts. Support article 28451758349842: viewers cannot open
-  apps that show board data. Confirm on the account before promising.
+- **Viewers**: can't open apps that show board data, except on Growth, which includes viewer
+  access (support 28451758349842, modified 19 Nov 2026; Vibe team 30 Nov).
 - Same-domain users can't be made guests to avoid seats (by design).
 - Mobile: apps run in the monday mobile app; admins can set a Vibe app as a user
   group's mobile home (Admin → Mobile apps → Create mobile experience). No offline
@@ -187,8 +188,9 @@ as guests to dodge seats is a licensing issue — don't propose it.
 | Stop button | GA | 2026-09-18 |
 | Runtime AI image generation | GR 100% | 2026-09-14 |
 | Request to publish (ENT) | GR | 2026-09-22 |
-| Viewer read-only (Growth) | RM | ~end Oct 2026 |
-| 50 boards/app, OAuth for API Requests, scheduled jobs, pre-deploy QA agent, faster API, external user seats, direct code edit | RM | — |
+| Viewer access (Growth) | Included | 2026-11-19 |
+| 50 boards/app, OAuth for API Requests, scheduled jobs, pre-deploy QA agent, faster API, external user seats | RM | — |
+| Direct code edit through the monday MCP (`vibe_edit_code`) | Released | 2026-12-15 |
 
 ## 9. Not supported (don't design around these)
 - Background/scheduled jobs — nothing runs unless the app is open (email "sync"
@@ -196,7 +198,7 @@ as guests to dodge seats is a licensing issue — don't propose it.
 - Creating automation recipes.
 - OAuth APIs (API-key auth only; GET/POST/PUT). Anyone who opens the app sees what
   the key can access.
-- Direct code editing / code export / pushing code (paste snippets into chat).
+- Code export as a download. (Reading and editing code works through the monday MCP: `vibe_get`, `vibe_edit_code`.)
 - Rollup columns; formulas depending on mirrors; Capacity Manager data; filtering by
   mirror column in API.
 - File storage in Vibe DB (use file columns or external storage via API).
@@ -208,8 +210,6 @@ as guests to dodge seats is a licensing issue — don't propose it.
 - Restoring deleted apps.
 
 ## 10. Known contradictions (state the uncertainty)
-- Opus credit range 50–500 vs 50–1,000+.
-- Viewer access ETA: "no ETA" → "end of year" → "end of Oct" / "couple of weeks".
 - Legacy grandfathering (pre-May 6 purchasers exempt from build credits) ended
   2026-08-10 per the pricing SOT; older Slack/FAQ answers still claim it — don't
   tell clients building is free.

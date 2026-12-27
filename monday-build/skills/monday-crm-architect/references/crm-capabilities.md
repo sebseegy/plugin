@@ -64,6 +64,33 @@ per-plan monthly limits. Confirm both before quoting.
 | monday campaigns Shared Contacts | One CRM board per account; no self-service revert | B, support 34012016755602 |
 | MCP | Preinstalled on all plans; CRM usable from Claude/ChatGPT | B, #cro-crm-updates 19 Nov |
 
+## Email channels (CRM Specialists doc 18415772612, Jun 2026, B internal) *(moves)*
+
+| | E&A | Sequences | Mass Email | monday campaigns |
+|---|---|---|---|---|
+| Plan | Standard+ | Pro+ | Pro+ | separate product, Pro & Enterprise |
+| Scale | 1:1 | 1:1 automated | small groups | 1:thousands |
+| Limits | 2,000 emails/day per connected account | unlimited sequences; 2,000/day per account | "50 at one time, 2,000 per day" (**conflict:** Q1 summary says the 500 bulk-select was restored in Mar 2026) | plan-based monthly limit; 100k/day |
+| Sends from | connected mailbox | connected mailbox | connected mailbox | dedicated domain; recipients can't reply |
+| In automations | yes | yes | no | no |
+| Templates / HTML | templates, no HTML | HTML, no templates | both | both, drag and drop |
+| Analytics | no | delivered, open, click | delivered, open, click | open, click, unsubscribe |
+
+## More from the CRM Specialists workspace and Q1 summary
+| Feature | Fact | Grade, source |
+|---|---|---|
+| CRM import | New import experience; groups supported | C, What's new 30 Sep 2026 |
+| Manual email association | Re-associate activities to the right item; also Smart Call, Notetaker, calendar meetings; select / deselect all | C, What's new Sep 2026; early granting form exists |
+| Gmail/Outlook contact sync | Manual sync into a CRM board at any time, with dedup | C, Q1 summary (Feb 2026) |
+| Required fields on mobile | Data validation enforced on mobile too | C, Q1 summary (Mar 2026) |
+| Quotes & Invoices v3 | Live template editor; consumption limits by plan with banners and lock | C, Q1 summary |
+| CRM automations tab | CRM-specific recipes in the Automation Center | C, Q1 summary |
+| Deal insights | Item-level risk score and next best action | C, Q1 summary (Jan 2026) |
+| Context layer | "Top Signals" on the homepage | C, What's new Aug 2026 |
+| WhatsApp | What's new says "released GA" 1 Dec; Product Updates board says beta | **conflict** (C vs C) |
+| Lean implementation package | Offered on the pricing page and help center for self-serve/SMB | C, Q1 summary |
+| Free CSM consultation | Yearly Pro+ (20+ seats) and at-risk accounts get free sessions in-product | C, Q1 summary |
+
 ## monday MCP (A, tool schemas read 15 Dec)
 
 - `propose-crm-setup`: read-only; runs its own short interview (max 3 questions),

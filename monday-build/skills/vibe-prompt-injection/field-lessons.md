@@ -57,7 +57,7 @@ proactively when writing any prompt that touches the area. Source in brackets.
 - **UI hiding is not security.** Every read/write re-checks identity server-side. A flag like
   `ENFORCE_PROJECT_PERMISSIONS = false` meant any member could edit every project's money. [WHSmith]
 - **Board permissions are the floor.** Any account member can open a published app; the app
-  can't elevate board access. Viewers can't open Vibe apps at all; guests need board + app
+  can't elevate board access. Viewers need the Vibe Growth package; guests need board + app
   access. Users must be Members with access to every connected board they need. [WHSmith]
 - **A people column as the access grant makes that column critical data.** When it's empty,
   everyone is refused. Check it's populated before rollout. [WHSmith]

@@ -47,3 +47,6 @@ Add `vibe_edit_code, vibe_answer`. vibe_edit_code behind the same approval gate 
 
 ## 2026-12-11 - APPLIED
 P8 and P9 applied to SKILL.md on Basti's approval (chat, 2026-12-11). P8 applied with a test-first caveat because it rests on one A source.
+
+## 2026-12-26 - APPLIED
+P3, P4, P5, P6, P7, plus the viewer sentence from monday-vibe P5 applied on Basti's approval (chat, 2026-12-26). P1 and P2 were already superseded. vibe_duplicate and vibe_collaborators are still untested on a real app (queue 38).

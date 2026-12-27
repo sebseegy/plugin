@@ -1,6 +1,6 @@
 ---
 name: monday-formulas
-description: "Write, fix, and explain monday.com Formula column formulas using only officially supported functions. Use whenever the user mentions a monday formula — writing a new one, fixing an invalid-formula error, checking if a column contains text, comparing dropdown/label values, handling blanks, asking why a formula returns nothing, or how to calculate something inside a board (even without the word 'formula'). Also triggers on FormulaLanguage, SEARCH, IF, AND, OR, SUBSTITUTE, LEN, SWITCH in a monday context. Uses only the official monday function library — no Excel/Sheets functions, no math symbols for arithmetic. Always use this skill rather than writing monday formulas freehand."
+description: "Write, fix, and explain monday.com Formula column formulas using only officially supported functions. Use whenever the user mentions a monday formula — writing a new one, fixing an invalid-formula error, checking if a column contains text, comparing dropdown/label values, handling blanks, asking why a formula returns nothing, or how to calculate something inside a board (even without the word 'formula'). Also triggers on FormulaLanguage, SEARCH, IF, AND, OR, SUBSTITUTE, LEN, SWITCH in a monday context. Uses only the official monday function library — no Excel/Sheets-only functions. Always use this skill rather than writing monday formulas freehand."
 ---
 
 # monday.com Formulas
@@ -22,10 +22,10 @@ Three modes:
 
 Non-negotiable. Every formula follows all of them.
 
-1. **NEVER use math symbols for operations.** `+`, `-`, `*`, `/` are never used for
-   arithmetic in monday formulas. Use the function: addition → `SUM(a,b)`,
-   subtraction → `MINUS(a,b)`, multiplication → `MULTIPLY(a,b)`, division →
-   `DIVIDE(a,b)`. (`>`, `<`, `=`, `>=`, `<=` ARE allowed inside conditions.)
+1. **Arithmetic: symbols and functions both work.** `+`, `-`, `*`, `/` with
+   parentheses, or `SUM`, `MINUS`, `MULTIPLY`, `DIVIDE` (support article
+   360001235445, modified 15 Sep 2026). Match the style already on the board;
+   for a new formula use whichever reads more clearly.
 2. **NEVER invent functions.** If it isn't in `references/functions.md`, it doesn't
    exist in monday. Never use: `VLOOKUP`, `SUMIF`, `COUNTIF`, `INDEX`, `MATCH`,
    `IFERROR`, `ISBLANK`, `DATEDIF`, `NETWORKDAYS`, `EDATE`, `EOMONTH`, `COUNTA`,
@@ -141,7 +141,6 @@ so the column summary shows N/A").
 
 | Check | What to look for |
 |---|---|
-| Math symbols | `+ - * /` for arithmetic → SUM/MINUS/MULTIPLY/DIVIDE |
 | Unsupported functions | Anything not in `references/functions.md` |
 | Missing curly braces | Column names without `{}` |
 | Smart quotes | Curly `"` instead of straight `"` — must retype in builder |

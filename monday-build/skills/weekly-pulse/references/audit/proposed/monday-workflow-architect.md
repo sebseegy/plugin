@@ -17,3 +17,6 @@ Old (L288): `3. **`invoke_workflow_updater`** — the builder (replaced `invoke_
 New: `3. **`invoke_workflow_updater`** — the builder for a draft. `invoke_workflow_expert` (prompt, workflowObjectId, mode live|draft) reappeared in the MCP on 2026-12-15 and can also answer questions about or change one workflow; keep using the updater for builds until the expert has been tested, and never assume either is present - check the live tool list.`
 Old (L348): `- Tool history: `invoke_workflow_expert` (the builder until Nov 2026) and `publish_workflow` are no longer exposed. If either reappears, ...`
 New: `- Tool history: `invoke_workflow_expert` was removed on 2026-11-30 and is exposed again since 2026-12-15; `publish_workflow` is still not exposed. The tool set is still moving (expert and reader were flagged as duplicates in a directory review, Dec 2026) - check the live tool list before following these steps.`
+
+## 2026-12-26 - APPLIED
+P1, P2 applied on Basti's approval (chat, 2026-12-26).

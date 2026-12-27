@@ -1,6 +1,6 @@
 ---
 name: vibe-design-explore
-description: "Optional design-phase step for a monday Vibe app: builds 3 genuinely different versions of ONE screen or component as a standalone HTML file with a variant picker, outside Vibe, so Basti or the client can flip through them and choose; the winning screenshot then goes into Vibe as prompt context. Use when two directions compete, the client wants to 'see options', or Basti says 'explore variants', 'show me 3 versions', 'prototype the dashboard first'. Explicit invocation only. Not for building inside Vibe (variants there cost credits per prompt)."
+description: "Build 3 different HTML versions of one Vibe screen, outside Vibe, to choose from. Use for 'show me 3 versions', 'explore variants'. Runs only when Basti asks for it."
 disable-model-invocation: true
 ---
 

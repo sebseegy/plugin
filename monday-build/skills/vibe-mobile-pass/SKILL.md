@@ -1,6 +1,6 @@
 ---
 name: vibe-mobile-pass
-description: "UI-improvements phase for a monday Vibe app used on phones (field teams, a Vibe app set as the mobile home, ops apps): applies the in-app fixes that make a web app feel native on a phone and the phone-layout rules for app screens, as paste-ready Vibe prompts, then gives Basti a real-device test script to run inside the monday mobile app. Use when Basti says 'mobile pass', 'it feels janky on the phone', 'field users', 'mobile-first', 'the phone layout is broken', 'zooms into the input', 'hover stuck on tap'. Not for desktop polish (vibe-screen-review)."
+description: "Fix how a Vibe app works on phones, plus a real-device test script. Use for 'mobile pass', 'janky on the phone', 'zooms into the input', field users."
 ---
 
 # Vibe mobile pass

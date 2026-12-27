@@ -1,6 +1,6 @@
 ---
 name: "vibe-prompt-injection"
-description: "Co-pilots the iterative prompt loop on a live monday.com Vibe app: Basti describes what he needs, this skill writes the exact prompt to paste into Vibe (or Sidekick, or a workflow spec when Vibe is the wrong tool), then reads Vibe's pasted reply back, judges whether it really landed, and writes the next prompt. Use whenever Basti says \"write the vibe prompt\", \"what should I prompt next\", \"here is vibe's reply/answer\", \"Vibe said\", \"prompt injection\", \"write the prompts to fix\", pastes a Vibe change log or \"App ready\" / \"Oops, something went wrong\" output, drops a Vibe code export folder (e.g. Downloads/src N), or asks why a Vibe app is slow, broken or insecure. Use vibe-board-builder instead for a greenfield app (boards + first build prompt); hand over to this skill once the app exists."
+description: "Change or fix an EXISTING Vibe app: write the next prompt to paste, then judge Vibe's reply. Use for 'Vibe said…', 'what should I prompt next', pasted Vibe output, slow, wrong or broken apps."
 ---
 
 # Vibe Prompt Injection

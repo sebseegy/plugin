@@ -1,6 +1,6 @@
 ---
 name: monday-discovery
-description: "Map a customer's current workflows, tools, team structure, pain points, and goals from a call transcript — producing a written discovery summary AND a visual process map. Use whenever the user says 'map this call', 'discovery map', 'analyze this meeting', 'what did we learn from this call', 'pull the notetaker', 'create a discovery summary', or references a discovery/kickoff/first call with a client. Pulls the transcript from monday Notetaker via MCP unless text is pasted. Also use for 'build ideas', 'how would I build this in monday', 'map out the build' — see the build-ideas step. The discovery-synthesis task delegates per-call mapping to this skill, then aggregates across calls."
+description: "Map ONE client call: workflows, tools, team, pain points, goals, as a summary plus visual map. Use for 'map this call', 'what did we learn from this call', 'how would I build this' from a call. Several calls → discovery-synthesis."
 ---
 
 # monday Discovery Mapper

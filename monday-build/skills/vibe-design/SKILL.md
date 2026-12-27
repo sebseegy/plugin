@@ -1,6 +1,6 @@
 ---
 name: vibe-design
-description: "Front door for the Vibe design skills in monday-build. Reads where a monday Vibe app stands (no build yet, core screens working, polishing, about to go to UAT) and points to the ONE design skill to run next, with the reason and what to bring. Never runs a skill itself. Use when Basti says 'vibe design', 'which design skill', 'what's next for the design', 'make the vibe look better', 'where do I start with the UI', or asks for design help on a Vibe app without naming a phase."
+description: "Pick the right Vibe design step when Basti doesn't name one. Use for 'vibe design', 'which design skill', 'where do I start with the UI'. Screenshots already pasted → vibe-screen-review."
 ---
 
 # Vibe design — front door

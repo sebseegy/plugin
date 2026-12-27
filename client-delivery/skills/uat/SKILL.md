@@ -1,6 +1,6 @@
 ---
 name: uat
-description: "Two modes for UAT. Script mode builds a non-technical UAT test script from the architecture spec and process map. Triage mode categorizes UAT feedback into bug / scope creep / training gap / nice-to-have / blocker with a prioritized fix list and effort estimates. Use when the user says 'UAT script', 'test script', 'triage UAT feedback', 'categorize the UAT results'. Files outputs into the project's deliverables/ folder."
+description: "UAT for a client build: write the non-technical test script, or sort feedback into bug, scope creep, training gap, blocker. Use for 'UAT script', 'triage UAT feedback'. Stress-testing a Vibe app → vibe-break-test."
 ---
 
 # UAT — Script & Triage (task)

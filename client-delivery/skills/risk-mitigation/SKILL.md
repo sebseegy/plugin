@@ -1,6 +1,6 @@
 ---
 name: risk-mitigation
-description: "Run a monday.com Risk Mitigation Package (EMEA PS policy) end to end: check the request is a Package and not a Consultation or product referral, then produce the three package documents: (1) the Kickoff (Strategic Optimization Workshop agenda + KO deck content), (2) the client closing document (Options Paper / Recommendation document: current status, findings, options with pros and cons, next steps), and (3) the internal closing (PS Projects board update with the account-risk note, Salesforce project summary and SKU item update, marked free of charge). Use whenever Basti says 'risk mitigation', 'RM package', 'risk package', 'strategic optimization workshop', 'options paper', 'recommendation document', 'design options paper', 'close the risk mitigation', 'SF summary for the free audit', or is assigned an at-risk account by the PS Team Lead, even if he only names the client. Files outputs into the project's deliverables/ folder. Not for paid PS closure (closure-package) or a generic kickoff (kickoff)."
+description: "Run the free Risk Mitigation Package for an at-risk account: kickoff workshop, options paper, internal closing with Salesforce summary. Use for 'RM package', 'strategic optimization workshop', 'options paper', 'free audit'."
 ---
 
 # Risk Mitigation Package (task)

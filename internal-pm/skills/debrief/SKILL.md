@@ -1,11 +1,6 @@
 ---
 name: debrief
-description: >
-  Run a structured Socratic teaching debrief after any project, session, or complex working
-  conversation to ensure deep, verified understanding. Triggers on: "/debrief", "debrief this",
-  "debrief the session", "teach me what we just did", "run a debrief", "post-project debrief",
-  "knowledge transfer", "make sure I understood this", "quiz me on this session". Always use
-  this skill when a debrief is requested — do not improvise a format without it.
+description: "Teach Basti what a session or project just did, by asking questions until he can explain it. Use for 'debrief this', 'teach me what we just did', 'quiz me on this session'. Kickoff debrief → kickoff."
 ---
 
 # Debrief

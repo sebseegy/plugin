@@ -1,6 +1,6 @@
 ---
 name: vibe-design-direction
-description: "Design phase for a monday Vibe app, BEFORE the first build prompt: decides what each screen must answer, picks a visual style, maps the client's brand to theme tokens, and returns a paste-ready design block for prompt 0 plus a Vibe Memory entry. Use when starting a new Vibe app, a new client, a rebrand, or when Basti says 'design direction', 'brand the vibe', 'make it look like the client', 'theme it', 'what should it look like', or 'never ship the default look'. Replaces vibe-brand-theming. Not for reviewing an existing app (use vibe-screen-review)."
+description: "Set the look of a NEW Vibe app before the first prompt: client brand, style, tokens, what each screen answers. Use for 'brand the vibe', 'make it look like the client', rebrands. Existing app → vibe-screen-review."
 ---
 
 # Vibe design direction

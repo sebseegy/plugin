@@ -1,6 +1,6 @@
 ---
 name: monday-mls-advisor
-description: Decision advisor for monday.com multi-level subitems (MLS, multi-level boards, nested subitems, sub-subitems, rollup columns). Tells a consultant whether a client really needs MLS, what they gain and lose (automations, dashboards, formulas, mirrors, views, permissions, API, AI, portfolio, scale), and which alternative architecture meets the same underlying goal. Use whenever a client asks for "multi-level subitems", "more than one level of subitems", "subitems of subitems", "a WBS / work breakdown structure", "deeper hierarchy", "rollups from subtasks", or when reviewing / proposing / migrating an MLS board. Also use to draft the client-facing MLS recommendation or proposal. Not for general board design without a hierarchy question (use monday-solution-architecture) or raw limit lookups (use monday-scaling-watch).
+description: "Decide whether a client really needs multi-level subitems, and what to use instead. Use for 'subitems of subitems', 'WBS', 'deeper hierarchy', 'rollups from subtasks', or MLS reviews and migrations."
 ---
 
 # monday Multi-Level Subitems (MLS) Advisor

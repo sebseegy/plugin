@@ -1,6 +1,6 @@
 ---
 name: hypercare-report
-description: "Produce a weekly hypercare/support report — scans the week's support tickets, Slack threads, check-in notes, and issue logs to surface issue patterns, classify root causes, read adoption signals, and recommend actions — in both an internal version and a client-safe version. Use when the user says 'hypercare report', 'weekly support report', 'how is adoption going'. Files outputs into the project's deliverables/ folder. Well-suited to managed-services engagements."
+description: "Weekly support report for one account after launch: issue patterns, root causes, adoption, actions, in internal and client-safe versions. Use for 'hypercare report', 'how is adoption going'."
 ---
 
 # Hypercare / Weekly Support Report (task)

@@ -1,6 +1,6 @@
 ---
 name: deepen
-description: Rewrites a task prompt to be deeper (not bigger) using the field-expert method and Felix Rieseberg's ambition framework (Depth, plus Altitude and Range when warranted), then executes the rewritten prompt immediately. Use whenever the user says "deepen this prompt", "make this deeper", "/deepen", "rewrite my prompt like a top pro would", "level up this prompt", "be more ambitious with this", or hands over a task and wants it done at expert depth. Also use when a previous output felt shallow, generic, or pre-digested. Asks clarifying questions only if blocked, shows the rewritten prompt, then runs it without waiting.
+description: "Rewrite a task prompt to expert depth, then run it. Use for 'deepen this', 'be more ambitious with this', 'rewrite my prompt like a top pro would', or when the last output felt shallow or generic."
 ---
 
 # Deepen

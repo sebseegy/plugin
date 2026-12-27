@@ -1,6 +1,6 @@
 ---
 name: discovery-synthesis
-description: "Synthesize multiple discovery calls and consultant notes into a Process Map (current-state workflows, pain points, stakeholders, decision logic, integration needs) plus an internal gaps list — flagging contradictions between stakeholders rather than averaging them out. Use when the user says 'process map', 'synthesize discovery', 'map their workflows'. For mapping a single call in depth, delegates to monday-discovery. Files outputs into the project's deliverables/ folder."
+description: "Combine several discovery calls and notes into one process map plus a gaps list, showing where stakeholders contradict each other. Use for 'process map', 'synthesize discovery'. A single call → monday-discovery."
 ---
 
 # Discovery Synthesis (task)

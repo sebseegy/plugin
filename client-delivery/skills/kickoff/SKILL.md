@@ -1,6 +1,6 @@
 ---
 name: kickoff
-description: "Two modes for a client kickoff. Prep mode builds a tailored kickoff-call agenda from the handover brief. Debrief mode (after the call) reconciles what was learned against what was expected and updates the open-questions list. Use when the user says 'kickoff agenda', 'prep the kickoff', 'kickoff debrief', 'what did we learn at kickoff'. Files agenda and debrief into the project's deliverables/ folder."
+description: "Client kickoff: build the agenda before it, or debrief after it against what was expected. Use for 'kickoff agenda', 'prep the kickoff', 'what did we learn at kickoff'. Risk package kickoff → risk-mitigation."
 ---
 
 # Kickoff — Prep & Debrief (task)

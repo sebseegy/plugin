@@ -1,6 +1,6 @@
 ---
 name: go-no-go
-description: "Produce a Go/No-Go launch assessment — checks everything built against the original requirements, lists open UAT blockers and go-live risks, assesses training status, delivers a GO/NO-GO verdict — then drafts a client-facing launch email and an internal CS handover note. Use when the user says 'go/no-go', 'launch assessment', 'are we ready to launch', 'launch email'. Files outputs into the project's deliverables/ folder."
+description: "Launch readiness check: requirements, open UAT blockers, risks, training, GO/NO-GO verdict, launch email draft. Use for 'are we ready to launch', 'go/no-go', 'launch email'."
 ---
 
 # Go / No-Go (task)

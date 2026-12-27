@@ -1,6 +1,6 @@
 ---
 name: vibe-motion-pass
-description: "UI-improvements phase for a monday Vibe app: decides what should and shouldn't animate, fixes motion that feels wrong, and supplies exact values (easing curves, durations, press feedback, reduced motion) as paste-ready Vibe prompts. Three modes: FIND (where motion would genuinely help, and where it must not), FIX (review motion Basti recorded or screenshotted), SPEC (a motion block for prompt 0 or Vibe Memory). Use when Basti says 'motion pass', 'animations', 'make it feel smoother/snappier', 'it feels sluggish', 'add hover effects', 'transitions', or 'polish the feel'. Not for slow data loading (vibe-prompt-injection) or naming effects (vibe-motion-words)."
+description: "Decide what should move in a Vibe app and give exact timings. Use for 'animations', 'transitions', 'hover effects', 'feels sluggish'. Slow loading → vibe-prompt-injection."
 ---
 
 # Vibe motion pass

@@ -1,6 +1,6 @@
 ---
 name: monday-vibe-builder
-description: "Build monday vibe apps END-TO-END through the monday MCP (vibe_* tools incl. vibe_edit_code, vibe_duplicate, vibe_collaborators) — variant selection, board prep, sequenced build prompts, async polling, QA, publish and client handover. Use whenever Claude should actually build, extend, fix, speed up, rebuild or publish a Vibe app rather than just hand over a prompt: 'build the vibe for [client]', 'create a vibe app via MCP', 'spin up a vibe portal', 'make this vibe public', 'our vibe app is slow / missing items', 'rebuild this board-view vibe as a full app', 'duplicate this vibe for another client', or any client use case where a custom monday app is the answer and the MCP is connected. Also use when scoping or estimating a Vibe build for a client (variant, package tier, credits, effort), since the same platform constraints drive the plan. Prefer this over monday-vibe (which only writes a paste-ready prompt) whenever the monday MCP Vibe tools are available. Not the Vibe React design system."
+description: "Claude builds, extends, duplicates or publishes a Vibe app itself through the monday MCP. Use for 'build the vibe for [client]', 'make this vibe public', Vibe effort and credits. Prompts Basti pastes → vibe-prompt-injection."
 ---
 
 # monday vibe builder (via MCP)

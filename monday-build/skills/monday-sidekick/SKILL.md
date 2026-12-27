@@ -1,7 +1,6 @@
 ---
 name: monday-sidekick
-description: >
-  Runs a structured interview with the consultant and produces an optimized monday.com Sidekick instruction prompt — specific, grounded in the board context, and ready to configure. Use this skill whenever the consultant says "sidekick prompt", "configure sidekick", "write sidekick instructions", "set up sidekick for", "sidekick for this board", or any variation of wanting to set up or improve a Sidekick configuration for a board or workspace. Also trigger when the consultant describes a use case where a user needs an in-context AI helper inside a board — drafting updates, summarizing threads, answering questions about items, suggesting next steps. If the consultant already has a Sidekick prompt she wants reviewed, use this skill to critique and rewrite it. Always use this skill rather than writing Sidekick instructions freehand.
+description: "Write or fix the Sidekick instructions for a board or workspace. Use for 'sidekick prompt', 'set up sidekick for this board'. Work that runs on a trigger without a person asking → monday-agents."
 ---
 
 # monday-sidekick

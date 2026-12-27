@@ -1,6 +1,6 @@
 ---
 name: monday-crm-architect
-description: "Structure and set up monday CRM in a client's account: discovery, pipeline and board design (Leads, Contacts, Accounts, Deals, Activities, custom boards), plan-gated features, a client-ready CRM setup proposal, and the build (monday MCP propose-crm-setup / build-crm-setup behind an approval gate, then a manual checklist for what the tools don't create). Use whenever a client needs a sales pipeline, lead or deal tracking, account/contact management, or a CRM migration from HubSpot, Salesforce, Pipedrive or spreadsheets, or when Basti says 'monday CRM', 'set up the CRM', 'CRM structure', 'pipeline design', 'CRM for [client]', 'lead to deal', 'sequences', 'forecasting', even if he only names the client. Also for reviewing or fixing an existing monday CRM. Not for ticketing (monday-service-architect), generic WM boards (monday-solution-architecture), CRM agents in depth (monday-agents) or hours/SOW only (monday-scoping)."
+description: "Design, propose, build or review a monday CRM: leads, contacts, accounts, deals, pipelines, forecasting, migration. Use for 'CRM for [client]', 'pipeline design', 'move from HubSpot/Salesforce'. Ticketing → monday-service-architect."
 ---
 
 # monday CRM Architect

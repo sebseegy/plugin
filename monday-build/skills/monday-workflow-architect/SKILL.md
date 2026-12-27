@@ -1,6 +1,6 @@
 ---
 name: monday-workflow-architect
-description: "Design AND build monday.com workflow logic — block-based Workflow Builder (triggers, conditions, if/else, delay/wait, AI blocks, MCP/HTTP blocks) and classic board Automations — from trigger-to-action architecture through live execution via the monday MCP (invoke_process_planner, create_workflow, invoke_workflow_updater, invoke_workflow_reader, validate_workflow, create_automation). Use for workflow LOGIC, not board schema: 'design/build a workflow for X', 'automation or workflow?', 'what blocks do I need', 'why did my workflow get disabled', 'set up an automation when Z happens', any multi-step trigger/condition/action ask — even without the words 'workflow'/'automation', e.g. 'when a deal closes, do three things automatically'. Pulls monday-scaling-watch for current limits, aitp-advisor for AI scope, hands off to monday-build-docs. Not for board/dashboard architecture (monday-solution-architecture) or formulas (monday-formulas)."
+description: "Design and build workflows and automations: triggers, conditions, actions. Use for 'when X happens, do Y', 'automation or workflow?', 'why did my workflow stop'. Webhook, Code or HTTP blocks → monday-workflow-specialist."
 ---
 
 # monday Workflow Architect (design → build)

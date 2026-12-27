@@ -1,6 +1,6 @@
 ---
 name: meeting-followup
-description: "Drafts and saves a post-meeting follow-up email to Gmail drafts using the monday.com AI notetaker summary, with automatic fallback to Gong email summaries (from do-not-reply@gong.io) if notetaker notes are absent. Trigger this skill whenever the user mentions an external meeting has ended, a notetaker summary is available, they want to send a follow-up, or says anything like \"follow up on that meeting\", \"draft a follow-up\", \"meeting just ended\", \"notetaker summary is in\", or \"write a follow-up email\". Also trigger proactively if the user pastes or references a meeting summary and hasn't yet sent a follow-up."
+description: "Draft the follow-up email after an external meeting, from the Notetaker summary, into Gmail drafts. Use for 'follow up on that meeting', 'meeting just ended', or a pasted meeting summary."
 ---
 
 # Meeting Follow-Up Email Skill

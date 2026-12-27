@@ -1,6 +1,6 @@
 ---
 name: monday-formulas
-description: "Write, fix, and explain monday.com Formula column formulas using only officially supported functions. Use whenever the user mentions a monday formula — writing a new one, fixing an invalid-formula error, checking if a column contains text, comparing dropdown/label values, handling blanks, asking why a formula returns nothing, or how to calculate something inside a board (even without the word 'formula'). Also triggers on FormulaLanguage, SEARCH, IF, AND, OR, SUBSTITUTE, LEN, SWITCH in a monday context. Uses only the official monday function library — no Excel/Sheets-only functions. Always use this skill rather than writing monday formulas freehand."
+description: "Write, fix or explain a monday Formula column. Use for any calculation inside a board, 'invalid formula', blanks, label comparisons, date differences, even if nobody says 'formula'."
 ---
 
 # monday.com Formulas

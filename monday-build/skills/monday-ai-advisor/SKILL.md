@@ -1,7 +1,6 @@
 ---
 name: monday-ai-advisor
-description: >
-  Explains monday.com AI features clearly, helps the consultant understand when to use each one, and acts as a decision guide when she's unsure which AI tool fits a situation. Use this skill whenever the consultant asks "what's the difference between X and Y", "when should I use an agent vs sidekick", "explain how AI columns work", "can monday AI do X", "what are the limits of", "how do I pitch this AI feature", "which AI feature is best for", or any question about understanding, comparing, or explaining monday.com AI capabilities. Also trigger when the consultant is preparing to demo or pitch AI to a client and needs a clear, jargon-free way to explain it. This skill explains and advises — it does not build. For building, it hands off to the right builder skill.
+description: "Explain and compare monday AI features, in general or for a pitch. Use for 'agent vs sidekick', 'can monday AI do X', 'how do I pitch this'. Ideas for a specific client → monday-ai-suggester; what shipped → monday-ai-changelog."
 ---
 
 # monday-ai-advisor

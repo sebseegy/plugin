@@ -1,6 +1,6 @@
 ---
 name: "monday-ai-changelog"
-description: "Dated log of confirmed monday.com AI/Vibe/platform releases and incidents, built from weekly-pulse runs. Use this whenever Basti asks \"what shipped recently\", \"what's new with Vibe/Sidekick/Agents\", wants a quick baseline before explaining or pitching an AI feature, or wants to check whether a specific release (Vibe Plan Mode, Vibe Memory, Sidekick on Telegram/WhatsApp, AI blocks reading formula columns, etc.) has landed and what tier/status it's at. Also check this before answering monday-ai-advisor / monday-ai-suggester / monday-vibe / monday-scaling-watch style questions, since it holds the most recent confirmed findings pending a live Slack/board check."
+description: "What monday recently shipped in AI, Vibe and the platform, with date and status. Use for 'what's new', 'what shipped recently', 'has [feature] landed'. Limits and numbers → monday-scaling-watch."
 ---
 
 # monday.com AI/platform changelog

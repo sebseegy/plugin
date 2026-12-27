@@ -1,15 +1,6 @@
 ---
 name: monday-build-docs
-description: >
-  Creates client-facing build documentation and process flow diagrams for monday.com
-  implementations. Use this skill any time the user asks to "make documentation",
-  "document this build", "write up how this works", "create a process flow", "document
-  the workflow", "summarize the setup", "write client docs", or wants to explain a
-  monday.com configuration to a client or stakeholder. Also triggers when the user
-  says things like "put this in a doc", "create a visual of the flow", "make a diagram
-  of this", or asks to document any monday.com board, automation, form, or multi-board
-  system. Always produce BOTH a markdown document AND a process flow diagram unless
-  the user explicitly asks for only one.
+description: "Write client documentation and a flow diagram for a finished monday build. Use for 'document this build', 'write client docs', 'make a diagram of this flow'."
 ---
 
 # monday.com Build Documentation Skill

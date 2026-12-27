@@ -1,6 +1,6 @@
 ---
 name: vibe-screen-review
-description: "UI-improvements phase for a monday Vibe app whose core screens already work: reviews screenshots of each screen against an evidence-based rubric for app screens (does the biggest block answer the screen's question, colour only on data, honest numbers and states, alignment, generated-dashboard tells) and returns a ranked findings table plus paste-ready one-change Vibe prompts. Use when Basti says the app 'looks generic', 'looks off', 'make it nicer', 'polish the UI', 'review the screens', 'critique this vibe', or pastes Vibe screenshots asking what to improve. Not for motion (vibe-motion-pass), phones (vibe-mobile-pass) or data bugs (vibe-prompt-injection)."
+description: "Review screenshots of a working Vibe app and return ranked visual fixes with prompts. Use for 'looks generic', 'make it nicer', 'polish the UI', pasted Vibe screenshots. Phones → vibe-mobile-pass; wrong data → vibe-prompt-injection."
 ---
 
 # Vibe screen review

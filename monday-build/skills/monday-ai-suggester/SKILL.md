@@ -1,6 +1,6 @@
 ---
 name: monday-ai-suggester
-description: Suggests how monday.com AI features (Agents, Sidekick, Vibe, AI-powered automations) could solve a specific client's workflow problems. Use this skill whenever the consultant says "AI ideas", "AI use cases", "AI suggestions", "how can AI help here", "map AI to this", "AI angle on this case", or any variation about applying monday AI to a client situation. Also auto-trigger when the consultant runs monday-discovery AND mentions "we'll use AI for this case" (or similar) — append AI suggestions to the discovery output. Always pulls live AI release info from Slack, the monday AI tracking boards, and the ICs Product Updates board before suggesting, so recommendations reflect the latest features. Light by default: one table of ideas, deeper only on request.
+description: "AI ideas for a specific client's problems, checked against current releases. Use for 'AI ideas for [client]', 'how can AI help here', 'AI angle on this case'. Comparing features in general → monday-ai-advisor."
 ---
 
 # monday-ai-suggester

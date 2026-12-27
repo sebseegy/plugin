@@ -1,6 +1,6 @@
 ---
 name: closure-package
-description: "Produce a three-part project closure package — a client-facing closure report, an internal delivery retrospective (scope changes, timeline vs plan, risks that materialized), and a Customer Success handover brief with relationship context. Use when the user says 'close the project', 'closure package', 'wrap up the project'. Reads the project's full deliverables history; files outputs into the project's deliverables/ folder. (Professional-services task; managed services rarely closes.)"
+description: "Close a paid project: client closure report, internal retrospective, CS handover brief. Use for 'close the project', 'wrap up the project'. Free risk packages → risk-mitigation; reusable learnings → solution-card."
 ---
 
 # Closure Package (task)

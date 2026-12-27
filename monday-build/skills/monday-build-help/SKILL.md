@@ -1,6 +1,6 @@
 ---
 name: monday-build-help
-description: "Navigator for the monday-build plugin: given what Basti wants to build, fix or decide on monday.com, names the ONE skill to run next, why, and what to bring. Use when he says 'which skill', 'where do I start', 'what should I use for this', 'help me pick', or describes a build task without naming a skill. Never runs a skill itself. For where a client PROJECT stands and the next delivery step, use client-delivery:services-help instead."
+description: "Pick the right monday-build skill for something Basti wants to build, fix or decide. Use for 'which skill', 'where do I start'. Next step in a client project → services-help."
 ---
 
 # monday-build: which skill, when

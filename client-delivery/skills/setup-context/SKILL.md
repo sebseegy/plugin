@@ -1,6 +1,6 @@
 ---
 name: setup-context
-description: "Internal context-fetch engine, normally run BY project-setup — not a direct entry point. Pulls call SUMMARIES for every client call — monday Notetaker first, Gong only for gaps — plus account data from Kremer, into the client-level Client Context and All Calls folders, and builds the call-inventory Google Sheet. If a user invokes this directly, redirect them to project-setup (the entry point) unless they explicitly want to re-pull context for an already-set-up client. Does NOT create folder structure and does NOT pull verbatim transcripts (that is pull-gong-transcripts)."
+description: "Internal engine that project-setup runs to pull call summaries and account data to the shared drive. Direct use only to re-pull everything for an existing client. New calls only → update-context."
 ---
 
 # Set Up Client Context (internal engine)

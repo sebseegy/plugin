@@ -1,6 +1,6 @@
 ---
 name: monday-workflow-specialist
-description: "Specialist for the ADVANCED blocks of monday.com's Workflow Builder - webhook trigger, Code block (Python), HTTP request and API call, Run any MCP action, JSON Parser, Categorize with AI, loops, run-once/manual trigger, external-app blocks - and the patterns that combine them: one workflow serving N boards, cross-board lookups and writes, status guards, team/user provisioning, external systems posting into monday, calling external APIs. Use whenever the ask involves a webhook trigger or payload, 'Code block', HTTP request block, calling api.monday.com from a workflow, parsing JSON in a workflow, 'can a workflow do X that no native block does', Code output binding failures, or consolidating N near-identical workflows. Owns block-level capability and patterns; monday-workflow-architect owns automation-vs-workflow, tiers, limits and the build sequence. Not for board schema (monday-solution-architecture) or formulas (monday-formulas)."
+description: "Advanced Workflow Builder blocks: webhook, Code (Python), HTTP request, MCP action, JSON, loops. Use for webhook payloads, external APIs, one workflow for many boards. Ordinary automations → monday-workflow-architect."
 ---
 
 # monday Workflow Specialist - advanced blocks and patterns

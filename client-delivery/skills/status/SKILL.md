@@ -1,6 +1,6 @@
 ---
 name: status
-description: "Report the current status of a project — what's been done and where things stand — by reading the project's deliverables, context, and calls. Use when the user asks for project status, 'where are we', a progress update, or a health check. Reads from the client/SKU/project structure in the shared drive; produces a status read in chat (saves one only if asked)."
+description: "Where one client project stands: done, open, risks. Use for 'where are we', 'project status', 'progress update', 'health check'. All projects for Friday or a 1:1 → weekly-client-review; what to run next → services-help."
 ---
 
 # Project Status (task)

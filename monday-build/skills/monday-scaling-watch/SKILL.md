@@ -1,18 +1,6 @@
 ---
 name: monday-scaling-watch
-description: >-
-  Reference knowledge of monday.com's scaling limits and scale initiatives, PLUS
-  a Slack workflow that checks whether any of it has changed. Use whenever the
-  user asks about monday board/dashboard/API limits (items per board, connected
-  items, columns, subscribers, widgets, automation/workflow caps, file storage,
-  Excel import/export), about mondayDB (2.0/3.0) scale, Portfolio at Scale (PAS),
-  Vibe app board limits, or performance at scale. ALSO use it when the user asks
-  "what's the latest", "has this changed", "any updates on", "check Slack for",
-  or "is this still true" about any monday scaling limit or initiative — these
-  numbers move, so verify against Slack before answering. Trigger even when the
-  user names a specific limit (e.g. "is it still 750 connected items per
-  portfolio board?"). Not for monday API/GraphQL authoring (use
-  monday-solution-architecture) or formula authoring (use monday-formulas).
+description: "monday limits and scale: items, columns, connected boards, widgets, API, mondayDB, Portfolio at Scale. Use for 'what's the limit', 'is it still 750?', 'will this scale'. Checks Slack for changes."
 ---
 
 # monday Scaling Watch

@@ -1,6 +1,6 @@
 ---
 name: vibe-break-test
-description: "QA phase for a monday Vibe app, before UAT or go-live: stress-tests each screen with realistic worst-case data (long hyphenated names, unbreakable emails, one-letter names, missing fields, 0 / 1 / 1,000+ items, huge numbers, non-Latin and RTL text, emoji, every status at once) loaded onto a MOCK board that is swapped in and out, then reports what broke with a fix prompt for each. Use when Basti says 'break test', 'stress test the vibe', 'edge cases', 'worst case data', 'does it hold up with real data', or is preparing UAT. Never runs against live client boards or Vibe DB."
+description: "Stress-test a Vibe app with worst-case data on a mock board before UAT or go-live. Use for 'break test', 'edge cases', 'does it hold up with real data'."
 ---
 
 # Vibe break test

@@ -1,6 +1,6 @@
 ---
 name: vibe-motion-words
-description: "Reference for any phase: turns a vague description of a motion or UI effect into its exact name ('the bouncy thing when a menu opens' → Pop in; 'the iOS overscroll snap-back' → Rubber-banding) so Basti can prompt Vibe or brief a designer precisely, and flags effects that monday Vibe guidance discourages. Use when Basti asks 'what's it called when…', describes an effect without its name, or wants the right word for a Vibe prompt."
+description: "Find the name of an animation or UI effect from a vague description. Use for 'what's it called when…'. Whether to use it → vibe-motion-pass."
 ---
 
 # Vibe motion words

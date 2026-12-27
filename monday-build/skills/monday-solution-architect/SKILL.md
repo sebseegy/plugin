@@ -1,6 +1,6 @@
 ---
 name: "monday-solution-architect"
-description: "Research and propose a high-quality solution to a monday.com product problem from a client. Use this skill whenever a client (or Basti on behalf of a client) asks how to do something in monday.com — especially complex architecture questions like portfolio hierarchy, cross-board automation logic, advanced formula columns, subitems at scale, dashboard rollups, or product configuration questions. Triggers on phrases like \"how do I...\", \"can monday do...\", \"client is asking about...\", \"what's the best way to...\", \"solution for [monday problem]\", \"is there a way to...\", \"propose a solution\", or any question about monday.com platform capabilities. Also use this skill proactively when Basti pastes a client message or question into the chat without explicit instruction — if it looks like a monday problem, solve it. Also covers account-activation/entitlement asks (trials, feature grants, integrations, automations packages, billing state) via the Bigbrain permissions reference. For monday Service work (ticketing, shared inboxes, SLAs, portal, Service AI) use monday-service-architect instead."
+description: "Answer a client's 'can monday do X?' or 'how do we do X?' with a researched solution and a draft reply. Use for pasted client questions, feature or trial activation. Designing boards from scratch → monday-solution-architecture."
 ---
 
 # Monday Solution Architect

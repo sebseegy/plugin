@@ -1,6 +1,6 @@
 ---
 name: local-setup-context
-description: Local counterpart to client-delivery:setup-context (v2). For a new or existing client folder under Work/Clients/, gathers everything that already exists (files already on disk, monday Notetaker calls, Gong gap-fill, Kremer account + contract data) and files it into the canonical client structure from Clients/CLAUDE.md, then updates CLAUDE.md, meta.json, SKU meta, account-overview.md, call-inventory.md and decisions-log.md. Use when Basti says "set up this client locally", "new client folder", "local setup-context", "pull everything for [client]", "reconcile/clean up the [client] folder", "refresh the client context", or points at a client folder that is empty, messy, or missing meta.json / Client Context / All Calls. Reach for it whenever a client folder's context or organization is the thing being worked on, even if the skill isn't named.
+description: "Set up, fill or clean a LOCAL client folder under Work/Clients: files, Notetaker calls, account data, CLAUDE.md. Use for 'new client folder', 'set up [client] locally', 'clean up the [client] folder'. Shared drive → project-setup."
 ---
 
 # local-setup-context (v2)

@@ -1,7 +1,6 @@
 ---
 name: monday-ai-columns
-description: >
-  Runs a structured interview with the consultant and produces an optimized configuration for monday.com AI columns and AI-powered automation actions — including AI summarize, AI classify, AI extract, AI generate, and AI-powered formula columns. Use this skill whenever the consultant says "AI column", "AI formula", "magic column", "set up an AI column", "AI automation action", "help me configure the AI column", or any variation of wanting to add AI-powered column logic or automation steps. Also trigger when the consultant describes a use case involving text classification, sentiment detection, field extraction, auto-summarization, or AI-generated content inside a board. If the consultant has an existing AI column prompt she wants improved, use this skill to critique and rewrite it. Always use this skill rather than configuring AI columns freehand.
+description: "Configure an AI column or AI automation step: summarize, classify, extract, generate. Use for 'AI column', 'classify these items', 'extract fields from this text', or to fix an AI column prompt."
 ---
 
 # monday-ai-columns

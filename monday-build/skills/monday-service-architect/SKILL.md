@@ -1,6 +1,6 @@
 ---
 name: monday-service-architect
-description: "Produce a monday Service solution scope and build proposal for a client — ticket architecture, channels, threading, SLAs, routing, AI triage, portal, cross-product links — grounded in Service best practice and verified product limitations. Use whenever a client's need is ticketing, a shared inbox, help desk, aftercare/warranty claims, ITSM/HR service desk, SLA tracking, a customer/requester portal, or Service AI agents; when Basti says 'monday Service', 'service proposal', 'ticketing for [client]', 'replace their inbox', 'aftercare', 'SLA timers'; or when a client sends feedback on a Service build ('replies create new tickets', 'can we change the subject', 'how are tickets assigned'). Pulls monday-scaling-watch for limits, aitp-advisor for AI selection, monday-workflow-architect for workflow logic. Not for generic WM/CRM board design (monday-solution-architecture) or effort/SOW only (monday-scoping)."
+description: "Design and propose monday Service: tickets, shared inbox, SLAs, portal, help desk, aftercare. Use for 'ticketing for [client]', 'replace their inbox', or Service feedback like 'replies create new tickets'."
 ---
 
 # monday Service Architect

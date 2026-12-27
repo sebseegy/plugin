@@ -1,6 +1,6 @@
 ---
 name: project-setup
-description: "Create the shared-drive folder structure for an IC engagement — at whichever level is needed: a brand-new client (root + Client Context + All Calls + first SKU + first project), a new SKU/contract under an existing client, or a new project under an existing SKU. Builds the correct meta.json at each level and records which monday accounts the client has (client account vs Spaces/demo build account) so later skills never judge progress from the wrong one. For a brand-new client it also runs setup-context to pull calls + account data. Use when the user says 'set up a project', 'new client', 'add a project', 'new SKU/contract', 'scaffold the folders', or points at an empty/new folder. Infers names from existing meta.json or the folder name rather than interrogating."
+description: "Create the SHARED-DRIVE folders and meta.json for a new client, SKU or project. Use for 'set up a project', 'add a project', 'new SKU', 'scaffold the folders'. Local folder under Work/Clients → local-setup-context."
 ---
 
 # Project Setup (scaffold the structure)

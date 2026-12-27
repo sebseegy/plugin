@@ -1,6 +1,6 @@
 ---
 name: call-prep
-description: Prepare for a client call as a monday.com implementation consultant. Use this skill whenever the user says things like "help me prepare for a call", "prep me for my meeting", "I have a call with [client]", "get me ready for my session", or shares project notes/chat history and asks for call preparation. The skill produces a structured prep document with next steps reminder, call intro script, and suggested questions. Trigger even if the user just pastes a block of notes or chat messages and says something vague like "call is tomorrow" or "what should I cover?".
+description: "Prep for an upcoming client call: next steps, intro script, questions to ask. Use for 'prep me for my call with [client]' or pasted notes with 'call is tomorrow'. Kickoff agenda → kickoff; 1:1 with his manager → weekly-client-review."
 ---
 
 # Call Prep — monday.com Implementation Consultant

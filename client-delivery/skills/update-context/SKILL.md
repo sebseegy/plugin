@@ -1,6 +1,6 @@
 ---
 name: update-context
-description: "Incrementally refresh a client's context with anything new since the last sync. Pulls SUMMARIES for only new calls — monday Notetaker first, Gong only for gaps — into the client-level All Calls folder, refreshes account data, re-tags new calls (project/relevance/audience), and updates the call-inventory Sheet. Use when new calls have happened, or the user says 'update context', 'pull new calls', 'refresh the context'. Like setup-context, summaries only — full transcripts stay on-demand via pull-gong-transcripts."
+description: "Pull new client calls and account data since the last sync, summaries only. Use for 'update context', 'pull new calls', 'refresh the context'. Full transcript → pull-gong-transcripts."
 ---
 
 # Update Client Context

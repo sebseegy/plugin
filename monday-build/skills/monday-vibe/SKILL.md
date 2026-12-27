@@ -1,6 +1,6 @@
 ---
 name: monday-vibe
-description: "Design and prompt monday vibe apps — monday.com's AI-powered no-code app builder at monday.com/vibe. Use whenever the user wants to build an app on monday vibe, mentions 'monday vibe', asks to create a custom app or view inside monday.com, wants to turn a workflow into an app, says 'vibe coding' or 'generate a vibe prompt', or describes a work problem and is a monday user (they may not know vibe exists). Interviews the user, then outputs a ready-to-paste vibe prompt. monday vibe changes fast and the team accumulates internal know-how, so this skill ALWAYS checks current vibe docs on support.monday.com AND searches Slack for internal recommendations before advising — never from memory alone. This is NOT the Vibe Design System (React) or the monday apps developer MCP. If the monday MCP Vibe tools are connected and Claude should build the app itself, use monday-vibe-builder instead."
+description: "Write one paste-ready prompt for a new, simple Vibe app. Use for 'vibe prompt', 'custom app in monday'. Several boards, roles or a client → vibe-board-builder; Claude builds it → monday-vibe-builder; app exists → vibe-prompt-injection."
 ---
 
 # monday vibe App Design & Prompting

@@ -1,6 +1,6 @@
 ---
 name: pull-gong-transcripts
-description: On-demand, targeted retrieval of FULL verbatim Gong transcripts for specific calls. Use when a consultant or another skill needs the complete transcript text of one or more specific Gong calls (by conversation id) — not summaries, and not the whole account. Triggers include "pull the full transcript for that call", "get verbatim for that conversation", or invocation as /pull-gong-transcripts. setup-context captures summaries for all calls; this skill deepens specific ones to full transcripts.
+description: "Get the full word-for-word Gong transcript of specific calls. Use for 'pull the full transcript', 'verbatim'. Summaries → update-context."
 ---
 
 # Pull Gong Transcripts (targeted, on-demand)

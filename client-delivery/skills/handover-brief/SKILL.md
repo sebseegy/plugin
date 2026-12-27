@@ -1,6 +1,6 @@
 ---
 name: handover-brief
-description: "Produce an internal Handover Brief that synthesizes pre-sales artifacts and sales-call context — surfacing promises, pain points, red flags, budget/timeline signals, and open questions before the first client call. Use when the user says 'handover brief', 'parse the sales handover', 'what did sales promise', or is taking over a newly-sold engagement. Files the brief into the project's deliverables/ folder."
+description: "Turn the sales handover into an internal brief: promises, pain points, red flags, budget, open questions. Use for 'what did sales promise', 'parse the sales handover', or a newly sold project."
 ---
 
 # Handover Brief (task)

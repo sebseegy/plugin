@@ -1,11 +1,6 @@
 ---
 name: monday-magic-prompt-architect
-description: >
-  Generates production-ready Monday Magic prompts from a client use-case description. Use this skill
-  whenever Basti says "write a monday magic prompt", "build a magic prompt", "magic prompt for [client/use case]",
-  "generate a monday magic setup", or any variation on creating a prompt for monday.com's AI workspace builder.
-  Also triggers when Basti pastes a client brief and asks to turn it into a Monday Magic input. The output
-  is a complete, copy-pasteable Magic prompt — not a plan, not a template, the actual prompt.
+description: "Write a ready-to-paste Monday Magic prompt (the AI workspace builder) from a client brief. Use for 'magic prompt for [client]'. Vibe app prompts → monday-vibe."
 ---
 
 # Monday Magic Prompt Architect

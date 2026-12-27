@@ -1,6 +1,6 @@
 ---
 name: client-workspace
-description: Sets up (or repairs) a Claude Code workspace inside a local client folder under Work/Clients/, so every Claude Code session starts with the client's latest context and knows where earlier chats stopped. Installs a SessionStart hook that injects Client Context/project-state.md plus a list of files changed since the last handoff, a /handoff project skill, and a continuity block in the client CLAUDE.md. Use when Basti says "set up the Claude Code workspace for [client]", "make [client] ready for Claude Code", "session continuity", "where did the other chats stop", "handoff setup", or when starting Claude Code on a new client. Run after local-setup-context. Never overwrites existing files.
+description: "Set up or repair Claude Code session continuity in a local client folder: start hook, /handoff, project-state.md. Use for 'make [client] ready for Claude Code'. Run after local-setup-context."
 ---
 
 # client-workspace

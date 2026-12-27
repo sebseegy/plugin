@@ -1,9 +1,6 @@
 ---
 name: karpathy-guidelines
-description: >
-  Basti's rules for writing or changing code: scope, testing limits and approvals. Use when the
-  task writes, fixes or refactors code or scripts, including Workflow Builder Code blocks. Not for
-  documents, boards, Vibe prompts or other non-code work.
+description: "Rules for writing or changing code: scope, testing limits, approvals. Use when a task writes, fixes or refactors code or scripts, including Workflow Builder Code blocks. Not for documents, boards or Vibe prompts."
 ---
 
 # Coding rules

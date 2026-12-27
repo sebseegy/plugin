@@ -1,6 +1,6 @@
 ---
 name: monday-agents
-description: "Design, instruct, and build monday.com native AI Agents (Agent Factory / the AI Agent builder — digital workforce, monday service AI, CRM AI Sales Agent). Use whenever the user wants to build a monday agent, write or fix an agent's instructions/prompt, choose a trigger/activation, decide what to delegate to an agent, or asks 'how do I make a monday agent do X', 'why isn't my agent behaving', 'what should I put in the instructions'. Runs a structured interview to produce a ready-to-build configuration, or critiques and rewrites an existing one. monday's agent platform changes fast, so this skill ALWAYS verifies capabilities against support.monday.com before giving specifics — never answer from memory alone. Use this rather than writing agent instructions freehand."
+description: "Design, write or fix a monday AI agent: trigger, instructions, boards, actions. Use for 'build an agent that…', 'why isn't my agent behaving', 'agent instructions'. Board assistant that answers questions → monday-sidekick."
 ---
 
 # monday.com AI Agents

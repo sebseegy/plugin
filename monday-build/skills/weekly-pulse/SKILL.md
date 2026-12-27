@@ -1,15 +1,6 @@
 ---
 name: weekly-pulse
-description: >-
-  Basti's claim audit of the toolkit, run every two weeks. Re-verifies the load-bearing claims in
-  the monday AI and platform skills against primary sources (API schema, MCP tool
-  lists, support docs, owner announcements), logs changes, queues unresolved
-  questions for named owners, proposes SKILL.md patches for approval, and produces a
-  short review. Use when Basti asks "run my pulse", "weekly review", "what's new /
-  what did I miss", "audit the skills", "are the skills current" - and automatically
-  every two weeks via the scheduled task. Lens: Enterprise EMEA delivery + AITP / AI
-  Champion work. Not for one-off "is X still true" checks (use monday-scaling-watch /
-  monday-ai-advisor).
+description: "Audit the facts inside Basti's own skills against current sources and propose patches. Use for 'run my pulse', 'audit the skills', 'are the skills current'. Product news → monday-ai-changelog."
 ---
 
 # Pulse = claim audit, every two weeks

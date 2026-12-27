@@ -1,6 +1,6 @@
 ---
 name: weekly-client-review
-description: "Turns a week of raw activity across ALL of Basti's client projects into (a) one draft board update per project and (b) a 1:1 agenda plus pre-read for his manager, built from primary sources and checked against the system of record. Two modes: friday (board updates) and one-on-one (manager 1:1 prep). Use when Basti says 'Friday review', 'draft my board updates', 'weekly updates', 'prep my 1:1', 'what do I tell my manager', 'pre-read', or names his manager with '1:1'. Portfolio-wide and weekly: for one project's status in chat use client-delivery:status; for one managed-services account use client-delivery:hypercare-report. Drafts only - never posts an update, never sends a message."
+description: "Prep Basti's 1:1 with his manager, or draft the Friday board updates, across ALL client projects. Use for 'Friday review', 'draft my board updates', 'prep my 1:1'. Drafts only. One project → status."
 ---
 
 # Weekly client review

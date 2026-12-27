@@ -1,6 +1,6 @@
 ---
 name: services-help
-description: "The navigator for the monday.com Services toolkit. Reads the current state of a project — deliverables present, engagement type, recent calls, open questions, context freshness — and recommends a primary next task plus a few valid alternatives, each with the reason it fits and the exact command. Never runs tasks itself; it points. Use when the user says 'what should I do next', 'what can I do here', 'where are we', 'what skills are available', 'help', or seems unsure which task to reach for. For a full status write-up, point to /status."
+description: "Pick the next step in a client project: reads its state and names the skill to run. Use for 'what should I do next', 'which delivery skill'. Written status → status; build questions → monday-build-help."
 ---
 
 # Services Toolkit — Navigator

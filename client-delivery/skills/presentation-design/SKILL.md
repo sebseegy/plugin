@@ -1,10 +1,6 @@
 ---
 name: presentation-design
-description: >
-  Design rules for slides someone presents live: story first, one message per slide, few words, big
-  type. Use when Basti will present the deck on a call or in a room ("I have a client presentation
-  on Friday"), or wants such slides planned, improved or critiqued ("too busy", "not landing"). Not
-  for decks people read on their own (sent as PDF, options papers, reports, handover decks).
+description: "Design rules for slides Basti presents live: story, one message per slide, few words, big type. Use to plan, improve or critique them ('too busy', 'not landing'). Not for decks people read on their own (PDFs, options papers, reports)."
 ---
 
 # Presentation Design Skill

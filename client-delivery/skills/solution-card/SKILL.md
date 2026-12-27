@@ -1,6 +1,6 @@
 ---
 name: solution-card
-description: "Capture reusable learnings from a finished engagement — a Solution Card for the shared Solution Library and a short Claude Context Update that makes future similar projects smarter. Use when the user says 'solution card', 'capture learnings', 'add to the solution library', 'context update'. Reads the project's full history; files outputs into the project's deliverables/ folder (and notes where to file them in the shared library)."
+description: "Capture reusable learnings from a finished project for the Solution Library. Use for 'solution card', 'capture learnings'. Closing the project itself → closure-package."
 ---
 
 # Solution Card & Learnings (task)

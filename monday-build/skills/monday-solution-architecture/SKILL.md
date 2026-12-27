@@ -1,6 +1,6 @@
 ---
 name: monday-solution-architecture
-description: "Design AND build monday.com board architecture — the craft skill spanning solution design through API/MCP execution. Decomposes a need into the three archetypes (PROJECT, PROCESS, REPOSITORY), applies one-board-per-unit-type, picks topology, pressure-tests against scale, then builds it doc-first via the monday MCP, GraphQL, or API-token scripts. Use whenever shaping HOW a workflow is STRUCTURED in monday or building/changing it: 'how should I build this', 'what boards do I need', 'design a solution for this client', 'is this a project or a process', writing/debugging queries-mutations-column payloads, or reviewing a build before it ships. Pulls monday-scaling-watch on limit decisions, aitp-advisor when AI is in scope, hands to monday-build-docs to document. Not for effort/SOW estimation (use monday-scoping) or formula authoring (use monday-formulas)."
+description: "Design and build board structure: which boards, columns, connections, topology. Use for 'what boards do I need', 'how should I structure this', 'review this build', GraphQL for boards. Automation logic → monday-workflow-architect."
 ---
 
 # monday.com Solution Architecture (design → build)

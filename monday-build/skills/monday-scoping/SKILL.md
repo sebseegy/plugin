@@ -1,16 +1,6 @@
 ---
 name: monday-scoping
-description: >-
-  Scopes monday.com implementation work — runs discovery and turns the answers into a
-  client-ready scope spec with workstreams, phasing, and effort estimates. Use this skill
-  whenever the user wants to scope a build, "write a scope", "estimate this project",
-  "put together a SOW / statement of work", "create a discovery questionnaire", "what
-  questions should I ask the client", "how many hours is this", "break this into
-  workstreams", or is planning a monday.com engagement (forms, boards, automations,
-  approvals, dashboards) and needs to define and size it. Also triggers when a completed
-  discovery questionnaire needs to be converted into a scope document, or when the user
-  asks for help estimating monday build effort. Produces a discovery questionnaire and/or
-  a filled scope spec, grounded in real delivery patterns rather than guesswork.
+description: "Scope and size a monday project: discovery questionnaire, workstreams, phases, hours, SOW. Use for 'write a scope', 'how many hours is this', 'what should I ask the client'. AI packages → aitp-advisor."
 ---
 
 # monday.com Scoping

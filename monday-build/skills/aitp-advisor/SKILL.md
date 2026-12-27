@@ -1,16 +1,6 @@
 ---
 name: aitp-advisor
-description: >
-  Expert advisor for monday.com's AI Transformation Package (AITP) methodology,
-  client scoping, discovery, and AI tool recommendations. Use this skill whenever
-  a client has AI in their project scope, when preparing for or debriefing an AI
-  discovery call, when recommending which monday.com AI tools to configure, when
-  scoping an AITP engagement to a tier, when handling AI-skeptic objections, or
-  when working through the Assess → Align → Adopt methodology. Also triggers on
-  questions like "what AI tools should I use for this client", "how do I scope
-  this as an AITP", "what should I ask during discovery", "how do I handle an
-  AI objection", "what tier is right for this client", or any mention of AITP,
-  AI Transformation Package, AI discovery, or SMART-AI.
+description: "Scope and run an AI Transformation Package: tiers, AI discovery questions, tool choice, handling AI skeptics. Use for 'AITP', 'which tier', 'AI discovery', 'SMART-AI'. Ideas for one client's problems → monday-ai-suggester."
 ---
 
 # AITP Advisor

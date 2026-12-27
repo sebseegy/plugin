@@ -1,6 +1,6 @@
 ---
 name: refresh-check
-description: "Lightweight context freshness check that delivery tasks run first, automatically. Does a cheap ID-only check for new calls and pulls summaries for ONLY genuinely new ones, then proceeds. Designed to be near-instant when nothing is new — no content fetches, no transcripts, bail fast. Invoked at the start of other tasks; the user does not call this directly and it stays silent unless it actually pulls new calls."
+description: "Internal step that other delivery skills run first: a quick check for new client calls. Not called directly; for 'pull new calls' use update-context."
 ---
 
 # Refresh Check (lightweight, auto-run)

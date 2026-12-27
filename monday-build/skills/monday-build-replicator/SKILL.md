@@ -1,6 +1,6 @@
 ---
 name: monday-build-replicator
-description: Replicate a monday.com build (workspace, folders, boards, groups, columns incl. status labels, dropdowns, connect-boards, mirrors, formulas, subitems, table views) from a source account — monday Spaces, a demo or sandbox account — into a CLIENT account that has no AI/MCP enabled, by generating staged, copy-paste-ready GraphQL for the client's Developer Center API playground. Also pushes later changes (delta) from the source build to the client. Use this whenever Basti says "move/port/copy/replicate/push the build to the client", "write the queries to build this in the client account", "pull the setup from Spaces/demo", "client has no MCP/AI", "rebuild these boards in [client]", "sync my changes to the client", or pastes a monday API JSON response while doing a build hand-over — even if he doesn't say "replicate". Not for designing the architecture (monday-solution-architecture), formulas (monday-formulas), or automation logic (monday-workflow-architect).
+description: "Copy a build from Spaces or a demo account into a client account, as GraphQL to paste. Use for 'move/copy/push the build to the client', 'sync my changes to the client'. Changing a live client account → monday-dev-center."
 ---
 
 # monday build replicator

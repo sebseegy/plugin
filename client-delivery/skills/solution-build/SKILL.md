@@ -1,6 +1,6 @@
 ---
 name: solution-build
-description: "Orchestrates building a monday.com solution for a project — turns the process map and handover brief into an architecture and (for demos/client workspaces) builds it after explicit approval. Delegates the design method, API discipline, formulas, AI features, scaling checks, and documentation to the craft skills. Use when the user says 'design the solution', 'architecture spec', 'build the monday setup', 'build the demo', 'now build it'. Files outputs into the project's deliverables/ and docs/ folders."
+description: "Turn a project's process map and handover brief into an architecture spec, then build it after approval. Use for 'architecture spec', 'build the demo', 'now build it' in a client project. One-off board design → monday-solution-architecture."
 ---
 
 # Solution Build (task, orchestrator)

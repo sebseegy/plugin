@@ -17,7 +17,8 @@ Vibe FAQ (https://monday.monday.com/docs/18397954182), 2026 Release Board
 - GA for all customers since ~2026-07-05. Tools: `vibe_create`, `vibe_update`,
   `vibe_get`, `vibe_ask`, `vibe_publication`, `vibe_list`, `vibe_delete`,
   `vibe_rename` (new 2026-09-23).
-- Prompt proxy only: no code access, no view of the rendered app. Same credit cost
+- Code can be read (`vibe_get`) and saved (`vibe_edit_code`) by owners and editors since Dec 2026;
+  no view of the rendered app. Build prompts have the same credit cost
   as prompting in the UI.
 - Not exposed as tools (yet): connect/disconnect boards (MCP backlog 2026-09-22),
   Vibe DB toggle, tools menu (Gmail/Outlook/export…), Plan mode, Memory, public

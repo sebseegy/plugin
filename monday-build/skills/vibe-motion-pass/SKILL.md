@@ -46,7 +46,7 @@ the builder picks libraries, and every prompt costs credits
 Input: screenshots or a screen walk-through (element selection tool for specifics). Sweep for: pressables with no press feedback; menus/dialogs/sheets that pop in with no bridge; content that teleports (expanding sections, items added/removed); toasts that leave a different way than they came. Run every candidate through the gate. Output at most 5–7 survivors, and REQUIRED: 2–5 rejected candidates with the gate question that killed them (that list is what stops a wishlist).
 
 ### FIX — does existing motion feel right?
-Input: a short screen recording, or screenshots + Basti's description. Code export only if Basti supplies one (C1b) — then cite files, otherwise cite screens. Flag on sight: motion on keyboard/high-frequency actions; ease-in or slow (>300ms) UI motion; things appearing from nothing; popovers growing from their centre instead of their trigger; hover effects that stick after a tap on phones; no reduced-motion behaviour; everything animating at once.
+Input: a short screen recording, or screenshots + Basti's description. If the source is readable (C1, C1b), read the durations and easings there and cite files; otherwise cite screens. Flag on sight: motion on keyboard/high-frequency actions; ease-in or slow (>300ms) UI motion; things appearing from nothing; popovers growing from their centre instead of their trigger; hover effects that stick after a tap on phones; no reduced-motion behaviour; everything animating at once.
 Prefer, in order: delete it → reduce it → fix easing → fix origin → make it interruptible → reduced motion.
 Verdict: **Block** (any feel-breaking issue) or **Approve**.
 
@@ -67,4 +67,4 @@ No animation on keyboard shortcuts or tab switches.
 3. Prompts, one change each, per `../vibe-design/references/prompt-format.md`. Group motion changes per screen into one prompt where they share a component type ("all menus on this page").
 4. **Feel check for Basti** (motion can be correct and still feel wrong): play the interaction at normal speed and look for lag; spam the toggle; open/close the menu quickly; on a phone, tap and check nothing stays highlighted; switch on reduced motion in the OS and confirm movement drops but feedback remains; look again the next day.
 
-Sources: Emil Kowalski `emil-design-eng`, `animate` (+RECIPES), `find-animation-opportunities`, `review-animations` (+STANDARDS), `animation-performance` (all MIT). Deferred: `improve-animations` source audit — only if a code export is confirmed.
+Sources: Emil Kowalski `emil-design-eng`, `animate` (+RECIPES), `find-animation-opportunities`, `review-animations` (+STANDARDS), `animation-performance` (all MIT). `improve-animations` (source audit) is possible where C1 gives code access; not built yet.

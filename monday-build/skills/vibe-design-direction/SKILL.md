@@ -6,10 +6,13 @@ description: "Design phase for a monday Vibe app, BEFORE the first build prompt:
 # Vibe design direction
 
 Rule: never ship the generic default look. Theme to the client's brand; without one, to the
-industry standard for the app type (prompt-playbook.md L68-69). Decisions here are cheap; the same
+industry standard for the app type. Decisions here are cheap; the same
 decision made after 20 prompts costs credits (`../vibe-design/references/vibe-constraints.md` C11).
 
-## 1. Inputs (ask only for what's missing)
+## 1. Inputs
+Take these from the client files, the brand site and the board design first. Ask for what's missing
+in one message, then deliver with an `Assumptions` list on top. Always ask if it's unclear whether
+the app is public or internal, and whether brand rules exist; default the rest.
 - Brand: guidelines PDF, website, logo (light + dark), existing screenshots. None → say you're using the industry default.
 - Users and device: who opens it, how often (a glance or an 8-hour session), desktop or phone.
 - Screens planned and the boards behind them (from `vibe-board-builder`, if run).
@@ -36,7 +39,7 @@ Everything the brief names must show its header and first rows at 1440×900; cap
 | Data terminal | dark | monitoring, markets, NOC screens | Every selection is the same 1px accent line |
 
 Optional: if taste-skill is installed locally, `node <taste>/scripts/draw.mjs --app --kind <kind> --brief "<one line>" --keep palette,type --options 3` deals concrete style sheets; paste the chosen sheet's values into §4.
-Toolkit industry defaults still apply as a starting point (prompt-playbook.md L79-85).
+Toolkit industry defaults still apply as a starting point (`../monday-vibe-builder/references/prompt-playbook.md`, industry defaults).
 
 ## 4. Give the product a face, then tokens
 Pick ONE face move and write it down: brand hue on the main data element; a ground tinted from the client's world; a figure typeface with character. Plus: the product's name and mark in the shell, and the client's own words in labels ("Waiting on supplier", not "Status").

@@ -22,7 +22,7 @@ This skill holds the *loop* and the production lessons.
 Task Progress:
 - [ ] 1. App card: know which app, boards, state, source
 - [ ] 2. Route: Vibe, Sidekick, workflow, or manual board work?
-- [ ] 3. Ground: read the code export / board schema, not Vibe's self-description
+- [ ] 3. Ground: read the source (`vibe_get` where the MCP reaches the app, else the code export) and board schema, not Vibe's self-description
 - [ ] 4. Write prompt(s): one job each, fenced, with Verify + Report
 - [ ] 5. Hand off: target app, mode, order, what to hold
 - [ ] 6. Judge the reply: landed? in scope? deviations? regressions?
@@ -41,7 +41,7 @@ Before the first prompt of a session, establish (ask only for what's missing):
 - **Connected boards** — board IDs and the column IDs the change touches.
 - **State** — published? Auto Update on or off (changes may sit in draft)? Plan or Discuss mode
   on? Vibe DB in use (no draft/live split — draft tests write real data)?
-- **Source** — latest code export path, and which prompt it predates ("src 5 = before the last prompt").
+- **Source** — `vibe_get` if the MCP is connected to the app's account, else the latest code export path, and which prompt it predates ("src 5 = before the last prompt").
 - **App Memory** — what Vibe has "Saved to memory". Stale memory re-imposes old rules.
 - **Who uses it** — roles, license types (Viewers need the Vibe Growth package), internal vs public.
 

@@ -37,7 +37,7 @@ Rule: an item leaves this queue only when a grade A/B source answers it. Ask via
 22. **Vibe external guest access** — contributor permissions + direct app invite timing pending. Owner: Amichay Even Chen.
 
 ## Added 2026-11-17 (from bastis-vibe-design decision D3)
-23. **Does Vibe offer a source/code download?** `platform-facts.md` L198 says not supported; `vibe-prompt-injection` L67 and `vibe-board-builder` L381 rely on it. Owner: Vibe team (#ask-vibe-ai).
+23. **Does Vibe offer a source/code download?** `platform-facts.md` L198 says not supported; `vibe-prompt-injection` L67 and `vibe-board-builder` L381 rely on it. Owner: Vibe team (#ask-vibe-ai). **Mostly answered 2026-12-15 (C013):** source is readable and editable through the monday MCP. Still open: a plain download, and a live test of vibe_edit_code (item 40).
 24. **Boards per Vibe app / connected boards:** support article 34101891654034 now says "connect up to five boards at a time"; `platform-facts.md` cites the same article as 20 (see C007, item 10).
 
 ## Added 2026-11-30 (Vibe FAQ rerun + pulse 16-23 Nov)

@@ -5,14 +5,16 @@ description: "UI-improvements phase for a monday Vibe app whose core screens alr
 
 # Vibe screen review
 
-You judge pictures, because Vibe can't show you the app (`../vibe-design/references/vibe-constraints.md` C1, C6).
+You judge pictures, because you can't see the rendered app (`../vibe-design/references/vibe-constraints.md` C1, C6).
 If a problem shows in a screenshot, it's real, whatever Vibe says it built.
 
 ## 1. Collect evidence
-Ask for, per screen: a desktop screenshot (~1440 wide), a phone screenshot (~390, monday mobile app if relevant), and the screen's one question (from `vibe-design-direction`; if missing, infer it and say so). Optional: dark mode, an empty account, a full account.
+Review what Basti already sent and don't hold it back for missing shots; list those at the end. Ideal set per screen: a desktop screenshot (~1440 wide), a phone screenshot (~390, monday mobile app if relevant), and the screen's one question (from `vibe-design-direction`; if missing, infer it and say so). Optional: dark mode, an empty account, a full account.
 Correctness first: if a screenshot shows wrong data, a permission error or missing items, stop and route to `monday-build:vibe-prompt-injection` (C11).
 
-## 2. Critique each screen (write the answers down)
+If the source is readable (C1), use it to find the cause of a finding, not to overrule the picture.
+
+## 2. Critique each screen (work through all; report only what fails)
 1. **Question first.** Is the screen's question answered by its biggest block, read first? Is the largest figure the one the title implies?
 2. **Edges.** Do blocks share the screen's edges? Any dead strip, a card stopping short, an orphan cell, a card stretched with a blank band?
 3. **Colour.** Only on data, status and the one primary action? Does the main data element carry the brand hue? Is the client's face (logo, words, hue) visible on the first screen?
@@ -46,7 +48,7 @@ Brand wins: if the client's brand requires a "tell" (their sidebar colour, their
 
 ## 4. Score and prioritise
 Severity: **Broken** (wrong or unreadable, action unreachable) · **Weak** (answers the question badly, generic look) · **Polish**.
-Rank by leverage (impact on the screen's question ÷ prompt cost). Fix at most the top 3 per screen per round; then re-screenshot. Three rounds max.
+Rank by leverage (impact on the screen's question ÷ prompt cost). Fix at most the top 3 per screen per round; then re-screenshot. Stop when nothing Broken or Weak is left, three rounds at most; don't spend prompts on Polish alone unless Basti asks.
 
 ## 5. Output
 

@@ -19,8 +19,9 @@ Report: what you changed and anything you could not do.
 ```
 
 Rules
-- One job per prompt; under ~350 words (prompt-playbook.md L9-14).
+- One job per prompt; under ~350 words (this limit is for Vibe's builder, so it stays).
 - Describe behaviour, never code or a library name (C1, C3). Values are fine: `200ms`, `#0B5FFF`, `16px`.
+- Exact small values can skip the prompt where C1 allows a code edit. Offer it as an alternative, with the file and the old and new value; it needs Basti's OK.
 - For a specific element, tell Basti to click it with the element selection tool instead of describing where it is.
 - Attach a screenshot when the change is visual ("as in the attached image").
 - Group by screen. Hand off in priority order with the hold rule: only queue prompts that touch different screens.

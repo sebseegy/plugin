@@ -381,7 +381,8 @@ Vibe's own chat replies are not reliable self-reports. Observed failure modes in
 - **"Saved to memory" lines persist rules in App Memory.** WHSmith's memory still held retired
   rules weeks later. Audit App Memory after any business-rule change.
 - **Queued prompts that edit the same files collide.** Queue only independent prompts.
-- **The code export is the source of truth.** When Basti downloads the app source, review it
+- **The source is the truth.** Read it with `vibe_get` where the MCP reaches the app, or from
+  Basti's code export, and review it
   against the requirements — that's how the `contains` joins, dropped pagination filters and
   blank-as-External totals were found on WHSmith, none of which Vibe reported.
 

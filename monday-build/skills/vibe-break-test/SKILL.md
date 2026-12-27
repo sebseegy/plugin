@@ -8,17 +8,17 @@ description: "QA phase for a monday Vibe app, before UAT or go-live: stress-test
 Demo data is chosen to make the design look good. This undoes that, one field at a time, with
 values real users produce. Nonsense strings ("aaaa…") prove nothing.
 
-## Safety rules (non-negotiable)
+## Safety rules
 1. **Mock board only.** Duplicate the board the screen reads (structure, no live data), fill it with the worst case, and swap it in via the app's Boards header; swap back after (`../vibe-design/references/vibe-constraints.md` C9). Never edit a client's live board for a test.
 2. **Never test with Vibe DB data** — draft and live may share one database, so test writes can land in production (C9).
-3. **Change the data, not the app.** No temporary "worst case" screens or toggles inside the Vibe app — new app surface is a red flag (vibe-prompt-injection L62).
+3. **Change the data, not the app.** No temporary "worst case" screens or toggles inside the Vibe app — new app surface is a red flag (see `vibe-prompt-injection`).
 4. **Report before fixing.** Some breaks are decisions (truncate or wrap?). List all, then stop.
 5. Basti makes the board changes (or approves them); drafts only to anyone outside.
 
 ## Workflow
 1. **Map the surface.** Per screen, list every value it renders: field, board column (ID + type), optional?, any limit. Include counts in headers, relative dates, status labels, button labels from data, avatars, and the list length itself. Board column types set some limits; where none is known, mark "unbounded".
 2. **Build one worst-case dataset** from `references/catalog.md`, spreading different failures across the first rows (that's what's on screen). Add separate states: **Empty** (0 items), **One** (1 item, every count = 1), **Huge** (1,000+ items — also checks Vibe's ~500-item initial load and pagination, C9).
-3. **Swap in the mock board** and screenshot each state at: the real container width, 320–390px, the widest layout, browser zoom 200%, dark mode, and RTL if the client has RTL users.
+3. **Swap in the mock board** and screenshot each state once at (skip widths and modes the client won't use, and say which): the real container width, 320–390px, the widest layout, browser zoom 200%, dark mode, and RTL if the client has RTL users.
 4. **Break it** — look for these signatures:
 
 | What you see | Usual fix to ask for |

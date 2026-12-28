@@ -11,13 +11,10 @@ Shared rules and folder structure: see `../CLAUDE.md`.
 {{SKUS}}
 
 ## Current status
-- Phase: TODO
-- Next milestone: TODO
-- Open risks / questions: TODO
+See `Client Context/project-state.md`. For a closed client, replace this line with a short closing status and date.
 
 ## Read first
 {{IMPORTS}}
-- All Calls/: read the call inventory first, open individual calls only when needed.
 
 ## Client-specific rules
-- TODO (naming conventions, tone, things never to do for this client)
+- None recorded yet

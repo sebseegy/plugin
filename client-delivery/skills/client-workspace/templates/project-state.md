@@ -24,5 +24,5 @@ _Live file. Injected into every session by the SessionStart hook. Update it with
 - TODO
 
 ## Handoff log (newest first, keep last 8; move older to Client Context/handoff-archive.md)
-| date | session | did | left off at | files touched |
+| date | tool and session | did | left off at | files touched |
 |---|---|---|---|---|

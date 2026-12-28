@@ -18,6 +18,7 @@ Canonical shape:
 ```
 <Client>/
   CLAUDE.md          built from templates/CLIENT-CLAUDE.md
+  AGENTS.md          copy of templates/AGENTS.md, unchanged (pointer for Grok and other tools)
   meta.json          client record
   Client Context/    account-overview.md, people, decisions-log.md
   All Calls/         call-inventory.md + call summaries (transcripts only on demand)
@@ -90,7 +91,7 @@ Header fields: `source, id, date, title, participants, projects, relevance (proj
 2. **SKU and project `meta.json`:** lean shape from `project-setup`; add project names to the SKU `projects` list.
 3. **`All Calls/call-inventory.md`:** local markdown table, newest first, columns `date | source | id | title | participants | projects | themes/tags | relevance | audience | content_level | file_path | key_next_steps`, plus a "Not captured this run" section.
 4. **`Client Context/account-overview.md`:** identifiers, contracts, key contacts (from calls and Kremer), with a source and date on every block.
-5. **`CLAUDE.md`:** rebuild from `templates/CLIENT-CLAUDE.md` with real values: aliases, account id, SKUs as `Name (SKU level/Name/)`, `Read first` imports (`@Client\ Context/account-overview.md`), a Current status filled only from what calls and docs confirm (otherwise `TODO`), and client-specific rules only if already stated somewhere. Keep under 200 lines.
+5. **`CLAUDE.md`:** rebuild from `templates/CLIENT-CLAUDE.md` with real values: aliases, account id, SKUs as `Name (SKU level/Name/)`, `Read first` imports (`@Client\ Context/account-overview.md`), and client-specific rules only if already stated somewhere. Status goes in `Client Context/project-state.md`, filled only from what calls and docs confirm; write "not on file" for the rest, never `TODO`. Copy `templates/AGENTS.md` next to it unchanged. Keep under 200 lines.
 6. **`Client Context/decisions-log.md`:** append a dated entry: what was gathered, what was archived and why, which master doc won, what was not captured.
 
 ## Verify before finishing

@@ -16,7 +16,9 @@ Companion to `local-setup-context`. That skill fills the client folder; this one
 | Where chats stopped | `/handoff` writes `Client Context/project-state.md`; hook also lists files modified since that update | Write side depends on running `/handoff`; the activity list does not |
 | Other open desktop chats | Ask Claude "what did the other sessions conclude?" (Code tab reads the 20 most recent desktop sessions) | Desktop sessions only, not CLI or cloud |
 
-Not used: auto memory (machine-local, Claude-written, 200-line cap, not in the client structure) and `AGENTS.md` (only needed if another agent tool shares the folder; then `CLAUDE.md` should start with `@AGENTS.md`).
+Not used: auto memory (machine-local, Claude-written, 200-line cap, not in the client structure).
+
+Grok works in the same folders. `CLAUDE.md` stays the only file with content; `AGENTS.md` is a fixed pointer that tells Grok what to read. Both tools share `Client Context/project-state.md` and the board `~/AI/HANDOFF.md`; the rules are in `~/CLAUDE.md`.
 
 Templates (settings, hook script, /handoff skill, project-state, continuity block) live in this skill's own `templates/` folder.
 
@@ -28,6 +30,7 @@ Templates (settings, hook script, /handoff skill, project-state, continuity bloc
    - `<Client>/.claude/hooks/state-inject.sh` from `templates/hooks/` (chmod +x).
    - `<Client>/.claude/skills/handoff/SKILL.md` from `templates/skills/handoff/`.
    - `<Client>/Client Context/project-state.md` from `templates/project-state.md`, filled only with confirmed facts (SKUs and phase from `CLAUDE.md`, `meta.json`, calls); the rest stays `TODO`.
+   - `<Client>/AGENTS.md` from `local-setup-context/templates/AGENTS.md`, unchanged.
 3. Append `templates/CLAUDE-continuity-block.md` to the client `CLAUDE.md` if "Session continuity" is absent. Check the file stays under 200 lines.
 4. Verify (all must pass, report each):
    - `.claude/settings.json` parses as JSON.

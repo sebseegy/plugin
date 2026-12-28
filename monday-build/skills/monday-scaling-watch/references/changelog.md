@@ -7,6 +7,17 @@ about for a short window after they happen, fed automatically by
 fast — check current status before repeating a claim from this file if it's
 more than a few weeks old.
 
+## 2026-12-21 to 2026-12-28
+
+- **⚠️ Agent profile hover card closes within seconds (C/B, fix merged, flag off)** — Fix PR merged 28 Dec but the flag was still off in us-east-1, so most accounts still see the bug.
+  Source: #ask-ai-agents, 27–28 Dec 2026
+- **⚠️ Deleting a Vibe object from the left pane deletes the app (B)** — Entry stays in the pane with unavailable content; fix in progress; restore via script and DOW ticket.
+  Source: #ask-vibe-ai, 24 Dec 2026
+- **⚠️ Production global database upgrade (B, planned)** — Read-only switch with up to about an hour of downtime on 27 Dec; announced on the status page. Past, listed for correlating odd client reports around that date.
+  Source: Tom Housman, #ai-workflow-group, 27 Dec 2026
+- **⚠️ Agents API token scopes (B)** — Tokens without `agents:read`/`agents:write` may start failing against the agents API (27 Dec).
+  Source: #ask-ai-agents, 27 Dec 2026
+
 ## 2026-12-01 to 2026-12-11
 
 - **⚠️ AI permissions role restriction not applied to agent creation (D, unverified)** — Enterprise customer (7 Dec): a user whose role is excluded in AI permissions can still build agents. Escalated via support; agents team looped in. Check before relying on role-based AI governance.

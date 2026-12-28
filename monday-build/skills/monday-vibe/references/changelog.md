@@ -6,6 +6,19 @@ covers what weekly-pulse has caught so far, so still confirm anything
 stakes-sensitive against support.monday.com and Slack per the main skill
 instructions.
 
+## 2026-12-21 to 2026-12-28
+
+Vibe team and CCO enablement posts (B), board digests (C, unverified).
+
+- **Vibe tests your app in a real browser — announced (B)** — Vibe can open the app, click through, fill forms, check screenshots on desktop and mobile size, and fix what it finds. Live for a few weeks already. It may add or update items on real boards while testing, but cannot delete items. Much older apps need "Upgrade to new Vibe version (Beta)". Open debate in the thread (24–28 Dec): whether test runs can fire board automations/workflows on live data and third-party integrations; owner position is that it runs at Vibe's discretion and is not fundamentally new. Treat as unresolved for clients with side-effect-heavy automations.
+  Source: Shalom Steinbach, #ask-vibe-ai, 24 Dec 2026 16:32 CET (thread through 28 Dec) https://monday.slack.com/archives/C094ZQJJ8GH/p1798126359968119
+- **Vibe time-based automations — gradual release, details now published (B, supersedes "beta on request")** — Describe the automation in the Vibe chat; triggers hourly, daily, weekday or weekly; can read and write boards, use AI, send email via Gmail or Outlook. 1 AI credit per action, charged only for steps that succeed. Board lists it as Beta/limited access, CCO enablement as "new feature".
+  Source: #cco-enablement-updates, 22 Dec 2026; board https://monday.monday.com/boards/18411697232/pulses/13860329429
+- **Public Vibe apps get contributor permissions on connected boards (B)** — If a board restricts writes to owners, external users/guests of a public app get "not authorized" errors. Explanation from Vibe engineering, not a bug.
+  Source: Anton Rubin, #ask-vibe-ai, 24 Dec 2026
+- **Bug: deleting a Vibe object from the left pane deletes the app but leaves the entry (B)** — Fix in progress. Restore is script-only, via a DOW ticket; the app returns as a new object in the same workspace, so old links change.
+  Source: Moshe Ben Avi, #ask-vibe-ai, 24 Dec 2026
+
 ## 2026-12-11 to 2026-12-15
 
 Vibe team posts in #ask-vibe-ai (B), the API schema (A), support articles re-fetched (B, two with a modified date) and board digests (C, unverified).

@@ -5,6 +5,27 @@ automatically by `weekly-pulse` each time it runs. Check this before
 explaining a feature so the explanation reflects current capability, not
 just the static description in SKILL.md.
 
+## 2026-12-21 to 2026-12-28
+
+- **Notetaker consent controls — released (C, Enterprise)** — Admin-enforced consent notice in every recorded meeting; external guests get an opt-out email (no reply counts as consent). Removes a common enterprise security-review blocker.
+  Source: https://monday.monday.com/boards/18432545655/pulses/13866796394
+- **Notetaker admins see AI credit usage by user and recording — released (C)** — Use for credit-governance conversations.
+  Source: https://monday.monday.com/boards/18432545655/pulses/13350570188
+- **Notetaker meetings searchable from Sidekick, agents and Claude — released (C)** — Meeting card with recording preview appears in chat.
+  Source: https://monday.monday.com/boards/18432545655/pulses/13866763454
+- **Notetaker polish (C)** — Account-wide shared meetings are clearly flagged and org-wide sharing is guarded; bot-owner visible in the call; waiting-room alerts in gradual release.
+  Source: https://monday.monday.com/boards/18432545655/pulses/13350580550
+- **Agents API scopes `agents:read` / `agents:write` added (B)** — Applies to MCP, internal comms and anything on the developer token. Tokens issued before this lack the scopes and may break. The agents API sits in the DEV API version, so breaking changes remain possible.
+  Source: Dor Shaked, #ask-ai-agents, 27 Dec 2026 https://monday.slack.com/archives/C0A8K7NDS8L/p1798355866779659
+- **Guests cannot trigger or use agents (C, support-agent answer)** — Not addable to share lists; "shared with everyone" covers only admins and members. Reason given: indirect data access. Feature request for guest access exists.
+  Source: #ask-ai-agents, 28 Dec 2026
+- **Agent instruction changes via Slack/chat land in setup or Memory (C)** — Both are read on every run including scheduled jobs, so job text may look unchanged. Check the Memory screen to confirm.
+  Source: #ask-ai-agents, 27 Dec 2026
+- **Mobile 5.86 (C)** — Agent approval cards show what an agent will create, change or delete before approving; mute agents; iOS group status summary.
+  Source: https://monday.slack.com/archives/CBY9U0HJM/p1798363054515319
+- **Workflow builder (C)** — Slack wait-for-reply block (released 16 Dec); floating per-block action icons replace the 3-dot menu.
+  Source: https://monday.monday.com/boards/18411697232/pulses/13876991198
+
 ## 2026-12-11 to 2026-12-15
 
 - **Enterprise admins can disable one AI vendor (B, gradual release)** — Enterprise only. Whether it also limits the Vibe builder's models is not stated.

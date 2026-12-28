@@ -5,6 +5,23 @@ automatically by `weekly-pulse` each time it runs. This skill still pulls
 fresh data every time it runs (Step 2 in SKILL.md) — this log is a
 quick-start baseline, not a replacement for that pull.
 
+## 2026-12-21 to 2026-12-28
+
+Additions to the idea baseline (C unless noted). Still pull fresh per Step 2.
+
+**Workflows**
+- Slack block that sends a message and waits for a reply before continuing (Released, 16 Dec): approvals and check-ins in Slack.
+
+**Vibe**
+- Time-based automations (gradual release; B): scheduled KPI refresh, reminders, digests, recalculation inside a client app.
+
+**Notetaker + agents**
+- Meetings searchable from Sidekick, agents and Claude via MCP (Released): agent reads the latest client meeting and drafts next steps onto the project board.
+- Meeting library: rename, label, lists, filters, search (Released).
+
+**Agents**
+- Guests cannot trigger or use agents (B-ish, support answer 28 Dec): suggest a narrow board trigger (e.g. a "Needs agent" status set by the guest) instead of mention-triggers or scanning every update.
+
 ## 2026-12-01 to 2026-12-11
 
 Baseline for idea generation (B where noted, else C/D unverified). Still pull fresh per Step 2.
